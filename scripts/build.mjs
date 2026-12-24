@@ -1,0 +1,47 @@
+// Проверяет данные каталога и собирает готовую статику в dist/.
+import { cp, readFile, readdir, rm, writeFile } from 'node:fs/promises';
+import { fileURLToPath } from 'node:url';
+import path from 'node:path';
+
+const root = path.resolve(path.dirname(fileURLToPath(import.meta.url)), '..');
+const site = path.join(root, 'site');
+const dist = path.join(root, 'dist');
+const readJson = async (name) => JSON.parse(await readFile(path.join(site, name), 'utf8'));
+
+const items = await readJson('items.json');
+const ui = await readJson('ui.json');
+const sheets = new Set((await readdir(path.join(site, 'img'))).map((f) => path.parse(f).name));
+const errors = [];
+
+const ids = new Set();
+for (const item of items) {
+  if (ids.has(item.id)) errors.push(`повтор id: ${item.id}`);
+  ids.add(item.id);
+  const sprites = [item.th, ...Object.values(item.im), ...item.ex.map(([, sprite]) => sprite)];
+  for (const sprite of sprites) {
+    if (sprite && !sheets.has(sprite[0])) errors.push(`${item.id}: нет файла img/${sprite[0]}.webp`);
+  }
+}
+for (const type of ui.types) {
+  if (!sheets.has(type.sp[0])) errors.push(`тип ${type.id}: нет файла img/${type.sp[0]}.webp`);
+  for (const slot of type.slots) {
+    for (const id of slot.items) {
+      if (!ids.has(id)) errors.push(`тип ${type.id}, ${slot.slot}: нет товара ${id}`);
+    }
+  }
+}
+if (errors.length) {
+  console.error(`Сборка остановлена, ошибок: ${errors.length}\n${errors.slice(0, 20).join('\n')}`);
+  process.exit(1);
+}
+
+await rm(dist, { recursive: true, force: true });
+await cp(site, dist, { recursive: true });
+// GitHub Pages отдаёт файлы как есть, без Jekyll.
+await writeFile(path.join(dist, '.nojekyll'), '');
+// По этому файлу deploy.sh узнаёт свою ветку и не перезаписывает чужую.
+await writeFile(
+  path.join(dist, 'catalog-build.json'),
+  `${JSON.stringify({ app: 'arabella-catalog', items: items.length, types: ui.types.length }, null, 2)}\n`,
+);
+console.log(`Готово: ${items.length} артикулов, ${ui.types.length} типов душевых, папка dist/`);
