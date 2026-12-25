@@ -662,4 +662,242 @@ await seal('A-S-19x19', [2000, 2200, 3000], [[tube(19, 19, 1.5, 1), M.metal, 'me
   await seal('A-PS-13G', [2200, 2500], [[CrossSection.union([poly(biggest(c[11]).map(map)), poly(lip.map(map)), ...[[8, 9], [13, 14]].map(([a, b]) => ribbon(middle(c[a][0], c[b][0]).map(map), 0.45))]), M.pvc, 'pvc']]);
 }
 
+/* Уплотнители этапа 3. Рама: кромка стекла o, наружу от стекла u, толщина стекла на чертеже g, масштаб s.
+   Стекло на чертежах тоньше 8 мм, поэтому полки профиля раздвигаются на shift в каждую сторону */
+const seal3 = (name, page, s, base) => {
+  const c = contours(`${svgDir}/${name}-${page}.svg`, 8, 1);
+  const [bo, bu] = base, local = ([x, y], [ox, oy], [ux, uy]) => [(x - ox) * ux + (y - oy) * uy, (x - ox) * -uy + (y - oy) * ux];
+  const map = (p) => local(p, bo, bu).map((v) => v * s);
+  /** Полка профиля и лепестки: сдвиг в рамке своего стекла, лепестки прижаты к его плоскости */
+  const side = (g, [o, u] = base) => {
+    const shift = (8 / s - g) / 2;
+    const move = (p, clamp) => {
+      const [a, b] = local(p, o, u), v = Math.sign(b) * Math.max(Math.abs(b) + shift, clamp ? 4 / s : 0);
+      return map([o[0] + a * u[0] - v * u[1], o[1] + a * u[1] + v * u[0]]);
+    };
+    return { chan: (i) => poly(biggest(c[i]).map((p) => move(p))), lip: (...ids) => CrossSection.hull(ids.flatMap((i) => c[i][0]).map((p) => CrossSection.circle(0.02, 6).translate(move(p, true)))),
+      leg: (...ids) => CrossSection.hull(ids.flatMap((i) => c[i][0]).map((p) => CrossSection.circle(0.05, 8).translate(move(p)))) };
+  };
+  const rib = (a, b) => ribbon(middle(c[a][0], c[b][0]).map(map), 0.5);
+  const line = (...p) => ribbon(p.map(map), 0.5);
+  return { c, map, side, rib, line, area: (pts) => poly(pts.map(map)) };
+};
+const H = Math.SQRT1_2;
+
+/* A-PS-2: притвор 135°, язык 15 мм вдоль второго стекла */
+{
+  const q = seal3('A-PS-2', 'p148', 15 / 29.07, [[331.4, 199.95], [1, 0]]), a = q.side(14.3);
+  await seal('A-PS-2', SEAL, [[CrossSection.union([a.chan(16), a.lip(2, 3, 7), a.lip(8, 9, 10), a.leg(4, 5)]), M.pvc, 'pvc']]);
+  console.log('A-PS-2, второе стекло', q.map([344.1, 195.5]));
+}
+/* A-PS-3: нижний, ножка 5 мм */
+{
+  const q = seal3('A-PS-3', 'p148', 5 / 10.3, [[131.25, 374.1], [0, 1]]), a = q.side(13.9);
+  await seal('A-PS-3', [2200, 2500], [[CrossSection.union([a.chan(19), a.lip(10, 11, 15), a.lip(16, 17, 18), q.area([[130.7, 375.6], [131.7, 375.6], [131.7, 386.2], [130.7, 386.2]])]), M.pvc, 'pvc']]);
+}
+/* A-PS-6: нижний, ножка 8 мм у края */
+{
+  const q = seal3('A-PS-6', 'p148', 8 / 20.5, [[142.35, 545.1], [0, 1]]), a = q.side(11.3);
+  await seal('A-PS-6', SEAL, [[CrossSection.union([a.chan(15), a.lip(8, 9, 11), a.lip(12, 13, 14), a.leg(10)]), M.pvc, 'pvc']]);
+}
+/* A-PS-7: нижний, две ножки 7 мм и отбойник воды */
+{
+  const q = seal3('A-PS-7', 'p148', 7 / 14.9, [[329, 559.6], [0, 1]]), a = q.side(14.2);
+  await seal('A-PS-7', [2200, 2500], [[CrossSection.union([a.chan(58), a.lip(11, 12, 22), a.lip(20, 21, 23), a.leg(8, 9, 10), a.leg(14, 15, 13)]), M.pvc, 'pvc']]);
+}
+/** Магнитная пара: у каждой половины профиль, лепестки, перемычки и короб с магнитом */
+async function magnets(sku, q, [mi], halves) {
+  const layers = [], mag = [];
+  halves.forEach(({ g, frame, chan, lips, ribs, box: b, extra = [] }, n) => {
+    const a = q.side(g, frame), m = q.area(q.c[mi[n][0]][mi[n][1]]);
+    mag.push(m);
+    layers.push([CrossSection.union([a.chan(chan), ...lips.map((l) => a.lip(...l)), ...ribs.map((r) => q.rib(...r)), ...extra.map((e) => q.line(...e)), q.area(b)]).subtract(m), M.pvc, 'pvc']);
+  });
+  await seal(sku, SEAL, [...layers, [CrossSection.union(mag), M.magnet, 'magnet']]);
+}
+/* A-PS-9M, 135° */
+{
+  const f = [[231.6, 360.8], [-H, H]], q = seal3('A-PS-9M', 'p150', 11 / 19.1, [[196.5, 374.85], [1, 0]]);
+  await magnets('A-PS-9M', q, [[[62, 0], [62, 1]]], [
+    { g: 14.3, chan: 63, lips: [[40, 41], [42, 43]], ribs: [[48, 51], [49, 50], [44, 35], [52, 53]], box: [[208.6, 369.5], [213.8, 367.3], [220.1, 382.6], [215, 384.7]], extra: [[[219.8, 383], [219.6, 382.2]]] },
+    { g: 14.3, frame: f, chan: 61, lips: [[15, 16], [17, 18]], ribs: [[23, 26], [24, 25], [10, 19], [27, 28]], box: [[213.8, 367.3], [218.9, 365.2], [225.2, 380.4], [220.1, 382.6]], extra: [[[214, 367], [214.4, 368]], [[220.5, 382.4], [220.8, 381.6]]] }]);
+  console.log('A-PS-9M, второе стекло', q.map(f[0]));
+}
+/* A-PS-10M, 90° */
+{
+  const f = [[529.8, 346.2], [0, 1]], q = seal3('A-PS-10M', 'p150', 12 / 25.4, [[504.4, 371.65], [1, 0]]);
+  await magnets('A-PS-10M', q, [[[6, 0], [36, 0]]], [
+    { g: 13.5, chan: 31, lips: [[14, 15, 16], [17, 18, 19]], ribs: [[32, 13], [11, 12], [20, 21], [27, 28]], box: [[517.3, 368.7], [527.6, 379], [532.3, 374.3], [522, 364]], extra: [[[532.4, 375.1], [531.8, 374.5]]] },
+    { g: 13.5, frame: f, chan: 61, lips: [[44, 45, 46], [47, 48, 49]], ribs: [[62, 43], [41, 42], [50, 51], [57, 58]], box: [[526.9, 359.1], [537.2, 369.4], [532.4, 374.2], [522.1, 363.9]], extra: [] }]);
+  console.log('A-PS-10M, второе стекло', q.map(f[0]));
+}
+/* A-PS-40M, 180°, 21 мм между стёклами */
+{
+  const f = [[252.8, 532.85], [-1, 0]], q = seal3('A-PS-40M', 'p150', 21 / 40.3, [[212.5, 532.85], [1, 0]]);
+  await magnets('A-PS-40M', q, [[[10, 0], [10, 1]]], [
+    { g: 11.5, chan: 63, lips: [[7, 8], [60, 61]], ribs: [[23, 24], [5, 6], [27, 28], [25, 26]], box: [[225.7, 525.6], [232.7, 525.6], [232.7, 540.1], [225.7, 540.1]], extra: [[[232.2, 525], [232.2, 526]], [[232.2, 540.7], [232.2, 539.8]]] },
+    { g: 11.5, frame: f, chan: 64, lips: [[65, 66], [68, 69]], ribs: [[45, 46], [30, 31], [49, 50], [47, 48]], box: [[232.7, 525.6], [239.7, 525.6], [239.7, 540.1], [232.7, 540.1]], extra: [[[233.15, 525], [233.15, 526]], [[233.15, 540.7], [233.15, 539.8]]] }]);
+}
+
+/* Ручки. Стекло в плоскости Z = 0, вылет B считается от стекла, ось X вдоль ручки, отверстия при x = 0 и x = A */
+const flip = (m) => m.mirror([0, 0, 1]);
+const parts = (list, f) => list.map(([m, k]) => mesh(f(m), k));
+/** Круглая скоба из трубы Ø2r с гибами радиуса R и парой колец у стекла */
+function bow(A, B, r, R = 24) {
+  const zc = G + B - r, leg = rod(r, G + 3.8, zc - R, 64);
+  const elbow = Manifold.revolve(CrossSection.circle(r, 64).translate([R, 0]), 128, 90).rotate([90, 0, 0]).translate([0, 0, zc - R]);
+  const bar = rod(r, R, A - R, 64).rotate([0, 90, 0]).translate([0, 0, zc]);
+  const ring = [disc(r + 2.6, G + 1, G + 3.8, 0.5), rod(r + 1.8, G, G + 1, 48)];
+  return [[Manifold.union([bar, leg, leg.translate([A, 0, 0]), elbow.translate([A - R, 0, 0]), elbow.mirror([1, 0, 0]).translate([R, 0, 0])]), M.metal],
+    ...[0, A].flatMap((x) => [[ring[0].translate([x, 0, 0]), M.metal], [ring[1].translate([x, 0, 0]), M.rubber]])];
+}
+/** Заглушка на другой стороне стекла */
+const cap = (x) => [[disc(12.2, G + 1, G + 11.7, 0.6).translate([x, 0, 0]), M.metal], [rod(11.3, G, G + 1, 48).translate([x, 0, 0]), M.rubber]];
+const bolt = (r, x = 0) => [rod(r, -G - 2, G + 2, 32).translate([x, 0, 0]), M.metal];
+
+/* A-DH-801: полотенцедержатель 450 и ручка 200 на общем отверстии. На фото они стоят под прямым углом */
+{
+  const at = (m) => m.translate([-225, -100, 0]), up = (m) => at(flip(m.rotate([0, 0, 90])));
+  await save('A-DH-801', group('front', ...parts(bow(450, 63, 9.5), at), ...parts(cap(200), (m) => at(m.rotate([0, 0, 90])))),
+    group('back', ...parts(bow(200, 63, 9.5), up), ...parts(cap(450), (m) => at(flip(m)))),
+    group('bolts', ...parts([bolt(4), bolt(4, 450)], at), ...parts([bolt(4, 200)], (m) => at(m.rotate([0, 0, 90])))));
+}
+/* A-H-621: скоба 450 с кнобом Ø34 на одном конце */
+{
+  const at = (m) => m.translate([-225, 0, 0]), s = 19 / 4.6, z = (y) => G + 3.8 + (y - 246.2) * s;
+  const knob = lathe([[0, z(246.2)], [2.3 * s, z(246.2)], [2.3 * s, z(248.9)], [2.45 * s, z(249.4)], [2.9 * s, z(249.8)], [3.8 * s, z(250.15)], [4.05 * s, z(250.45)], [4.05 * s, z(250.8)], [3.8 * s, z(251.1)], [0, z(251.1)]], 72);
+  await save('A-H-621', group('front', ...parts(bow(450, 70, 9.5), at)),
+    group('back', ...parts([[knob, M.metal], [disc(12.1, G + 1, G + 3.8, 0.5), M.metal], [rod(11.3, G, G + 1, 48), M.rubber], ...cap(450)], (m) => at(flip(m)))),
+    group('bolts', ...parts([bolt(3), bolt(3, 450)], at)));
+}
+/** Квадратная скоба d × d: наружная длина A + d */
+function frame(A, B, d) {
+  const h = d / 2, z0 = G + 1, z1 = G + B;
+  const b = box(-h, -h, z0, A + h, h, z1, 0.5).subtract(boxAt(h, -d, z0 - 1, A - h, d, z1 - d));
+  return [[b, M.metal], ...[0, A].map((x) => [boxAt(x - h + 0.7, -h + 0.7, G, x + h - 0.7, h - 0.7, z0), M.rubber])];
+}
+/** Квадратная заглушка d × d толщиной t */
+const cap4 = (x, d, t) => [[box(x - d / 2, -d / 2, G + 1, x + d / 2, d / 2, G + 1 + t, 0.4), M.metal], [boxAt(x - d / 2 + 0.7, -d / 2 + 0.7, G, x + d / 2 - 0.7, d / 2 - 0.7, G + 1), M.rubber]];
+/* A-L-2850: полотенцедержатель 500 и ручка 250, труба 19 × 19 */
+{
+  const at = (m) => m.translate([-250, 0, 0]);
+  await save('A-L-2850', group('front', ...parts([...frame(500, 62, 19), ...cap4(250, 19, 4)], at)),
+    group('back', ...parts([...frame(250, 62, 19).map(([m, k]) => [m.translate([250, 0, 0]), k]), ...cap4(0, 19, 4)], (m) => at(flip(m)))),
+    group('bolts', ...parts([bolt(4), bolt(4, 250), bolt(4, 500)], at)));
+}
+/* A-L-2855: скоба 456 с кнобом 19 × 19 × 30, снизу выемка под палец */
+{
+  const at = (m) => m.translate([-228, 0, 0]), z0 = G + 1, s = 30 / 4.5;
+  // Дуга выемки: хорда 2,5 и глубина 0,5 в единицах чертежа
+  const a = 1.25 * s, d = 0.52 * s, r = (a * a + d * d) / (2 * d), zc = z0 + 1.75 * s;
+  const knob = box(446.5, -9.5, z0, 465.5, 9.5, z0 + 30, 0.4).subtract(rod(r, -20, 20, 128).rotate([90, 0, 0]).translate([465.5 - d + r, 0, zc]));
+  await save('A-L-2855', group('front', ...parts(frame(456, 60, 19), at)),
+    group('back', ...parts([...cap4(0, 19, 4), [knob, M.metal], cap4(456, 19, 4)[1]], (m) => at(flip(m)))), group('bolts', ...parts([bolt(4), bolt(4, 456)], at)));
+}
+/* A-840S: две скобы 203, труба 20 × 20, стоит вертикально */
+{
+  const at = (m) => m.translate([-101.5, 0, 0]).rotate([0, 0, 90]);
+  // Стопорный винт в ножке, сбоку у стекла
+  const [[tube20, metal], ...pads] = frame(203, 60, 20), screws = [];
+  let body = tube20;
+  for (const x of [0, 203]) {
+    const [b, k] = grub(body, 2.2, 4, (m) => m.rotate([90, 0, 0]).translate([x, -10, G + 13]));
+    body = b;
+    screws.push([k, M.face]);
+  }
+  const half = [[body, metal], ...pads, ...screws];
+  await save('A-840S', group('front', ...parts(half, at)), group('back', ...parts(half, (m) => at(flip(m)))), group('bolts', ...parts([bolt(4), bolt(4, 203)], at)));
+}
+/* A-824B: планки 220 × 30 × 10 на стойках 20 × 20, между отверстиями 120 */
+{
+  const half = [[box(-15, -110, G + 30, 15, 110, G + 40, 0.5), M.metal], ...[-60, 60].flatMap((y) => [[box(-10, y - 10, G + 1, 10, y + 10, G + 30.5, 0.4), M.metal], [boxAt(-9.3, y - 9.3, G, 9.3, y + 9.3, G + 1), M.rubber]])];
+  await save('A-824B', group('front', ...parts(half, (m) => m)), group('back', ...parts(half, flip)),
+    group('bolts', ...[-60, 60].map((y) => mesh(rod(6, -G - 1.5, G + 1.5, 40).translate([0, y, 0]), M.metal))));
+}
+/* A-SK-09: кноб 50 × 45, сфера на торце, выемка сбоку */
+{
+  const s = 45 / 42, z = (x) => G + 1 + (454.7 - x) * s, P = [[0, G + 1], [24.6, G + 1], [25, G + 1.4]];
+  for (const [x, y] of contours(`${svgDir}/A-SK-09-p134.svg`, 8, 1)[0][0].slice(0, 8)) P.push([(315.2 - y) * (25 / 23.4), z(x)]);
+  P.push([0, z(412.7)]);
+  // Выемка: дуга чертежа, радиус из хорды 23,7 и глубины 7,5
+  const a = 11.85 * s, d = 7.5 * s, r = (a * a + d * d) / (2 * d);
+  const body = lathe(P, 96).subtract(rod(r, -40, 40, 96).rotate([90, 0, 0]).translate([25 - d + r, 0, z(439.75)]));
+  const half = [[body, M.metal], [rod(21.8, G, G + 1, 64), M.rubber]];
+  await save('A-SK-09', group('front', ...parts(half, (m) => m)), group('back', ...parts(half, flip)), group('bolts', ...parts([bolt(3)], (m) => m)));
+}
+/* A-SK-05: кноб 50 × 30, контур вращения из чертежа */
+{
+  const c = contours(`${svgDir}/A-SK-05-p136.svg`, 8, 1)[18][0].slice(1, 32), s = 25 / 35.1;
+  const body = lathe([[0, G + 1], ...c.map(([x, y]) => [(y - 398.7) * s, G + 1 + (486.2 - x) * s]), [0, G + 1 + 42.1 * s]], 96);
+  const half = [[body, M.metal], [rod(12, G, G + 1, 48), M.rubber]];
+  await save('A-SK-05', group('front', ...parts(half, (m) => m)), group('back', ...parts(half, flip)), group('bolts', ...parts([bolt(4)], (m) => m)));
+}
+
+/* Каретки. Верхняя кромка стекла при y = 0, ролик над ней, ось ролика вдоль Z */
+/** Планка с дугой внизу (и вверху): ось дуги cy, радиус r */
+const strip = (r, cy, top, z0, z1, c = 0.4, round = false) => {
+  const pts = [];
+  for (let k = 0; k <= 24; k++) { const a = Math.PI + (k * Math.PI) / 24; pts.push([r * Math.cos(a), cy + r * Math.sin(a)]); }
+  if (round) for (let k = 0; k <= 24; k++) { const a = (k * Math.PI) / 24; pts.push([r * Math.cos(a), top - r + r * Math.sin(a)]); } else pts.push([r, top], [-r, top]);
+  return plate(pts, z0, z1, c);
+};
+const onAxis = (y) => (m) => m.translate([0, y, 0]);
+/** Изогнутый упор над стеклом: дуга из чертежа, толщина t */
+const crest = (w, y0, h, t, z0, z1) => {
+  const arc = (d) => Array.from({ length: 17 }, (_, i) => { const x = -1 + i / 8; return [x * (w - (d ? 0.3 : 0)), y0 + h * (1 - x * x) - d]; });
+  return ext(poly([...arc(0), ...arc(t).reverse()]), z1 - z0, z0);
+};
+/* A-B-S-004-1: ролик Ø43, два отверстия Ø14 в 18 и 40 мм от кромки */
+{
+  const s = 1.175, z = (x) => (533.4 - x) * s, Y = 55.9, up = onAxis(Y), R = 21.5, g = 17.9, W = 14.5;
+  const wheel = [
+    [disc(R, z(523.2), z(521.9), 0.4, 80), M.metal], [disc(R, z(538), z(536.8), 0.3, 80), M.metal],
+    [lathe([[0, z(536.8)], [R - 0.2, z(536.8)], [R - 0.2, z(534.4)], [g, z(534.4)], [g, z(525.5)], [R - 0.2, z(525.5)], [R - 0.2, z(523.2)], [0, z(523.2)]], 80), M.plastic],
+    [rod(7.5, z(539.7), z(538), 40), M.metal], [rod(12.7, z(539.7), z(538.9), 48), M.metal],
+    [lathe([[0, z(547.3)], [10.1, z(547.3)], [12.75, z(545.7)], [12.75, z(544.4)], [0, z(544.4)]], 64), M.metal]];
+  const arm = strip(W, -40, Y + 14.45, z(544.4), z(539.7), 0.4, true).add(strip(W, -40, 1, z(543), -5.4, 0.3)).add(box(-W, 1, z(543), W, 6, 10.5, 0.4));
+  const holes = [-18, -40];
+  let front = strip(W, -40, 0, 6, 10.6);
+  for (const y of holes) front = front.subtract(rod(6.2, 8.4, 11, 48).translate([0, y, 0]));
+  const screw = disc(6, 8.2, 10.3, 0.4, 48).subtract(hexCut(6, 8.9, 11));
+  await save('A-B-S-004-1',
+    group('roller', ...parts(wheel, up)),
+    group('body', mesh(arm, M.metal), mesh(crest(12, 5.2, 4.4, 1.2, -3.4, 8.6), M.metal), mesh(strip(W - 0.5, -40, -0.5, -5.4, -4, 0.1), M.rubber)),
+    group('clamp', mesh(front, M.metal), mesh(strip(W - 0.5, -40, -0.5, 4, 6, 0.1), M.rubber), ...holes.flatMap((y) => [mesh(screw.translate([0, y, 0]), M.face), mesh(rod(6.5, -5.4, 6, 40).translate([0, y, 0]), M.plastic)])));
+}
+/* A-B-S-005-1: ролик Ø55, одно отверстие Ø18 в 31 мм от кромки, до оси ролика 92 мм */
+{
+  const s = 1.18, z = (x) => (x - 500.7) * s, up = onAxis(61), W = 15;
+  const face = disc(27.5, z(510), z(511.3), 0.4, 96).subtract(rod(15.4, z(510.9), 20, 72).subtract(rod(14.9, 0, 20, 72)));
+  const pins = [-7, 7].map((y) => rod(1.7, z(510.3), 20, 20).translate([0, y, 0]));
+  const wheel = [
+    [pins.reduce((a, b) => a.subtract(b), face), M.metal],
+    [lathe([[0, z(491)], [27.1, z(491)], [27.5, z(491.4)], [27.5, z(496.7)], [22.5, z(496.7)], [22.5, z(505.6)], [27.5, z(505.6)], [27.5, z(510)], [0, z(510)]], 96), M.plastic],
+    [lathe([[0, z(486.7)], [14, z(486.7)], [16, z(488.4)], [16, z(491)], [0, z(491)]], 64), M.metal]];
+  const button = lathe([[0, z(477.4)], [9.5, z(477.4)], [13, z(479.1)], [13, z(479.9)], [0, z(479.9)]], 64);
+  const arm = strip(W, -31, 76.2, z(479.9), z(486.7), 0.4, true).add(strip(W, -31, 1.5, z(486), -5, 0.3)).add(box(-W, 1.5, z(486), W, 7.55, z(512.2), 0.4));
+  const front = strip(W, -31, 0, 5, 10).subtract(rod(6.2, 8, 11, 48).translate([0, -31, 0]));
+  await save('A-B-S-005-1',
+    group('roller', ...parts(wheel, up)),
+    group('body', mesh(arm, M.metal), mesh(crest(12.5, 6.2, 3.2, 1.2, z(496), z(506.2)), M.metal), mesh(button.translate([0, 61, 0]), M.metal), mesh(button.translate([0, -31, 0]), M.metal), mesh(strip(W - 0.5, -31, -0.5, -5, -4, 0.1), M.rubber)),
+    group('clamp', mesh(front, M.metal), mesh(strip(W - 0.5, -31, -0.5, 4, 5, 0.1), M.rubber), mesh(rod(8, -5, 5, 48).translate([0, -31, 0]), M.plastic), mesh(disc(6, 7.8, 9.7, 0.4, 48).subtract(hexCut(6, 8.5, 11)).translate([0, -31, 0]), M.face)));
+}
+/* A-B-S-005-3: крепёж стекла к штанге, отверстие в стекле Ø28 */
+{
+  const s = 34 / 48.1;
+  let head = lathe([[0, 5.4], [17, 5.4], [17, 6.5], [14.5, 8.4], [0, 8.4]], 72);
+  for (const x of [-7, 7]) head = head.subtract(rod(1.6, 6.2, 10, 20).translate([x, 0, 0]));
+  await save('A-B-S-005-3',
+    group('front', mesh(rod(17, G, 5.4, 64), M.rubber), mesh(head, M.metal)),
+    group('back', mesh(rod(17, -5.4, -G, 64), M.rubber), mesh(disc(17, -5.4 - 5 * s, -5.4, 0.3, 72), M.metal), mesh(rod(7, -5.4 - 17.7 * s, -5.4 - 5 * s, 48), M.metal),
+      mesh(box(-12.5, -12.5, -5.4 - 24.1 * s, 12.5, 12.5, -5.4 - 17.7 * s, 0.4), M.metal), mesh(rod(13.2, -G, G, 64), M.plastic)));
+}
+/* A-B-LS-216: стопор на штангу 30 × 10, сверху отверстие Ø8 под пруток */
+{
+  const [b, k] = drill(box(-8, -41, 0, 8, 41, 19, 0.3).subtract(boxAt(-5.25, -36.2, -1, 5.25, -5.2, 20)).subtract(rod(4, -1, 20, 40).translate([0, 32.5, 0])), [[1.5, 3, onTop(0, 41, 9.5)]]);
+  const p = [[0, 18], [5, 18], [5, 25]];
+  for (let i = 1; i <= 6; i++) { const t = i / 6; p.push([5 * (1 - t), 25 + 1.8 * (1 - (1 - t) ** 2)]); }
+  await save('A-B-LS-216', mesh(b, M.metal), mesh(lathe(p, 40).translate([0, 9.9, 0]), M.rubber), ...k);
+}
+
 await writeFile(`${outDir}/profiles.json`, JSON.stringify(profiles));
