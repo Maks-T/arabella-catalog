@@ -42,7 +42,7 @@ trap 'rm -rf "$tmp"' EXIT
 export GIT_INDEX_FILE="$tmp/index"
 (cd dist && git --git-dir="$git_dir" --work-tree=. add -A -f .)
 tree="$(git write-tree)"
-echo "Ветка: $remote/$branch, файлов: $(git ls-files --cached | wc -l | tr -d ' ')"
+echo "Ветка: $remote/$branch, файлов: $(git ls-tree -r --full-tree --name-only "$tree" | wc -l | tr -d ' ')"
 
 if [[ -n "$old" && "$(git rev-parse "$old^{tree}")" == "$tree" ]]; then
   echo "Изменений нет, выкладывать нечего."

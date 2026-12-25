@@ -1,0 +1,1399 @@
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" viewBox="286.19 712.16 251.00 75.33" width="502" height="151"><defs><g id="glyph-5-4">
+<path d="M 1.796 -4.140 L 1.109 -3.562 C 1.054 -3.519 0.992 -3.5 0.921 -3.5 C 0.753 -3.5 0.687 -3.582 0.718 -3.75 C 0.726 -3.812 0.765 -3.867 0.828 -3.921 L 1.984 -4.906 C 2.054 -4.968 2.128 -5 2.203 -5 C 2.367 -5 2.437 -4.914 2.406 -4.75 L 1.593 -0.25 C 1.562 -0.082 1.460 0 1.296 0 C 1.128 0 1.062 -0.082 1.093 -0.25 Z M 1.796 -4.140 "/>
+</g>
+<clipPath id="clip-46">
+<path clip-rule="evenodd" d="M 402.742 743.589 L 402.777 743.769 L 402.882 744.039 L 403.074 744.363 L 403.371 744.75 L 429.347 744.75 L 429.347 735.464 L 403.371 735.464 L 403.390 735.742 L 403.355 735.972 L 403.281 736.167 L 403.175 736.332 L 403.062 736.476 L 402.949 736.597 L 402.925 736.625 L 402.851 736.710 L 402.781 736.816 L 402.75 736.925 L 402.75 737.031 L 402.773 737.136 L 402.812 737.242 L 402.855 737.343 L 402.890 737.445 L 402.910 737.542 L 402.906 737.632 L 402.867 737.722 L 402.804 737.804 L 402.726 737.890 L 402.636 737.968 L 402.550 738.050 L 402.468 738.132 L 402.410 738.214 L 402.375 738.300 L 402.375 738.394 L 402.402 738.488 L 402.449 738.582 L 402.507 738.679 L 402.574 738.777 L 402.636 738.875 L 402.687 738.968 L 402.722 739.054 L 402.730 739.140 L 402.722 739.226 L 402.703 739.308 L 402.679 739.394 L 402.656 739.484 L 402.644 739.585 L 402.644 739.695 L 402.671 739.816 L 402.722 739.953 L 402.792 740.101 L 402.796 740.109 L 402.875 740.253 L 402.960 740.414 L 403.035 740.574 L 403.093 740.730 L 403.125 740.878 L 403.121 741.019 L 403.074 741.144 L 402.996 741.257 L 402.890 741.363 L 402.777 741.460 L 402.660 741.558 L 402.554 741.656 L 402.472 741.757 L 402.433 741.847 L 402.425 741.863 L 402.421 741.980 L 402.449 742.105 L 402.503 742.234 L 402.570 742.367 L 402.644 742.503 L 402.710 742.644 L 402.757 742.781 L 402.781 742.917 L 402.777 743.058 L 402.75 743.199 L 402.730 743.359 L 402.730 743.546 Z M 402.742 743.589 "/>
+</clipPath>
+<clipPath id="clip-23">
+<path clip-rule="nonzero" d="M 332 719 L 374 719 L 374 774 L 332 774 Z M 332 719 "/>
+</clipPath>
+<clipPath id="clip-22">
+<path clip-rule="evenodd" d="M 330.238 719.269 L 289.187 719.269 L 289.187 773.800 L 330.238 773.800 Z M 309.714 737.246 C 304.582 737.246 300.425 741.406 300.425 746.535 C 300.425 751.664 304.582 755.824 309.714 755.824 C 314.843 755.824 319 751.664 319 746.535 C 319 741.406 314.843 737.246 309.714 737.246 "/>
+</clipPath>
+<clipPath id="clip-45">
+<path clip-rule="nonzero" d="M 402 735 L 430 735 L 430 745 L 402 745 Z M 402 735 "/>
+</clipPath>
+<clipPath id="clip-24">
+<path clip-rule="evenodd" d="M 332.894 719.269 L 373.945 719.269 L 373.945 773.800 L 332.894 773.800 Z M 353.421 737.246 C 358.550 737.246 362.710 741.406 362.710 746.535 C 362.710 751.664 358.550 755.824 353.421 755.824 C 348.292 755.824 344.132 751.664 344.132 746.535 C 344.132 741.406 348.292 737.246 353.421 737.246 "/>
+</clipPath>
+<clipPath id="clip-43">
+<path clip-rule="nonzero" d="M 469 735 L 489 735 L 489 745 L 469 745 Z M 469 735 "/>
+</clipPath>
+<clipPath id="clip-50">
+<path clip-rule="evenodd" d="M 533.816 736.566 L 533.781 736.386 L 533.671 736.117 L 533.480 735.792 L 533.187 735.402 L 507.210 735.402 L 507.210 744.691 L 533.187 744.691 L 533.167 744.414 L 533.203 744.183 L 533.277 743.988 L 533.378 743.820 L 533.496 743.679 L 533.605 743.554 L 533.632 743.527 L 533.707 743.445 L 533.777 743.339 L 533.808 743.230 L 533.804 743.125 L 533.781 743.019 L 533.746 742.914 L 533.703 742.812 L 533.667 742.710 L 533.648 742.613 L 533.652 742.519 L 533.691 742.433 L 533.753 742.347 L 533.832 742.265 L 533.921 742.187 L 534.007 742.105 L 534.085 742.023 L 534.148 741.941 L 534.183 741.851 L 534.183 741.761 L 534.156 741.667 L 534.109 741.570 L 534.050 741.472 L 533.984 741.375 L 533.921 741.281 L 533.871 741.187 L 533.835 741.097 L 533.824 741.011 L 533.832 740.929 L 533.851 740.847 L 533.878 740.761 L 533.898 740.667 L 533.914 740.570 L 533.910 740.460 L 533.886 740.339 L 533.835 740.203 L 533.757 740.046 L 533.679 739.902 L 533.597 739.742 L 533.519 739.582 L 533.460 739.425 L 533.429 739.273 L 533.433 739.136 L 533.480 739.011 L 533.562 738.898 L 533.664 738.792 L 533.781 738.691 L 533.894 738.593 L 534 738.5 L 534.082 738.398 L 534.125 738.304 L 534.132 738.289 L 534.136 738.175 L 534.109 738.050 L 534.054 737.921 L 533.984 737.789 L 533.914 737.648 L 533.847 737.511 L 533.796 737.371 L 533.773 737.234 L 533.781 737.097 L 533.804 736.957 L 533.828 736.796 L 533.824 736.609 Z M 533.816 736.566 "/>
+</clipPath>
+<g id="glyph-5-10">
+<path d="M 2.5 -2.5 L 2.718 -3.75 C 2.757 -3.957 2.718 -4.132 2.593 -4.281 C 2.476 -4.425 2.316 -4.5 2.109 -4.5 C 1.898 -4.5 1.707 -4.425 1.531 -4.281 C 1.363 -4.132 1.257 -3.957 1.218 -3.75 L 1.140 -3.25 C 1.097 -3.039 1.132 -2.863 1.25 -2.718 C 1.375 -2.570 1.539 -2.5 1.75 -2.5 Z M 0.796 0 C 0.734 0 0.679 -0.023 0.640 -0.078 C 0.597 -0.128 0.582 -0.187 0.593 -0.25 C 0.613 -0.363 0.664 -0.437 0.75 -0.468 C 0.945 -0.531 1.113 -0.597 1.25 -0.671 C 1.843 -1.023 2.222 -1.468 2.390 -2 L 1.656 -2 C 1.312 -2 1.039 -2.117 0.843 -2.359 C 0.644 -2.609 0.578 -2.906 0.640 -3.25 L 0.718 -3.75 C 0.781 -4.093 0.953 -4.382 1.234 -4.625 C 1.523 -4.875 1.847 -5 2.203 -5 C 2.546 -5 2.816 -4.878 3.015 -4.640 C 3.210 -4.398 3.281 -4.101 3.218 -3.75 L 2.953 -2.25 C 2.796 -1.406 2.281 -0.734 1.406 -0.234 C 1.125 -0.078 0.921 0 0.796 0 Z M 0.796 0 "/>
+</g>
+<clipPath id="clip-49">
+<path clip-rule="nonzero" d="M 507 735 L 535 735 L 535 745 L 507 745 Z M 507 735 "/>
+</clipPath>
+<g id="glyph-5-2">
+<path d="M 0.546 -2.75 L 0.906 -4.75 C 0.937 -4.914 1.035 -5 1.203 -5 L 2.937 -5 C 3.101 -5 3.175 -4.914 3.156 -4.75 C 3.125 -4.582 3.023 -4.5 2.859 -4.5 L 1.359 -4.5 L 1.093 -3 L 1.843 -3 C 2.187 -3 2.457 -2.875 2.656 -2.625 C 2.851 -2.382 2.921 -2.093 2.859 -1.75 L 2.765 -1.25 C 2.703 -0.906 2.523 -0.609 2.234 -0.359 C 1.953 -0.117 1.640 0 1.296 0 L 0.296 0 C 0.128 0 0.062 -0.082 0.093 -0.25 C 0.125 -0.414 0.222 -0.5 0.390 -0.5 L 1.390 -0.5 C 1.597 -0.5 1.785 -0.570 1.953 -0.718 C 2.128 -0.863 2.234 -1.039 2.265 -1.25 L 2.359 -1.75 C 2.398 -1.957 2.359 -2.132 2.234 -2.281 C 2.117 -2.425 1.957 -2.5 1.75 -2.5 L 0.75 -2.5 C 0.582 -2.5 0.515 -2.582 0.546 -2.75 Z M 0.546 -2.75 "/>
+</g>
+<clipPath id="clip-47">
+<path clip-rule="nonzero" d="M 448 735 L 468 735 L 468 745 L 448 745 Z M 448 735 "/>
+</clipPath>
+<linearGradient id="linear-pattern-8" gradientUnits="userSpaceOnUse" x1="324.212" y1="64.606" x2="295.965" y2="125.198" gradientTransform="matrix(0.998, 0, 0, -0.998, 0, 841.323)">
+<stop offset="0" stop-color="rgb(32.156%, 74.510%, 76.470%)" stop-opacity="1"/>
+<stop offset="0.125" stop-color="rgb(32.156%, 74.510%, 76.470%)" stop-opacity="1"/>
+<stop offset="0.187" stop-color="rgb(32.156%, 74.510%, 76.470%)" stop-opacity="1"/>
+<stop offset="0.191" stop-color="rgb(33.724%, 74.510%, 76.863%)" stop-opacity="1"/>
+<stop offset="0.195" stop-color="rgb(34.509%, 74.902%, 76.863%)" stop-opacity="1"/>
+<stop offset="0.199" stop-color="rgb(35.293%, 74.902%, 76.863%)" stop-opacity="1"/>
+<stop offset="0.203" stop-color="rgb(36.470%, 75.294%, 77.255%)" stop-opacity="1"/>
+<stop offset="0.207" stop-color="rgb(37.254%, 75.686%, 77.255%)" stop-opacity="1"/>
+<stop offset="0.210" stop-color="rgb(38.038%, 75.686%, 77.255%)" stop-opacity="1"/>
+<stop offset="0.214" stop-color="rgb(38.430%, 75.686%, 77.647%)" stop-opacity="1"/>
+<stop offset="0.218" stop-color="rgb(39.215%, 76.078%, 77.647%)" stop-opacity="1"/>
+<stop offset="0.222" stop-color="rgb(40.391%, 76.470%, 78.039%)" stop-opacity="1"/>
+<stop offset="0.226" stop-color="rgb(40.783%, 76.470%, 78.039%)" stop-opacity="1"/>
+<stop offset="0.230" stop-color="rgb(41.567%, 76.863%, 78.431%)" stop-opacity="1"/>
+<stop offset="0.234" stop-color="rgb(41.960%, 76.863%, 78.431%)" stop-opacity="1"/>
+<stop offset="0.238" stop-color="rgb(42.744%, 76.863%, 78.823%)" stop-opacity="1"/>
+<stop offset="0.242" stop-color="rgb(43.920%, 77.255%, 78.823%)" stop-opacity="1"/>
+<stop offset="0.246" stop-color="rgb(44.313%, 77.647%, 79.216%)" stop-opacity="1"/>
+<stop offset="0.25" stop-color="rgb(45.097%, 77.647%, 79.608%)" stop-opacity="1"/>
+<stop offset="0.253" stop-color="rgb(45.489%, 78.039%, 79.608%)" stop-opacity="1"/>
+<stop offset="0.257" stop-color="rgb(45.881%, 78.039%, 80.000%)" stop-opacity="1"/>
+<stop offset="0.261" stop-color="rgb(47.058%, 78.431%, 80.000%)" stop-opacity="1"/>
+<stop offset="0.265" stop-color="rgb(47.842%, 78.431%, 80.392%)" stop-opacity="1"/>
+<stop offset="0.269" stop-color="rgb(48.234%, 78.823%, 80.392%)" stop-opacity="1"/>
+<stop offset="0.273" stop-color="rgb(48.626%, 78.823%, 80.392%)" stop-opacity="1"/>
+<stop offset="0.277" stop-color="rgb(49.411%, 78.823%, 80.392%)" stop-opacity="1"/>
+<stop offset="0.281" stop-color="rgb(49.803%, 79.216%, 80.784%)" stop-opacity="1"/>
+<stop offset="0.285" stop-color="rgb(50.588%, 79.608%, 80.784%)" stop-opacity="1"/>
+<stop offset="0.289" stop-color="rgb(51.373%, 79.608%, 81.176%)" stop-opacity="1"/>
+<stop offset="0.292" stop-color="rgb(51.765%, 80.000%, 81.176%)" stop-opacity="1"/>
+<stop offset="0.296" stop-color="rgb(52.157%, 80.000%, 81.568%)" stop-opacity="1"/>
+<stop offset="0.300" stop-color="rgb(52.549%, 80.000%, 81.568%)" stop-opacity="1"/>
+<stop offset="0.304" stop-color="rgb(53.334%, 80.392%, 81.961%)" stop-opacity="1"/>
+<stop offset="0.308" stop-color="rgb(53.726%, 80.392%, 81.961%)" stop-opacity="1"/>
+<stop offset="0.312" stop-color="rgb(54.510%, 80.784%, 82.353%)" stop-opacity="1"/>
+<stop offset="0.316" stop-color="rgb(54.902%, 80.784%, 82.353%)" stop-opacity="1"/>
+<stop offset="0.320" stop-color="rgb(55.686%, 81.176%, 82.745%)" stop-opacity="1"/>
+<stop offset="0.324" stop-color="rgb(56.079%, 81.176%, 82.745%)" stop-opacity="1"/>
+<stop offset="0.328" stop-color="rgb(56.471%, 81.568%, 83.137%)" stop-opacity="1"/>
+<stop offset="0.332" stop-color="rgb(56.863%, 81.568%, 83.137%)" stop-opacity="1"/>
+<stop offset="0.335" stop-color="rgb(57.255%, 81.961%, 83.137%)" stop-opacity="1"/>
+<stop offset="0.339" stop-color="rgb(58.432%, 81.961%, 83.529%)" stop-opacity="1"/>
+<stop offset="0.343" stop-color="rgb(58.824%, 82.353%, 83.529%)" stop-opacity="1"/>
+<stop offset="0.347" stop-color="rgb(59.216%, 82.353%, 83.921%)" stop-opacity="1"/>
+<stop offset="0.351" stop-color="rgb(59.608%, 82.745%, 83.921%)" stop-opacity="1"/>
+<stop offset="0.355" stop-color="rgb(60.000%, 82.745%, 84.313%)" stop-opacity="1"/>
+<stop offset="0.359" stop-color="rgb(60.392%, 82.745%, 84.313%)" stop-opacity="1"/>
+<stop offset="0.363" stop-color="rgb(60.784%, 83.137%, 84.313%)" stop-opacity="1"/>
+<stop offset="0.367" stop-color="rgb(61.177%, 83.137%, 84.706%)" stop-opacity="1"/>
+<stop offset="0.371" stop-color="rgb(62.353%, 83.529%, 84.706%)" stop-opacity="1"/>
+<stop offset="0.375" stop-color="rgb(62.745%, 83.921%, 84.706%)" stop-opacity="1"/>
+<stop offset="0.378" stop-color="rgb(63.137%, 83.921%, 85.098%)" stop-opacity="1"/>
+<stop offset="0.382" stop-color="rgb(63.529%, 83.921%, 85.098%)" stop-opacity="1"/>
+<stop offset="0.386" stop-color="rgb(63.922%, 84.313%, 85.490%)" stop-opacity="1"/>
+<stop offset="0.390" stop-color="rgb(64.314%, 84.313%, 85.490%)" stop-opacity="1"/>
+<stop offset="0.394" stop-color="rgb(64.706%, 84.706%, 85.882%)" stop-opacity="1"/>
+<stop offset="0.398" stop-color="rgb(65.098%, 84.706%, 85.882%)" stop-opacity="1"/>
+<stop offset="0.402" stop-color="rgb(65.490%, 85.098%, 86.274%)" stop-opacity="1"/>
+<stop offset="0.406" stop-color="rgb(65.882%, 85.098%, 86.274%)" stop-opacity="1"/>
+<stop offset="0.410" stop-color="rgb(66.275%, 85.098%, 86.666%)" stop-opacity="1"/>
+<stop offset="0.414" stop-color="rgb(66.667%, 85.490%, 86.666%)" stop-opacity="1"/>
+<stop offset="0.417" stop-color="rgb(67.843%, 85.882%, 86.666%)" stop-opacity="1"/>
+<stop offset="0.421" stop-color="rgb(68.235%, 85.882%, 87.059%)" stop-opacity="1"/>
+<stop offset="0.425" stop-color="rgb(68.627%, 85.882%, 87.059%)" stop-opacity="1"/>
+<stop offset="0.429" stop-color="rgb(69.020%, 86.274%, 87.451%)" stop-opacity="1"/>
+<stop offset="0.433" stop-color="rgb(69.412%, 86.274%, 87.451%)" stop-opacity="1"/>
+<stop offset="0.437" stop-color="rgb(69.804%, 86.666%, 87.843%)" stop-opacity="1"/>
+<stop offset="0.441" stop-color="rgb(70.196%, 86.666%, 87.843%)" stop-opacity="1"/>
+<stop offset="0.445" stop-color="rgb(70.588%, 87.059%, 88.235%)" stop-opacity="1"/>
+<stop offset="0.449" stop-color="rgb(70.980%, 87.059%, 88.235%)" stop-opacity="1"/>
+<stop offset="0.453" stop-color="rgb(71.372%, 87.059%, 88.235%)" stop-opacity="1"/>
+<stop offset="0.457" stop-color="rgb(71.765%, 87.451%, 88.627%)" stop-opacity="1"/>
+<stop offset="0.460" stop-color="rgb(72.157%, 87.451%, 88.627%)" stop-opacity="1"/>
+<stop offset="0.464" stop-color="rgb(72.549%, 87.843%, 88.627%)" stop-opacity="1"/>
+<stop offset="0.468" stop-color="rgb(72.941%, 87.843%, 89.019%)" stop-opacity="1"/>
+<stop offset="0.472" stop-color="rgb(72.941%, 87.843%, 89.019%)" stop-opacity="1"/>
+<stop offset="0.476" stop-color="rgb(73.333%, 88.235%, 89.019%)" stop-opacity="1"/>
+<stop offset="0.480" stop-color="rgb(73.725%, 88.235%, 89.411%)" stop-opacity="1"/>
+<stop offset="0.484" stop-color="rgb(74.118%, 88.627%, 89.411%)" stop-opacity="1"/>
+<stop offset="0.488" stop-color="rgb(74.510%, 88.627%, 89.804%)" stop-opacity="1"/>
+<stop offset="0.492" stop-color="rgb(74.902%, 88.627%, 89.804%)" stop-opacity="1"/>
+<stop offset="0.496" stop-color="rgb(75.294%, 89.019%, 89.804%)" stop-opacity="1"/>
+<stop offset="0.5" stop-color="rgb(75.686%, 89.019%, 90.196%)" stop-opacity="1"/>
+<stop offset="0.503" stop-color="rgb(76.078%, 89.411%, 90.196%)" stop-opacity="1"/>
+<stop offset="0.507" stop-color="rgb(76.470%, 89.411%, 90.588%)" stop-opacity="1"/>
+<stop offset="0.511" stop-color="rgb(76.863%, 89.411%, 90.588%)" stop-opacity="1"/>
+<stop offset="0.515" stop-color="rgb(77.255%, 89.804%, 90.980%)" stop-opacity="1"/>
+<stop offset="0.519" stop-color="rgb(77.647%, 89.804%, 90.980%)" stop-opacity="1"/>
+<stop offset="0.523" stop-color="rgb(78.039%, 89.804%, 90.980%)" stop-opacity="1"/>
+<stop offset="0.527" stop-color="rgb(78.431%, 90.196%, 91.372%)" stop-opacity="1"/>
+<stop offset="0.531" stop-color="rgb(78.823%, 90.196%, 91.372%)" stop-opacity="1"/>
+<stop offset="0.535" stop-color="rgb(78.823%, 90.588%, 91.372%)" stop-opacity="1"/>
+<stop offset="0.539" stop-color="rgb(79.216%, 90.588%, 91.372%)" stop-opacity="1"/>
+<stop offset="0.542" stop-color="rgb(79.608%, 90.588%, 91.764%)" stop-opacity="1"/>
+<stop offset="0.546" stop-color="rgb(80.000%, 90.980%, 91.764%)" stop-opacity="1"/>
+<stop offset="0.550" stop-color="rgb(80.392%, 90.980%, 91.764%)" stop-opacity="1"/>
+<stop offset="0.554" stop-color="rgb(80.784%, 91.372%, 92.156%)" stop-opacity="1"/>
+<stop offset="0.558" stop-color="rgb(81.176%, 91.372%, 92.156%)" stop-opacity="1"/>
+<stop offset="0.562" stop-color="rgb(81.568%, 91.372%, 92.549%)" stop-opacity="1"/>
+<stop offset="0.566" stop-color="rgb(81.961%, 91.764%, 92.549%)" stop-opacity="1"/>
+<stop offset="0.570" stop-color="rgb(82.353%, 91.764%, 92.549%)" stop-opacity="1"/>
+<stop offset="0.574" stop-color="rgb(82.353%, 92.156%, 92.941%)" stop-opacity="1"/>
+<stop offset="0.578" stop-color="rgb(82.745%, 92.156%, 92.941%)" stop-opacity="1"/>
+<stop offset="0.582" stop-color="rgb(83.137%, 92.156%, 93.333%)" stop-opacity="1"/>
+<stop offset="0.585" stop-color="rgb(83.137%, 92.156%, 93.333%)" stop-opacity="1"/>
+<stop offset="0.589" stop-color="rgb(83.529%, 92.549%, 93.333%)" stop-opacity="1"/>
+<stop offset="0.593" stop-color="rgb(83.921%, 92.549%, 93.725%)" stop-opacity="1"/>
+<stop offset="0.597" stop-color="rgb(84.313%, 92.941%, 93.725%)" stop-opacity="1"/>
+<stop offset="0.601" stop-color="rgb(84.706%, 92.941%, 93.725%)" stop-opacity="1"/>
+<stop offset="0.605" stop-color="rgb(84.706%, 92.941%, 93.725%)" stop-opacity="1"/>
+<stop offset="0.609" stop-color="rgb(85.098%, 93.333%, 94.117%)" stop-opacity="1"/>
+<stop offset="0.613" stop-color="rgb(85.490%, 93.333%, 94.117%)" stop-opacity="1"/>
+<stop offset="0.617" stop-color="rgb(85.882%, 93.333%, 94.117%)" stop-opacity="1"/>
+<stop offset="0.621" stop-color="rgb(85.882%, 93.333%, 94.117%)" stop-opacity="1"/>
+<stop offset="0.625" stop-color="rgb(86.274%, 93.725%, 94.509%)" stop-opacity="1"/>
+<stop offset="0.628" stop-color="rgb(86.666%, 93.725%, 94.509%)" stop-opacity="1"/>
+<stop offset="0.632" stop-color="rgb(87.059%, 94.117%, 94.902%)" stop-opacity="1"/>
+<stop offset="0.636" stop-color="rgb(87.059%, 94.117%, 94.902%)" stop-opacity="1"/>
+<stop offset="0.640" stop-color="rgb(87.451%, 94.117%, 94.902%)" stop-opacity="1"/>
+<stop offset="0.644" stop-color="rgb(87.843%, 94.509%, 95.294%)" stop-opacity="1"/>
+<stop offset="0.648" stop-color="rgb(87.843%, 94.509%, 95.294%)" stop-opacity="1"/>
+<stop offset="0.652" stop-color="rgb(88.235%, 94.509%, 95.294%)" stop-opacity="1"/>
+<stop offset="0.656" stop-color="rgb(88.627%, 94.902%, 95.686%)" stop-opacity="1"/>
+<stop offset="0.660" stop-color="rgb(89.019%, 94.902%, 95.686%)" stop-opacity="1"/>
+<stop offset="0.664" stop-color="rgb(89.019%, 94.902%, 95.686%)" stop-opacity="1"/>
+<stop offset="0.667" stop-color="rgb(89.411%, 95.294%, 95.686%)" stop-opacity="1"/>
+<stop offset="0.671" stop-color="rgb(89.411%, 95.294%, 95.686%)" stop-opacity="1"/>
+<stop offset="0.675" stop-color="rgb(89.804%, 95.294%, 96.078%)" stop-opacity="1"/>
+<stop offset="0.679" stop-color="rgb(90.196%, 95.686%, 96.078%)" stop-opacity="1"/>
+<stop offset="0.683" stop-color="rgb(90.588%, 95.686%, 96.078%)" stop-opacity="1"/>
+<stop offset="0.687" stop-color="rgb(90.588%, 95.686%, 96.078%)" stop-opacity="1"/>
+<stop offset="0.691" stop-color="rgb(90.980%, 95.686%, 96.470%)" stop-opacity="1"/>
+<stop offset="0.695" stop-color="rgb(90.980%, 96.078%, 96.470%)" stop-opacity="1"/>
+<stop offset="0.699" stop-color="rgb(91.372%, 96.078%, 96.470%)" stop-opacity="1"/>
+<stop offset="0.703" stop-color="rgb(91.764%, 96.078%, 96.862%)" stop-opacity="1"/>
+<stop offset="0.707" stop-color="rgb(91.764%, 96.078%, 96.862%)" stop-opacity="1"/>
+<stop offset="0.710" stop-color="rgb(92.156%, 96.470%, 96.862%)" stop-opacity="1"/>
+<stop offset="0.714" stop-color="rgb(92.549%, 96.470%, 97.254%)" stop-opacity="1"/>
+<stop offset="0.718" stop-color="rgb(92.549%, 96.470%, 97.254%)" stop-opacity="1"/>
+<stop offset="0.722" stop-color="rgb(92.549%, 96.862%, 97.254%)" stop-opacity="1"/>
+<stop offset="0.726" stop-color="rgb(92.941%, 96.862%, 97.647%)" stop-opacity="1"/>
+<stop offset="0.730" stop-color="rgb(93.333%, 96.862%, 97.647%)" stop-opacity="1"/>
+<stop offset="0.734" stop-color="rgb(93.333%, 96.862%, 97.647%)" stop-opacity="1"/>
+<stop offset="0.738" stop-color="rgb(93.725%, 97.254%, 97.647%)" stop-opacity="1"/>
+<stop offset="0.742" stop-color="rgb(94.117%, 97.254%, 97.647%)" stop-opacity="1"/>
+<stop offset="0.746" stop-color="rgb(94.117%, 97.254%, 97.647%)" stop-opacity="1"/>
+<stop offset="0.75" stop-color="rgb(94.509%, 97.647%, 97.647%)" stop-opacity="1"/>
+<stop offset="0.753" stop-color="rgb(94.117%, 97.647%, 98.039%)" stop-opacity="1"/>
+<stop offset="0.757" stop-color="rgb(94.509%, 97.647%, 98.039%)" stop-opacity="1"/>
+<stop offset="0.761" stop-color="rgb(94.902%, 97.647%, 98.039%)" stop-opacity="1"/>
+<stop offset="0.765" stop-color="rgb(94.902%, 97.647%, 98.039%)" stop-opacity="1"/>
+<stop offset="0.769" stop-color="rgb(95.294%, 98.039%, 98.431%)" stop-opacity="1"/>
+<stop offset="0.773" stop-color="rgb(95.294%, 98.039%, 98.431%)" stop-opacity="1"/>
+<stop offset="0.777" stop-color="rgb(95.686%, 98.039%, 98.431%)" stop-opacity="1"/>
+<stop offset="0.781" stop-color="rgb(96.078%, 98.039%, 98.431%)" stop-opacity="1"/>
+<stop offset="0.785" stop-color="rgb(96.078%, 98.039%, 98.823%)" stop-opacity="1"/>
+<stop offset="0.789" stop-color="rgb(96.078%, 98.431%, 98.823%)" stop-opacity="1"/>
+<stop offset="0.796" stop-color="rgb(96.078%, 98.431%, 98.823%)" stop-opacity="1"/>
+<stop offset="0.804" stop-color="rgb(96.470%, 98.431%, 98.823%)" stop-opacity="1"/>
+<stop offset="0.812" stop-color="rgb(96.862%, 98.431%, 99.215%)" stop-opacity="1"/>
+<stop offset="0.875" stop-color="rgb(96.862%, 98.431%, 99.215%)" stop-opacity="1"/>
+<stop offset="1" stop-color="rgb(96.862%, 98.431%, 99.215%)" stop-opacity="1"/>
+</linearGradient>
+<clipPath id="clip-44">
+<path clip-rule="evenodd" d="M 488.339 744.75 L 470.800 744.75 L 469.550 743.589 L 469.550 736.625 L 470.800 735.464 L 488.339 735.464 Z M 488.339 744.75 "/>
+</clipPath>
+<linearGradient id="linear-pattern-22" gradientUnits="userSpaceOnUse" x1="512.103" y1="94.756" x2="520.491" y2="112.737" gradientTransform="matrix(0.998, 0, 0, -0.998, 0, 841.323)">
+<stop offset="0" stop-color="rgb(35.293%, 70.196%, 69.412%)" stop-opacity="1"/>
+<stop offset="0.003" stop-color="rgb(36.077%, 70.196%, 69.412%)" stop-opacity="1"/>
+<stop offset="0.007" stop-color="rgb(36.470%, 70.588%, 69.804%)" stop-opacity="1"/>
+<stop offset="0.011" stop-color="rgb(37.254%, 70.588%, 69.804%)" stop-opacity="1"/>
+<stop offset="0.015" stop-color="rgb(37.646%, 70.980%, 69.804%)" stop-opacity="1"/>
+<stop offset="0.019" stop-color="rgb(38.430%, 70.980%, 69.804%)" stop-opacity="1"/>
+<stop offset="0.023" stop-color="rgb(38.822%, 70.980%, 70.196%)" stop-opacity="1"/>
+<stop offset="0.027" stop-color="rgb(38.822%, 70.980%, 70.196%)" stop-opacity="1"/>
+<stop offset="0.031" stop-color="rgb(39.607%, 71.372%, 70.588%)" stop-opacity="1"/>
+<stop offset="0.035" stop-color="rgb(39.999%, 71.765%, 70.980%)" stop-opacity="1"/>
+<stop offset="0.039" stop-color="rgb(40.783%, 71.765%, 70.980%)" stop-opacity="1"/>
+<stop offset="0.042" stop-color="rgb(41.175%, 72.157%, 70.980%)" stop-opacity="1"/>
+<stop offset="0.046" stop-color="rgb(41.567%, 72.157%, 71.372%)" stop-opacity="1"/>
+<stop offset="0.050" stop-color="rgb(42.352%, 72.549%, 71.372%)" stop-opacity="1"/>
+<stop offset="0.054" stop-color="rgb(42.744%, 72.549%, 71.765%)" stop-opacity="1"/>
+<stop offset="0.058" stop-color="rgb(43.136%, 72.941%, 71.765%)" stop-opacity="1"/>
+<stop offset="0.062" stop-color="rgb(43.920%, 72.941%, 72.157%)" stop-opacity="1"/>
+<stop offset="0.066" stop-color="rgb(44.313%, 72.941%, 72.157%)" stop-opacity="1"/>
+<stop offset="0.070" stop-color="rgb(44.705%, 73.333%, 72.549%)" stop-opacity="1"/>
+<stop offset="0.074" stop-color="rgb(44.705%, 73.333%, 72.549%)" stop-opacity="1"/>
+<stop offset="0.078" stop-color="rgb(45.097%, 73.333%, 72.941%)" stop-opacity="1"/>
+<stop offset="0.082" stop-color="rgb(45.881%, 73.725%, 72.941%)" stop-opacity="1"/>
+<stop offset="0.085" stop-color="rgb(46.273%, 73.725%, 72.941%)" stop-opacity="1"/>
+<stop offset="0.089" stop-color="rgb(46.665%, 74.118%, 73.333%)" stop-opacity="1"/>
+<stop offset="0.093" stop-color="rgb(47.058%, 74.118%, 73.333%)" stop-opacity="1"/>
+<stop offset="0.097" stop-color="rgb(47.842%, 74.510%, 73.725%)" stop-opacity="1"/>
+<stop offset="0.101" stop-color="rgb(48.234%, 74.902%, 73.725%)" stop-opacity="1"/>
+<stop offset="0.105" stop-color="rgb(49.018%, 74.902%, 74.118%)" stop-opacity="1"/>
+<stop offset="0.109" stop-color="rgb(49.411%, 75.294%, 74.118%)" stop-opacity="1"/>
+<stop offset="0.113" stop-color="rgb(49.803%, 75.294%, 74.510%)" stop-opacity="1"/>
+<stop offset="0.117" stop-color="rgb(49.803%, 75.294%, 74.510%)" stop-opacity="1"/>
+<stop offset="0.121" stop-color="rgb(50.196%, 75.294%, 74.902%)" stop-opacity="1"/>
+<stop offset="0.125" stop-color="rgb(50.588%, 75.686%, 74.902%)" stop-opacity="1"/>
+<stop offset="0.128" stop-color="rgb(50.981%, 75.686%, 74.902%)" stop-opacity="1"/>
+<stop offset="0.132" stop-color="rgb(51.765%, 76.078%, 75.294%)" stop-opacity="1"/>
+<stop offset="0.136" stop-color="rgb(52.157%, 76.078%, 75.294%)" stop-opacity="1"/>
+<stop offset="0.140" stop-color="rgb(52.549%, 76.078%, 75.294%)" stop-opacity="1"/>
+<stop offset="0.144" stop-color="rgb(52.941%, 76.470%, 75.686%)" stop-opacity="1"/>
+<stop offset="0.148" stop-color="rgb(52.941%, 76.470%, 75.686%)" stop-opacity="1"/>
+<stop offset="0.152" stop-color="rgb(53.334%, 76.863%, 76.078%)" stop-opacity="1"/>
+<stop offset="0.156" stop-color="rgb(53.726%, 76.863%, 76.078%)" stop-opacity="1"/>
+<stop offset="0.160" stop-color="rgb(54.118%, 77.255%, 76.470%)" stop-opacity="1"/>
+<stop offset="0.164" stop-color="rgb(54.902%, 77.255%, 76.470%)" stop-opacity="1"/>
+<stop offset="0.167" stop-color="rgb(55.294%, 77.255%, 76.863%)" stop-opacity="1"/>
+<stop offset="0.171" stop-color="rgb(55.686%, 77.647%, 76.863%)" stop-opacity="1"/>
+<stop offset="0.175" stop-color="rgb(56.079%, 78.039%, 77.255%)" stop-opacity="1"/>
+<stop offset="0.179" stop-color="rgb(56.471%, 78.039%, 77.255%)" stop-opacity="1"/>
+<stop offset="0.183" stop-color="rgb(56.471%, 78.039%, 77.255%)" stop-opacity="1"/>
+<stop offset="0.187" stop-color="rgb(57.255%, 78.039%, 77.647%)" stop-opacity="1"/>
+<stop offset="0.191" stop-color="rgb(57.647%, 78.431%, 77.647%)" stop-opacity="1"/>
+<stop offset="0.195" stop-color="rgb(58.039%, 78.823%, 78.039%)" stop-opacity="1"/>
+<stop offset="0.199" stop-color="rgb(58.432%, 78.823%, 78.039%)" stop-opacity="1"/>
+<stop offset="0.203" stop-color="rgb(58.824%, 79.216%, 78.431%)" stop-opacity="1"/>
+<stop offset="0.207" stop-color="rgb(59.216%, 79.216%, 78.431%)" stop-opacity="1"/>
+<stop offset="0.210" stop-color="rgb(59.216%, 79.216%, 78.823%)" stop-opacity="1"/>
+<stop offset="0.214" stop-color="rgb(59.608%, 79.216%, 78.823%)" stop-opacity="1"/>
+<stop offset="0.218" stop-color="rgb(60.000%, 79.608%, 79.216%)" stop-opacity="1"/>
+<stop offset="0.222" stop-color="rgb(60.392%, 79.608%, 79.216%)" stop-opacity="1"/>
+<stop offset="0.226" stop-color="rgb(60.784%, 80.000%, 79.216%)" stop-opacity="1"/>
+<stop offset="0.230" stop-color="rgb(61.177%, 80.000%, 79.608%)" stop-opacity="1"/>
+<stop offset="0.234" stop-color="rgb(61.569%, 80.000%, 79.608%)" stop-opacity="1"/>
+<stop offset="0.238" stop-color="rgb(61.569%, 80.000%, 79.608%)" stop-opacity="1"/>
+<stop offset="0.242" stop-color="rgb(61.961%, 80.392%, 79.608%)" stop-opacity="1"/>
+<stop offset="0.246" stop-color="rgb(62.353%, 80.784%, 80.000%)" stop-opacity="1"/>
+<stop offset="0.25" stop-color="rgb(62.745%, 80.784%, 80.000%)" stop-opacity="1"/>
+<stop offset="0.253" stop-color="rgb(63.529%, 81.176%, 80.784%)" stop-opacity="1"/>
+<stop offset="0.257" stop-color="rgb(63.922%, 81.176%, 80.784%)" stop-opacity="1"/>
+<stop offset="0.261" stop-color="rgb(63.922%, 81.568%, 81.176%)" stop-opacity="1"/>
+<stop offset="0.265" stop-color="rgb(64.314%, 81.568%, 81.176%)" stop-opacity="1"/>
+<stop offset="0.269" stop-color="rgb(64.706%, 81.568%, 81.176%)" stop-opacity="1"/>
+<stop offset="0.273" stop-color="rgb(65.098%, 81.961%, 81.176%)" stop-opacity="1"/>
+<stop offset="0.277" stop-color="rgb(65.490%, 81.961%, 81.568%)" stop-opacity="1"/>
+<stop offset="0.281" stop-color="rgb(65.882%, 82.353%, 81.568%)" stop-opacity="1"/>
+<stop offset="0.285" stop-color="rgb(65.882%, 82.353%, 81.568%)" stop-opacity="1"/>
+<stop offset="0.289" stop-color="rgb(66.275%, 82.353%, 81.961%)" stop-opacity="1"/>
+<stop offset="0.292" stop-color="rgb(66.667%, 82.353%, 81.961%)" stop-opacity="1"/>
+<stop offset="0.296" stop-color="rgb(67.059%, 82.745%, 82.353%)" stop-opacity="1"/>
+<stop offset="0.300" stop-color="rgb(67.451%, 83.137%, 82.353%)" stop-opacity="1"/>
+<stop offset="0.304" stop-color="rgb(67.451%, 83.137%, 82.353%)" stop-opacity="1"/>
+<stop offset="0.308" stop-color="rgb(67.843%, 83.137%, 82.745%)" stop-opacity="1"/>
+<stop offset="0.312" stop-color="rgb(68.235%, 83.529%, 82.745%)" stop-opacity="1"/>
+<stop offset="0.316" stop-color="rgb(68.627%, 83.529%, 83.137%)" stop-opacity="1"/>
+<stop offset="0.320" stop-color="rgb(69.020%, 83.529%, 83.137%)" stop-opacity="1"/>
+<stop offset="0.324" stop-color="rgb(69.412%, 83.921%, 83.529%)" stop-opacity="1"/>
+<stop offset="0.328" stop-color="rgb(69.412%, 83.921%, 83.529%)" stop-opacity="1"/>
+<stop offset="0.332" stop-color="rgb(69.804%, 83.921%, 83.921%)" stop-opacity="1"/>
+<stop offset="0.335" stop-color="rgb(70.196%, 84.313%, 83.921%)" stop-opacity="1"/>
+<stop offset="0.339" stop-color="rgb(70.588%, 84.706%, 83.921%)" stop-opacity="1"/>
+<stop offset="0.343" stop-color="rgb(70.980%, 84.706%, 84.313%)" stop-opacity="1"/>
+<stop offset="0.347" stop-color="rgb(70.980%, 84.706%, 84.313%)" stop-opacity="1"/>
+<stop offset="0.351" stop-color="rgb(71.372%, 85.098%, 84.706%)" stop-opacity="1"/>
+<stop offset="0.355" stop-color="rgb(71.765%, 85.098%, 84.706%)" stop-opacity="1"/>
+<stop offset="0.359" stop-color="rgb(72.157%, 85.490%, 85.098%)" stop-opacity="1"/>
+<stop offset="0.363" stop-color="rgb(72.549%, 85.490%, 85.098%)" stop-opacity="1"/>
+<stop offset="0.367" stop-color="rgb(72.549%, 85.490%, 85.098%)" stop-opacity="1"/>
+<stop offset="0.371" stop-color="rgb(72.941%, 85.882%, 85.490%)" stop-opacity="1"/>
+<stop offset="0.375" stop-color="rgb(73.333%, 85.882%, 85.490%)" stop-opacity="1"/>
+<stop offset="0.378" stop-color="rgb(73.725%, 85.882%, 85.882%)" stop-opacity="1"/>
+<stop offset="0.382" stop-color="rgb(73.725%, 85.882%, 85.882%)" stop-opacity="1"/>
+<stop offset="0.386" stop-color="rgb(74.118%, 86.274%, 85.882%)" stop-opacity="1"/>
+<stop offset="0.390" stop-color="rgb(74.118%, 86.274%, 86.274%)" stop-opacity="1"/>
+<stop offset="0.394" stop-color="rgb(74.510%, 86.274%, 86.274%)" stop-opacity="1"/>
+<stop offset="0.398" stop-color="rgb(74.902%, 86.666%, 86.666%)" stop-opacity="1"/>
+<stop offset="0.402" stop-color="rgb(74.902%, 86.666%, 86.666%)" stop-opacity="1"/>
+<stop offset="0.406" stop-color="rgb(75.294%, 86.666%, 86.666%)" stop-opacity="1"/>
+<stop offset="0.410" stop-color="rgb(75.686%, 87.059%, 87.059%)" stop-opacity="1"/>
+<stop offset="0.414" stop-color="rgb(76.078%, 87.451%, 87.059%)" stop-opacity="1"/>
+<stop offset="0.417" stop-color="rgb(76.078%, 87.451%, 87.059%)" stop-opacity="1"/>
+<stop offset="0.421" stop-color="rgb(76.863%, 87.843%, 87.451%)" stop-opacity="1"/>
+<stop offset="0.425" stop-color="rgb(76.863%, 87.843%, 87.843%)" stop-opacity="1"/>
+<stop offset="0.429" stop-color="rgb(77.255%, 87.843%, 87.843%)" stop-opacity="1"/>
+<stop offset="0.433" stop-color="rgb(77.255%, 87.843%, 87.843%)" stop-opacity="1"/>
+<stop offset="0.437" stop-color="rgb(77.647%, 88.235%, 88.235%)" stop-opacity="1"/>
+<stop offset="0.441" stop-color="rgb(78.039%, 88.235%, 88.235%)" stop-opacity="1"/>
+<stop offset="0.445" stop-color="rgb(78.431%, 88.627%, 88.627%)" stop-opacity="1"/>
+<stop offset="0.449" stop-color="rgb(78.431%, 88.627%, 88.627%)" stop-opacity="1"/>
+<stop offset="0.453" stop-color="rgb(78.823%, 88.627%, 88.627%)" stop-opacity="1"/>
+<stop offset="0.457" stop-color="rgb(79.216%, 88.627%, 88.627%)" stop-opacity="1"/>
+<stop offset="0.460" stop-color="rgb(79.608%, 89.019%, 88.627%)" stop-opacity="1"/>
+<stop offset="0.464" stop-color="rgb(79.608%, 89.019%, 89.019%)" stop-opacity="1"/>
+<stop offset="0.468" stop-color="rgb(80.000%, 89.411%, 89.411%)" stop-opacity="1"/>
+<stop offset="0.472" stop-color="rgb(80.000%, 89.411%, 89.411%)" stop-opacity="1"/>
+<stop offset="0.476" stop-color="rgb(80.392%, 89.411%, 89.411%)" stop-opacity="1"/>
+<stop offset="0.480" stop-color="rgb(80.392%, 89.411%, 89.411%)" stop-opacity="1"/>
+<stop offset="0.484" stop-color="rgb(80.784%, 89.804%, 89.804%)" stop-opacity="1"/>
+<stop offset="0.488" stop-color="rgb(81.176%, 89.804%, 89.804%)" stop-opacity="1"/>
+<stop offset="0.492" stop-color="rgb(81.176%, 89.804%, 89.804%)" stop-opacity="1"/>
+<stop offset="0.496" stop-color="rgb(81.568%, 90.196%, 90.196%)" stop-opacity="1"/>
+<stop offset="0.5" stop-color="rgb(81.961%, 90.196%, 90.196%)" stop-opacity="1"/>
+<stop offset="0.503" stop-color="rgb(82.353%, 90.196%, 90.588%)" stop-opacity="1"/>
+<stop offset="0.507" stop-color="rgb(82.353%, 90.196%, 90.588%)" stop-opacity="1"/>
+<stop offset="0.511" stop-color="rgb(82.745%, 90.588%, 90.980%)" stop-opacity="1"/>
+<stop offset="0.515" stop-color="rgb(83.137%, 90.980%, 90.980%)" stop-opacity="1"/>
+<stop offset="0.519" stop-color="rgb(83.137%, 90.980%, 90.980%)" stop-opacity="1"/>
+<stop offset="0.523" stop-color="rgb(83.529%, 90.980%, 90.980%)" stop-opacity="1"/>
+<stop offset="0.527" stop-color="rgb(83.921%, 91.372%, 91.372%)" stop-opacity="1"/>
+<stop offset="0.531" stop-color="rgb(83.921%, 91.372%, 91.372%)" stop-opacity="1"/>
+<stop offset="0.535" stop-color="rgb(83.921%, 91.764%, 91.764%)" stop-opacity="1"/>
+<stop offset="0.539" stop-color="rgb(84.313%, 91.764%, 91.764%)" stop-opacity="1"/>
+<stop offset="0.542" stop-color="rgb(84.313%, 91.764%, 91.764%)" stop-opacity="1"/>
+<stop offset="0.546" stop-color="rgb(84.706%, 91.764%, 92.156%)" stop-opacity="1"/>
+<stop offset="0.550" stop-color="rgb(85.098%, 92.156%, 92.156%)" stop-opacity="1"/>
+<stop offset="0.554" stop-color="rgb(85.490%, 92.156%, 92.156%)" stop-opacity="1"/>
+<stop offset="0.558" stop-color="rgb(85.490%, 92.156%, 92.549%)" stop-opacity="1"/>
+<stop offset="0.562" stop-color="rgb(85.882%, 92.156%, 92.549%)" stop-opacity="1"/>
+<stop offset="0.566" stop-color="rgb(85.882%, 92.549%, 92.549%)" stop-opacity="1"/>
+<stop offset="0.570" stop-color="rgb(85.882%, 92.549%, 92.941%)" stop-opacity="1"/>
+<stop offset="0.574" stop-color="rgb(86.274%, 92.549%, 92.941%)" stop-opacity="1"/>
+<stop offset="0.578" stop-color="rgb(86.274%, 92.549%, 92.941%)" stop-opacity="1"/>
+<stop offset="0.582" stop-color="rgb(86.666%, 92.941%, 93.333%)" stop-opacity="1"/>
+<stop offset="0.585" stop-color="rgb(87.059%, 92.941%, 93.333%)" stop-opacity="1"/>
+<stop offset="0.589" stop-color="rgb(87.059%, 92.941%, 93.333%)" stop-opacity="1"/>
+<stop offset="0.593" stop-color="rgb(87.451%, 93.333%, 93.725%)" stop-opacity="1"/>
+<stop offset="0.597" stop-color="rgb(87.843%, 93.333%, 93.725%)" stop-opacity="1"/>
+<stop offset="0.601" stop-color="rgb(87.843%, 93.725%, 93.725%)" stop-opacity="1"/>
+<stop offset="0.605" stop-color="rgb(87.843%, 93.725%, 93.725%)" stop-opacity="1"/>
+<stop offset="0.609" stop-color="rgb(88.627%, 94.117%, 94.117%)" stop-opacity="1"/>
+<stop offset="0.613" stop-color="rgb(88.627%, 94.117%, 94.509%)" stop-opacity="1"/>
+<stop offset="0.617" stop-color="rgb(89.019%, 94.117%, 94.509%)" stop-opacity="1"/>
+<stop offset="0.621" stop-color="rgb(89.019%, 94.117%, 94.509%)" stop-opacity="1"/>
+<stop offset="0.625" stop-color="rgb(89.411%, 94.509%, 94.902%)" stop-opacity="1"/>
+<stop offset="0.628" stop-color="rgb(89.411%, 94.509%, 94.902%)" stop-opacity="1"/>
+<stop offset="0.632" stop-color="rgb(89.411%, 94.509%, 94.902%)" stop-opacity="1"/>
+<stop offset="0.636" stop-color="rgb(89.804%, 94.902%, 94.902%)" stop-opacity="1"/>
+<stop offset="0.640" stop-color="rgb(90.196%, 94.902%, 95.294%)" stop-opacity="1"/>
+<stop offset="0.644" stop-color="rgb(90.196%, 94.902%, 95.294%)" stop-opacity="1"/>
+<stop offset="0.648" stop-color="rgb(90.588%, 94.902%, 95.294%)" stop-opacity="1"/>
+<stop offset="0.652" stop-color="rgb(90.588%, 94.902%, 95.294%)" stop-opacity="1"/>
+<stop offset="0.656" stop-color="rgb(90.980%, 95.294%, 95.294%)" stop-opacity="1"/>
+<stop offset="0.660" stop-color="rgb(90.980%, 95.294%, 95.294%)" stop-opacity="1"/>
+<stop offset="0.664" stop-color="rgb(90.980%, 95.294%, 95.686%)" stop-opacity="1"/>
+<stop offset="0.667" stop-color="rgb(91.372%, 95.686%, 95.686%)" stop-opacity="1"/>
+<stop offset="0.671" stop-color="rgb(91.372%, 95.686%, 95.686%)" stop-opacity="1"/>
+<stop offset="0.675" stop-color="rgb(91.764%, 95.686%, 96.078%)" stop-opacity="1"/>
+<stop offset="0.679" stop-color="rgb(91.764%, 95.686%, 96.078%)" stop-opacity="1"/>
+<stop offset="0.683" stop-color="rgb(92.156%, 96.078%, 96.078%)" stop-opacity="1"/>
+<stop offset="0.687" stop-color="rgb(92.156%, 96.078%, 96.470%)" stop-opacity="1"/>
+<stop offset="0.691" stop-color="rgb(92.549%, 96.078%, 96.470%)" stop-opacity="1"/>
+<stop offset="0.695" stop-color="rgb(92.941%, 96.470%, 96.470%)" stop-opacity="1"/>
+<stop offset="0.699" stop-color="rgb(92.941%, 96.470%, 96.470%)" stop-opacity="1"/>
+<stop offset="0.703" stop-color="rgb(92.941%, 96.470%, 96.862%)" stop-opacity="1"/>
+<stop offset="0.707" stop-color="rgb(92.941%, 96.470%, 96.862%)" stop-opacity="1"/>
+<stop offset="0.710" stop-color="rgb(93.333%, 96.470%, 96.862%)" stop-opacity="1"/>
+<stop offset="0.714" stop-color="rgb(93.333%, 96.470%, 97.254%)" stop-opacity="1"/>
+<stop offset="0.718" stop-color="rgb(93.725%, 96.862%, 97.254%)" stop-opacity="1"/>
+<stop offset="0.726" stop-color="rgb(93.725%, 96.862%, 97.254%)" stop-opacity="1"/>
+<stop offset="0.734" stop-color="rgb(94.117%, 97.254%, 97.647%)" stop-opacity="1"/>
+<stop offset="0.742" stop-color="rgb(94.509%, 97.254%, 97.647%)" stop-opacity="1"/>
+<stop offset="0.75" stop-color="rgb(94.902%, 97.647%, 98.039%)" stop-opacity="1"/>
+<stop offset="0.757" stop-color="rgb(95.294%, 98.039%, 98.039%)" stop-opacity="1"/>
+<stop offset="0.765" stop-color="rgb(95.686%, 98.039%, 98.431%)" stop-opacity="1"/>
+<stop offset="0.773" stop-color="rgb(96.078%, 98.039%, 98.431%)" stop-opacity="1"/>
+<stop offset="0.781" stop-color="rgb(96.078%, 98.039%, 98.431%)" stop-opacity="1"/>
+<stop offset="0.789" stop-color="rgb(96.078%, 98.431%, 98.823%)" stop-opacity="1"/>
+<stop offset="0.796" stop-color="rgb(96.470%, 98.431%, 98.823%)" stop-opacity="1"/>
+<stop offset="0.812" stop-color="rgb(96.862%, 98.431%, 99.215%)" stop-opacity="1"/>
+<stop offset="0.875" stop-color="rgb(96.862%, 98.431%, 99.215%)" stop-opacity="1"/>
+<stop offset="1" stop-color="rgb(96.862%, 98.431%, 99.215%)" stop-opacity="1"/>
+</linearGradient>
+<g id="glyph-5-1">
+<path d="M 0.781 -0.5 C 0.945 -0.5 1.031 -0.414 1.031 -0.25 C 1.031 -0.226 0.941 0.125 0.765 0.812 C 0.742 0.937 0.664 1 0.531 1 C 0.363 1 0.281 0.914 0.281 0.75 C 0.281 0.632 0.363 0.281 0.531 -0.312 C 0.570 -0.437 0.656 -0.5 0.781 -0.5 Z M 0.781 -0.5 "/>
+</g>
+<g id="glyph-5-0">
+<path d="M 2.203 -5 C 2.546 -5 2.816 -4.875 3.015 -4.625 C 3.210 -4.382 3.281 -4.093 3.218 -3.75 C 3.175 -3.507 3.054 -3.269 2.859 -3.031 L 0.828 -0.5 L 2.390 -0.5 C 2.554 -0.5 2.625 -0.414 2.593 -0.25 C 2.562 -0.082 2.460 0 2.296 0 L 0.296 0 C 0.128 0 0.062 -0.082 0.093 -0.25 C 0.101 -0.300 0.128 -0.347 0.171 -0.390 L 2.531 -3.328 C 2.632 -3.460 2.695 -3.601 2.718 -3.75 C 2.757 -3.957 2.718 -4.132 2.593 -4.281 C 2.476 -4.425 2.316 -4.5 2.109 -4.5 C 1.828 -4.5 1.523 -4.289 1.203 -3.875 C 1.148 -3.789 1.070 -3.75 0.968 -3.75 C 0.800 -3.75 0.734 -3.832 0.765 -4 C 0.773 -4.031 0.789 -4.062 0.812 -4.093 C 1.226 -4.695 1.691 -5 2.203 -5 Z M 2.203 -5 "/>
+</g>
+<linearGradient id="linear-pattern-21" gradientUnits="userSpaceOnUse" x1="460.866" y1="109.115" x2="453.944" y2="94.273" gradientTransform="matrix(0.998, 0, 0, -0.998, 0, 841.323)">
+<stop offset="0" stop-color="rgb(96.862%, 98.431%, 99.215%)" stop-opacity="1"/>
+<stop offset="0.031" stop-color="rgb(96.862%, 98.431%, 99.215%)" stop-opacity="1"/>
+<stop offset="0.046" stop-color="rgb(96.862%, 98.431%, 99.215%)" stop-opacity="1"/>
+<stop offset="0.050" stop-color="rgb(96.078%, 98.431%, 98.823%)" stop-opacity="1"/>
+<stop offset="0.054" stop-color="rgb(96.078%, 98.039%, 98.431%)" stop-opacity="1"/>
+<stop offset="0.058" stop-color="rgb(95.686%, 98.039%, 98.431%)" stop-opacity="1"/>
+<stop offset="0.062" stop-color="rgb(95.686%, 98.039%, 98.431%)" stop-opacity="1"/>
+<stop offset="0.066" stop-color="rgb(95.294%, 98.039%, 98.039%)" stop-opacity="1"/>
+<stop offset="0.070" stop-color="rgb(94.902%, 97.647%, 98.039%)" stop-opacity="1"/>
+<stop offset="0.074" stop-color="rgb(94.509%, 97.254%, 97.647%)" stop-opacity="1"/>
+<stop offset="0.078" stop-color="rgb(94.117%, 97.254%, 97.647%)" stop-opacity="1"/>
+<stop offset="0.082" stop-color="rgb(93.725%, 96.862%, 97.254%)" stop-opacity="1"/>
+<stop offset="0.085" stop-color="rgb(93.333%, 96.470%, 97.254%)" stop-opacity="1"/>
+<stop offset="0.089" stop-color="rgb(93.333%, 96.470%, 96.862%)" stop-opacity="1"/>
+<stop offset="0.093" stop-color="rgb(92.941%, 96.470%, 96.862%)" stop-opacity="1"/>
+<stop offset="0.097" stop-color="rgb(92.941%, 96.470%, 96.470%)" stop-opacity="1"/>
+<stop offset="0.101" stop-color="rgb(92.549%, 96.078%, 96.470%)" stop-opacity="1"/>
+<stop offset="0.105" stop-color="rgb(92.156%, 96.078%, 96.078%)" stop-opacity="1"/>
+<stop offset="0.109" stop-color="rgb(91.764%, 95.686%, 96.078%)" stop-opacity="1"/>
+<stop offset="0.113" stop-color="rgb(91.372%, 95.686%, 95.686%)" stop-opacity="1"/>
+<stop offset="0.117" stop-color="rgb(91.372%, 95.686%, 95.686%)" stop-opacity="1"/>
+<stop offset="0.121" stop-color="rgb(90.980%, 95.294%, 95.686%)" stop-opacity="1"/>
+<stop offset="0.125" stop-color="rgb(90.980%, 95.294%, 95.294%)" stop-opacity="1"/>
+<stop offset="0.128" stop-color="rgb(90.588%, 94.902%, 95.294%)" stop-opacity="1"/>
+<stop offset="0.132" stop-color="rgb(90.196%, 94.902%, 95.294%)" stop-opacity="1"/>
+<stop offset="0.136" stop-color="rgb(89.804%, 94.902%, 94.902%)" stop-opacity="1"/>
+<stop offset="0.140" stop-color="rgb(89.411%, 94.509%, 94.902%)" stop-opacity="1"/>
+<stop offset="0.144" stop-color="rgb(89.411%, 94.509%, 94.902%)" stop-opacity="1"/>
+<stop offset="0.148" stop-color="rgb(89.411%, 94.509%, 94.509%)" stop-opacity="1"/>
+<stop offset="0.152" stop-color="rgb(89.019%, 94.117%, 94.509%)" stop-opacity="1"/>
+<stop offset="0.156" stop-color="rgb(88.627%, 94.117%, 94.117%)" stop-opacity="1"/>
+<stop offset="0.160" stop-color="rgb(87.843%, 93.725%, 93.725%)" stop-opacity="1"/>
+<stop offset="0.164" stop-color="rgb(87.843%, 93.333%, 93.725%)" stop-opacity="1"/>
+<stop offset="0.167" stop-color="rgb(87.451%, 93.333%, 93.725%)" stop-opacity="1"/>
+<stop offset="0.171" stop-color="rgb(87.059%, 92.941%, 93.333%)" stop-opacity="1"/>
+<stop offset="0.175" stop-color="rgb(87.059%, 92.941%, 93.333%)" stop-opacity="1"/>
+<stop offset="0.179" stop-color="rgb(86.666%, 92.941%, 93.333%)" stop-opacity="1"/>
+<stop offset="0.183" stop-color="rgb(86.274%, 92.549%, 92.941%)" stop-opacity="1"/>
+<stop offset="0.187" stop-color="rgb(85.882%, 92.549%, 92.941%)" stop-opacity="1"/>
+<stop offset="0.191" stop-color="rgb(85.882%, 92.156%, 92.549%)" stop-opacity="1"/>
+<stop offset="0.195" stop-color="rgb(85.490%, 92.156%, 92.549%)" stop-opacity="1"/>
+<stop offset="0.199" stop-color="rgb(85.490%, 92.156%, 92.156%)" stop-opacity="1"/>
+<stop offset="0.203" stop-color="rgb(85.098%, 92.156%, 92.156%)" stop-opacity="1"/>
+<stop offset="0.207" stop-color="rgb(84.706%, 91.764%, 91.764%)" stop-opacity="1"/>
+<stop offset="0.210" stop-color="rgb(84.313%, 91.764%, 91.764%)" stop-opacity="1"/>
+<stop offset="0.214" stop-color="rgb(83.921%, 91.764%, 91.764%)" stop-opacity="1"/>
+<stop offset="0.218" stop-color="rgb(83.921%, 91.372%, 91.372%)" stop-opacity="1"/>
+<stop offset="0.222" stop-color="rgb(83.921%, 91.372%, 91.372%)" stop-opacity="1"/>
+<stop offset="0.226" stop-color="rgb(83.529%, 90.980%, 90.980%)" stop-opacity="1"/>
+<stop offset="0.230" stop-color="rgb(83.137%, 90.980%, 90.980%)" stop-opacity="1"/>
+<stop offset="0.234" stop-color="rgb(82.745%, 90.588%, 90.980%)" stop-opacity="1"/>
+<stop offset="0.238" stop-color="rgb(82.353%, 90.196%, 90.588%)" stop-opacity="1"/>
+<stop offset="0.242" stop-color="rgb(81.961%, 90.196%, 90.196%)" stop-opacity="1"/>
+<stop offset="0.246" stop-color="rgb(81.961%, 90.196%, 90.196%)" stop-opacity="1"/>
+<stop offset="0.25" stop-color="rgb(81.568%, 90.196%, 90.196%)" stop-opacity="1"/>
+<stop offset="0.253" stop-color="rgb(81.176%, 89.804%, 89.804%)" stop-opacity="1"/>
+<stop offset="0.257" stop-color="rgb(80.784%, 89.804%, 89.804%)" stop-opacity="1"/>
+<stop offset="0.261" stop-color="rgb(80.392%, 89.411%, 89.411%)" stop-opacity="1"/>
+<stop offset="0.265" stop-color="rgb(80.000%, 89.411%, 89.411%)" stop-opacity="1"/>
+<stop offset="0.269" stop-color="rgb(80.000%, 89.411%, 89.411%)" stop-opacity="1"/>
+<stop offset="0.273" stop-color="rgb(80.000%, 89.411%, 89.411%)" stop-opacity="1"/>
+<stop offset="0.277" stop-color="rgb(79.608%, 89.019%, 88.627%)" stop-opacity="1"/>
+<stop offset="0.281" stop-color="rgb(79.216%, 88.627%, 88.627%)" stop-opacity="1"/>
+<stop offset="0.285" stop-color="rgb(78.823%, 88.627%, 88.627%)" stop-opacity="1"/>
+<stop offset="0.289" stop-color="rgb(78.823%, 88.627%, 88.627%)" stop-opacity="1"/>
+<stop offset="0.292" stop-color="rgb(78.431%, 88.627%, 88.627%)" stop-opacity="1"/>
+<stop offset="0.296" stop-color="rgb(78.039%, 88.235%, 88.235%)" stop-opacity="1"/>
+<stop offset="0.300" stop-color="rgb(77.647%, 88.235%, 88.235%)" stop-opacity="1"/>
+<stop offset="0.304" stop-color="rgb(77.255%, 87.843%, 87.843%)" stop-opacity="1"/>
+<stop offset="0.308" stop-color="rgb(77.255%, 87.843%, 87.843%)" stop-opacity="1"/>
+<stop offset="0.312" stop-color="rgb(76.863%, 87.843%, 87.843%)" stop-opacity="1"/>
+<stop offset="0.316" stop-color="rgb(76.863%, 87.843%, 87.451%)" stop-opacity="1"/>
+<stop offset="0.320" stop-color="rgb(76.078%, 87.451%, 87.059%)" stop-opacity="1"/>
+<stop offset="0.324" stop-color="rgb(75.686%, 87.059%, 87.059%)" stop-opacity="1"/>
+<stop offset="0.328" stop-color="rgb(75.686%, 87.059%, 87.059%)" stop-opacity="1"/>
+<stop offset="0.332" stop-color="rgb(75.294%, 86.666%, 86.666%)" stop-opacity="1"/>
+<stop offset="0.335" stop-color="rgb(74.902%, 86.666%, 86.666%)" stop-opacity="1"/>
+<stop offset="0.339" stop-color="rgb(74.510%, 86.274%, 86.666%)" stop-opacity="1"/>
+<stop offset="0.343" stop-color="rgb(74.118%, 86.274%, 86.274%)" stop-opacity="1"/>
+<stop offset="0.347" stop-color="rgb(74.118%, 86.274%, 86.274%)" stop-opacity="1"/>
+<stop offset="0.351" stop-color="rgb(74.118%, 86.274%, 85.882%)" stop-opacity="1"/>
+<stop offset="0.355" stop-color="rgb(73.725%, 85.882%, 85.882%)" stop-opacity="1"/>
+<stop offset="0.359" stop-color="rgb(73.333%, 85.882%, 85.490%)" stop-opacity="1"/>
+<stop offset="0.363" stop-color="rgb(72.941%, 85.882%, 85.490%)" stop-opacity="1"/>
+<stop offset="0.367" stop-color="rgb(72.941%, 85.882%, 85.490%)" stop-opacity="1"/>
+<stop offset="0.371" stop-color="rgb(72.549%, 85.490%, 85.098%)" stop-opacity="1"/>
+<stop offset="0.375" stop-color="rgb(72.157%, 85.490%, 85.098%)" stop-opacity="1"/>
+<stop offset="0.378" stop-color="rgb(71.765%, 85.098%, 84.706%)" stop-opacity="1"/>
+<stop offset="0.382" stop-color="rgb(71.372%, 85.098%, 84.706%)" stop-opacity="1"/>
+<stop offset="0.386" stop-color="rgb(71.372%, 84.706%, 84.313%)" stop-opacity="1"/>
+<stop offset="0.390" stop-color="rgb(70.980%, 84.706%, 84.313%)" stop-opacity="1"/>
+<stop offset="0.394" stop-color="rgb(70.588%, 84.706%, 84.313%)" stop-opacity="1"/>
+<stop offset="0.398" stop-color="rgb(70.196%, 84.313%, 83.921%)" stop-opacity="1"/>
+<stop offset="0.402" stop-color="rgb(70.196%, 84.313%, 83.921%)" stop-opacity="1"/>
+<stop offset="0.406" stop-color="rgb(69.804%, 83.921%, 83.529%)" stop-opacity="1"/>
+<stop offset="0.410" stop-color="rgb(69.412%, 83.921%, 83.529%)" stop-opacity="1"/>
+<stop offset="0.414" stop-color="rgb(69.020%, 83.529%, 83.529%)" stop-opacity="1"/>
+<stop offset="0.417" stop-color="rgb(69.020%, 83.529%, 83.137%)" stop-opacity="1"/>
+<stop offset="0.421" stop-color="rgb(68.627%, 83.529%, 83.137%)" stop-opacity="1"/>
+<stop offset="0.425" stop-color="rgb(68.235%, 83.529%, 82.745%)" stop-opacity="1"/>
+<stop offset="0.429" stop-color="rgb(67.843%, 83.137%, 82.745%)" stop-opacity="1"/>
+<stop offset="0.433" stop-color="rgb(67.451%, 83.137%, 82.353%)" stop-opacity="1"/>
+<stop offset="0.437" stop-color="rgb(67.451%, 83.137%, 82.353%)" stop-opacity="1"/>
+<stop offset="0.441" stop-color="rgb(67.059%, 82.745%, 82.353%)" stop-opacity="1"/>
+<stop offset="0.445" stop-color="rgb(66.667%, 82.353%, 81.961%)" stop-opacity="1"/>
+<stop offset="0.449" stop-color="rgb(66.275%, 82.353%, 81.961%)" stop-opacity="1"/>
+<stop offset="0.453" stop-color="rgb(66.275%, 82.353%, 81.568%)" stop-opacity="1"/>
+<stop offset="0.457" stop-color="rgb(65.882%, 82.353%, 81.568%)" stop-opacity="1"/>
+<stop offset="0.460" stop-color="rgb(65.490%, 81.961%, 81.568%)" stop-opacity="1"/>
+<stop offset="0.464" stop-color="rgb(65.098%, 81.961%, 81.176%)" stop-opacity="1"/>
+<stop offset="0.468" stop-color="rgb(65.098%, 81.961%, 81.176%)" stop-opacity="1"/>
+<stop offset="0.472" stop-color="rgb(64.706%, 81.568%, 81.176%)" stop-opacity="1"/>
+<stop offset="0.476" stop-color="rgb(64.314%, 81.568%, 81.176%)" stop-opacity="1"/>
+<stop offset="0.480" stop-color="rgb(63.922%, 81.568%, 81.176%)" stop-opacity="1"/>
+<stop offset="0.484" stop-color="rgb(63.922%, 81.176%, 80.784%)" stop-opacity="1"/>
+<stop offset="0.488" stop-color="rgb(63.529%, 81.176%, 80.784%)" stop-opacity="1"/>
+<stop offset="0.492" stop-color="rgb(62.745%, 80.784%, 80.000%)" stop-opacity="1"/>
+<stop offset="0.496" stop-color="rgb(62.745%, 80.784%, 80.000%)" stop-opacity="1"/>
+<stop offset="0.5" stop-color="rgb(62.353%, 80.784%, 80.000%)" stop-opacity="1"/>
+<stop offset="0.503" stop-color="rgb(61.961%, 80.392%, 79.608%)" stop-opacity="1"/>
+<stop offset="0.507" stop-color="rgb(61.569%, 80.000%, 79.608%)" stop-opacity="1"/>
+<stop offset="0.511" stop-color="rgb(61.569%, 80.000%, 79.608%)" stop-opacity="1"/>
+<stop offset="0.515" stop-color="rgb(61.177%, 80.000%, 79.608%)" stop-opacity="1"/>
+<stop offset="0.519" stop-color="rgb(60.784%, 80.000%, 79.216%)" stop-opacity="1"/>
+<stop offset="0.523" stop-color="rgb(60.392%, 79.608%, 79.216%)" stop-opacity="1"/>
+<stop offset="0.527" stop-color="rgb(60.392%, 79.608%, 79.216%)" stop-opacity="1"/>
+<stop offset="0.531" stop-color="rgb(60.000%, 79.608%, 79.216%)" stop-opacity="1"/>
+<stop offset="0.535" stop-color="rgb(59.608%, 79.216%, 78.823%)" stop-opacity="1"/>
+<stop offset="0.539" stop-color="rgb(59.608%, 79.216%, 78.823%)" stop-opacity="1"/>
+<stop offset="0.542" stop-color="rgb(59.216%, 79.216%, 78.431%)" stop-opacity="1"/>
+<stop offset="0.546" stop-color="rgb(58.824%, 79.216%, 78.431%)" stop-opacity="1"/>
+<stop offset="0.550" stop-color="rgb(58.432%, 78.823%, 78.431%)" stop-opacity="1"/>
+<stop offset="0.554" stop-color="rgb(58.432%, 78.823%, 78.039%)" stop-opacity="1"/>
+<stop offset="0.558" stop-color="rgb(58.039%, 78.823%, 78.039%)" stop-opacity="1"/>
+<stop offset="0.562" stop-color="rgb(57.647%, 78.431%, 77.647%)" stop-opacity="1"/>
+<stop offset="0.566" stop-color="rgb(57.647%, 78.431%, 77.647%)" stop-opacity="1"/>
+<stop offset="0.570" stop-color="rgb(57.255%, 78.039%, 77.647%)" stop-opacity="1"/>
+<stop offset="0.574" stop-color="rgb(56.471%, 78.039%, 77.255%)" stop-opacity="1"/>
+<stop offset="0.578" stop-color="rgb(56.079%, 78.039%, 77.255%)" stop-opacity="1"/>
+<stop offset="0.582" stop-color="rgb(56.079%, 78.039%, 77.255%)" stop-opacity="1"/>
+<stop offset="0.585" stop-color="rgb(55.686%, 77.647%, 76.863%)" stop-opacity="1"/>
+<stop offset="0.589" stop-color="rgb(55.294%, 77.255%, 76.863%)" stop-opacity="1"/>
+<stop offset="0.593" stop-color="rgb(55.294%, 77.255%, 76.470%)" stop-opacity="1"/>
+<stop offset="0.597" stop-color="rgb(54.902%, 77.255%, 76.470%)" stop-opacity="1"/>
+<stop offset="0.601" stop-color="rgb(54.118%, 77.255%, 76.470%)" stop-opacity="1"/>
+<stop offset="0.605" stop-color="rgb(54.118%, 76.863%, 76.078%)" stop-opacity="1"/>
+<stop offset="0.609" stop-color="rgb(53.726%, 76.863%, 76.078%)" stop-opacity="1"/>
+<stop offset="0.613" stop-color="rgb(53.334%, 76.863%, 76.078%)" stop-opacity="1"/>
+<stop offset="0.617" stop-color="rgb(53.334%, 76.863%, 75.686%)" stop-opacity="1"/>
+<stop offset="0.621" stop-color="rgb(52.941%, 76.470%, 75.686%)" stop-opacity="1"/>
+<stop offset="0.625" stop-color="rgb(52.549%, 76.470%, 75.686%)" stop-opacity="1"/>
+<stop offset="0.628" stop-color="rgb(52.549%, 76.078%, 75.294%)" stop-opacity="1"/>
+<stop offset="0.632" stop-color="rgb(52.157%, 76.078%, 75.294%)" stop-opacity="1"/>
+<stop offset="0.636" stop-color="rgb(51.765%, 76.078%, 75.294%)" stop-opacity="1"/>
+<stop offset="0.640" stop-color="rgb(50.981%, 75.686%, 74.902%)" stop-opacity="1"/>
+<stop offset="0.644" stop-color="rgb(50.981%, 75.686%, 74.902%)" stop-opacity="1"/>
+<stop offset="0.648" stop-color="rgb(50.588%, 75.686%, 74.902%)" stop-opacity="1"/>
+<stop offset="0.652" stop-color="rgb(50.196%, 75.294%, 74.902%)" stop-opacity="1"/>
+<stop offset="0.656" stop-color="rgb(50.196%, 75.294%, 74.902%)" stop-opacity="1"/>
+<stop offset="0.660" stop-color="rgb(49.803%, 75.294%, 74.510%)" stop-opacity="1"/>
+<stop offset="0.664" stop-color="rgb(49.803%, 75.294%, 74.510%)" stop-opacity="1"/>
+<stop offset="0.667" stop-color="rgb(49.411%, 75.294%, 74.510%)" stop-opacity="1"/>
+<stop offset="0.671" stop-color="rgb(49.018%, 74.902%, 74.118%)" stop-opacity="1"/>
+<stop offset="0.675" stop-color="rgb(49.018%, 74.902%, 74.118%)" stop-opacity="1"/>
+<stop offset="0.679" stop-color="rgb(48.234%, 74.902%, 73.725%)" stop-opacity="1"/>
+<stop offset="0.683" stop-color="rgb(47.842%, 74.510%, 73.725%)" stop-opacity="1"/>
+<stop offset="0.687" stop-color="rgb(47.842%, 74.510%, 73.725%)" stop-opacity="1"/>
+<stop offset="0.691" stop-color="rgb(47.058%, 74.118%, 73.333%)" stop-opacity="1"/>
+<stop offset="0.695" stop-color="rgb(46.665%, 74.118%, 73.333%)" stop-opacity="1"/>
+<stop offset="0.699" stop-color="rgb(46.665%, 74.118%, 73.333%)" stop-opacity="1"/>
+<stop offset="0.703" stop-color="rgb(46.273%, 73.725%, 72.941%)" stop-opacity="1"/>
+<stop offset="0.707" stop-color="rgb(45.881%, 73.725%, 72.941%)" stop-opacity="1"/>
+<stop offset="0.710" stop-color="rgb(45.881%, 73.725%, 72.941%)" stop-opacity="1"/>
+<stop offset="0.714" stop-color="rgb(45.097%, 73.333%, 72.549%)" stop-opacity="1"/>
+<stop offset="0.718" stop-color="rgb(45.097%, 73.333%, 72.549%)" stop-opacity="1"/>
+<stop offset="0.722" stop-color="rgb(44.705%, 73.333%, 72.549%)" stop-opacity="1"/>
+<stop offset="0.726" stop-color="rgb(44.313%, 72.941%, 72.157%)" stop-opacity="1"/>
+<stop offset="0.730" stop-color="rgb(44.313%, 72.941%, 72.157%)" stop-opacity="1"/>
+<stop offset="0.734" stop-color="rgb(43.920%, 72.941%, 72.157%)" stop-opacity="1"/>
+<stop offset="0.738" stop-color="rgb(43.136%, 72.941%, 71.765%)" stop-opacity="1"/>
+<stop offset="0.742" stop-color="rgb(43.136%, 72.941%, 71.765%)" stop-opacity="1"/>
+<stop offset="0.746" stop-color="rgb(42.744%, 72.549%, 71.765%)" stop-opacity="1"/>
+<stop offset="0.75" stop-color="rgb(42.744%, 72.549%, 71.765%)" stop-opacity="1"/>
+<stop offset="0.753" stop-color="rgb(42.352%, 72.549%, 71.372%)" stop-opacity="1"/>
+<stop offset="0.757" stop-color="rgb(41.567%, 72.157%, 71.372%)" stop-opacity="1"/>
+<stop offset="0.761" stop-color="rgb(41.567%, 72.157%, 71.372%)" stop-opacity="1"/>
+<stop offset="0.765" stop-color="rgb(41.175%, 72.157%, 70.980%)" stop-opacity="1"/>
+<stop offset="0.769" stop-color="rgb(41.175%, 72.157%, 70.980%)" stop-opacity="1"/>
+<stop offset="0.773" stop-color="rgb(40.783%, 71.765%, 70.980%)" stop-opacity="1"/>
+<stop offset="0.777" stop-color="rgb(39.999%, 71.765%, 70.980%)" stop-opacity="1"/>
+<stop offset="0.781" stop-color="rgb(39.999%, 71.765%, 70.980%)" stop-opacity="1"/>
+<stop offset="0.785" stop-color="rgb(39.607%, 71.372%, 70.588%)" stop-opacity="1"/>
+<stop offset="0.789" stop-color="rgb(39.607%, 71.372%, 70.588%)" stop-opacity="1"/>
+<stop offset="0.792" stop-color="rgb(38.822%, 70.980%, 70.196%)" stop-opacity="1"/>
+<stop offset="0.796" stop-color="rgb(38.822%, 70.980%, 70.196%)" stop-opacity="1"/>
+<stop offset="0.800" stop-color="rgb(38.430%, 70.980%, 69.804%)" stop-opacity="1"/>
+<stop offset="0.804" stop-color="rgb(37.646%, 70.980%, 69.804%)" stop-opacity="1"/>
+<stop offset="0.808" stop-color="rgb(37.646%, 70.980%, 69.804%)" stop-opacity="1"/>
+<stop offset="0.812" stop-color="rgb(37.254%, 70.588%, 69.804%)" stop-opacity="1"/>
+<stop offset="0.816" stop-color="rgb(37.254%, 70.588%, 69.804%)" stop-opacity="1"/>
+<stop offset="0.820" stop-color="rgb(36.470%, 70.588%, 69.804%)" stop-opacity="1"/>
+<stop offset="0.824" stop-color="rgb(36.470%, 70.588%, 69.804%)" stop-opacity="1"/>
+<stop offset="0.828" stop-color="rgb(36.077%, 70.196%, 69.412%)" stop-opacity="1"/>
+<stop offset="0.832" stop-color="rgb(36.077%, 70.196%, 69.412%)" stop-opacity="1"/>
+<stop offset="0.835" stop-color="rgb(35.293%, 70.196%, 69.412%)" stop-opacity="1"/>
+<stop offset="0.839" stop-color="rgb(35.293%, 70.196%, 69.020%)" stop-opacity="1"/>
+<stop offset="0.843" stop-color="rgb(34.901%, 69.804%, 69.020%)" stop-opacity="1"/>
+<stop offset="0.847" stop-color="rgb(34.117%, 69.804%, 69.020%)" stop-opacity="1"/>
+<stop offset="0.851" stop-color="rgb(34.117%, 69.804%, 68.627%)" stop-opacity="1"/>
+<stop offset="0.855" stop-color="rgb(33.332%, 69.412%, 68.627%)" stop-opacity="1"/>
+<stop offset="0.859" stop-color="rgb(33.332%, 69.412%, 68.627%)" stop-opacity="1"/>
+<stop offset="0.863" stop-color="rgb(32.940%, 69.412%, 68.627%)" stop-opacity="1"/>
+<stop offset="0.867" stop-color="rgb(32.940%, 69.412%, 68.235%)" stop-opacity="1"/>
+<stop offset="0.871" stop-color="rgb(32.156%, 69.412%, 68.235%)" stop-opacity="1"/>
+<stop offset="0.875" stop-color="rgb(32.156%, 69.412%, 68.235%)" stop-opacity="1"/>
+<stop offset="0.882" stop-color="rgb(31.372%, 69.020%, 68.235%)" stop-opacity="1"/>
+<stop offset="0.890" stop-color="rgb(30.979%, 69.020%, 67.843%)" stop-opacity="1"/>
+<stop offset="0.898" stop-color="rgb(30.195%, 68.627%, 67.843%)" stop-opacity="1"/>
+<stop offset="0.906" stop-color="rgb(30.195%, 68.627%, 67.451%)" stop-opacity="1"/>
+<stop offset="0.914" stop-color="rgb(29.411%, 68.627%, 67.451%)" stop-opacity="1"/>
+<stop offset="0.921" stop-color="rgb(29.019%, 68.627%, 67.451%)" stop-opacity="1"/>
+<stop offset="0.929" stop-color="rgb(27.842%, 68.235%, 67.059%)" stop-opacity="1"/>
+<stop offset="0.937" stop-color="rgb(27.450%, 67.843%, 66.667%)" stop-opacity="1"/>
+<stop offset="0.945" stop-color="rgb(26.666%, 67.451%, 66.667%)" stop-opacity="1"/>
+<stop offset="0.953" stop-color="rgb(25.881%, 67.451%, 66.275%)" stop-opacity="1"/>
+<stop offset="0.960" stop-color="rgb(25.881%, 67.451%, 66.275%)" stop-opacity="1"/>
+<stop offset="0.968" stop-color="rgb(25.097%, 67.451%, 65.882%)" stop-opacity="1"/>
+<stop offset="0.976" stop-color="rgb(24.313%, 67.059%, 65.882%)" stop-opacity="1"/>
+<stop offset="0.984" stop-color="rgb(24.313%, 67.059%, 65.882%)" stop-opacity="1"/>
+<stop offset="0.992" stop-color="rgb(23.529%, 67.059%, 65.882%)" stop-opacity="1"/>
+<stop offset="1" stop-color="rgb(22.744%, 67.059%, 65.882%)" stop-opacity="1"/>
+</linearGradient>
+<linearGradient id="linear-pattern-19" gradientUnits="userSpaceOnUse" x1="476.833" y1="109.116" x2="483.755" y2="94.274" gradientTransform="matrix(0.998, 0, 0, -0.998, 0, 841.323)">
+<stop offset="0" stop-color="rgb(96.862%, 98.431%, 99.215%)" stop-opacity="1"/>
+<stop offset="0.031" stop-color="rgb(96.862%, 98.431%, 99.215%)" stop-opacity="1"/>
+<stop offset="0.046" stop-color="rgb(96.862%, 98.431%, 99.215%)" stop-opacity="1"/>
+<stop offset="0.050" stop-color="rgb(96.078%, 98.431%, 98.823%)" stop-opacity="1"/>
+<stop offset="0.054" stop-color="rgb(96.078%, 98.039%, 98.823%)" stop-opacity="1"/>
+<stop offset="0.058" stop-color="rgb(96.078%, 98.039%, 98.431%)" stop-opacity="1"/>
+<stop offset="0.062" stop-color="rgb(95.686%, 98.039%, 98.431%)" stop-opacity="1"/>
+<stop offset="0.066" stop-color="rgb(95.294%, 98.039%, 98.039%)" stop-opacity="1"/>
+<stop offset="0.070" stop-color="rgb(94.902%, 97.647%, 98.039%)" stop-opacity="1"/>
+<stop offset="0.074" stop-color="rgb(94.509%, 97.254%, 97.647%)" stop-opacity="1"/>
+<stop offset="0.078" stop-color="rgb(94.117%, 97.254%, 97.647%)" stop-opacity="1"/>
+<stop offset="0.082" stop-color="rgb(93.725%, 96.862%, 97.254%)" stop-opacity="1"/>
+<stop offset="0.085" stop-color="rgb(93.333%, 96.470%, 97.254%)" stop-opacity="1"/>
+<stop offset="0.089" stop-color="rgb(93.333%, 96.470%, 96.862%)" stop-opacity="1"/>
+<stop offset="0.093" stop-color="rgb(92.941%, 96.470%, 96.862%)" stop-opacity="1"/>
+<stop offset="0.097" stop-color="rgb(92.941%, 96.470%, 96.470%)" stop-opacity="1"/>
+<stop offset="0.101" stop-color="rgb(92.549%, 96.078%, 96.470%)" stop-opacity="1"/>
+<stop offset="0.105" stop-color="rgb(92.156%, 96.078%, 96.078%)" stop-opacity="1"/>
+<stop offset="0.109" stop-color="rgb(91.764%, 95.686%, 96.078%)" stop-opacity="1"/>
+<stop offset="0.113" stop-color="rgb(91.372%, 95.686%, 95.686%)" stop-opacity="1"/>
+<stop offset="0.117" stop-color="rgb(91.372%, 95.686%, 95.686%)" stop-opacity="1"/>
+<stop offset="0.121" stop-color="rgb(90.980%, 95.294%, 95.686%)" stop-opacity="1"/>
+<stop offset="0.125" stop-color="rgb(90.980%, 95.294%, 95.294%)" stop-opacity="1"/>
+<stop offset="0.128" stop-color="rgb(90.588%, 94.902%, 95.294%)" stop-opacity="1"/>
+<stop offset="0.132" stop-color="rgb(90.196%, 94.902%, 95.294%)" stop-opacity="1"/>
+<stop offset="0.136" stop-color="rgb(89.804%, 94.902%, 94.902%)" stop-opacity="1"/>
+<stop offset="0.140" stop-color="rgb(89.411%, 94.509%, 94.902%)" stop-opacity="1"/>
+<stop offset="0.144" stop-color="rgb(89.411%, 94.509%, 94.902%)" stop-opacity="1"/>
+<stop offset="0.148" stop-color="rgb(89.411%, 94.509%, 94.509%)" stop-opacity="1"/>
+<stop offset="0.152" stop-color="rgb(89.019%, 94.117%, 94.509%)" stop-opacity="1"/>
+<stop offset="0.156" stop-color="rgb(88.627%, 94.117%, 94.117%)" stop-opacity="1"/>
+<stop offset="0.160" stop-color="rgb(87.843%, 93.725%, 93.725%)" stop-opacity="1"/>
+<stop offset="0.164" stop-color="rgb(87.843%, 93.333%, 93.725%)" stop-opacity="1"/>
+<stop offset="0.167" stop-color="rgb(87.451%, 93.333%, 93.725%)" stop-opacity="1"/>
+<stop offset="0.171" stop-color="rgb(87.059%, 92.941%, 93.333%)" stop-opacity="1"/>
+<stop offset="0.175" stop-color="rgb(87.059%, 92.941%, 93.333%)" stop-opacity="1"/>
+<stop offset="0.179" stop-color="rgb(86.666%, 92.941%, 93.333%)" stop-opacity="1"/>
+<stop offset="0.183" stop-color="rgb(86.274%, 92.549%, 92.941%)" stop-opacity="1"/>
+<stop offset="0.187" stop-color="rgb(85.882%, 92.549%, 92.941%)" stop-opacity="1"/>
+<stop offset="0.191" stop-color="rgb(85.882%, 92.156%, 92.549%)" stop-opacity="1"/>
+<stop offset="0.195" stop-color="rgb(85.490%, 92.156%, 92.549%)" stop-opacity="1"/>
+<stop offset="0.199" stop-color="rgb(85.490%, 92.156%, 92.156%)" stop-opacity="1"/>
+<stop offset="0.203" stop-color="rgb(85.098%, 92.156%, 92.156%)" stop-opacity="1"/>
+<stop offset="0.207" stop-color="rgb(84.706%, 91.764%, 91.764%)" stop-opacity="1"/>
+<stop offset="0.210" stop-color="rgb(84.313%, 91.764%, 91.764%)" stop-opacity="1"/>
+<stop offset="0.214" stop-color="rgb(83.921%, 91.764%, 91.764%)" stop-opacity="1"/>
+<stop offset="0.218" stop-color="rgb(83.921%, 91.372%, 91.372%)" stop-opacity="1"/>
+<stop offset="0.222" stop-color="rgb(83.921%, 91.372%, 91.372%)" stop-opacity="1"/>
+<stop offset="0.226" stop-color="rgb(83.529%, 90.980%, 90.980%)" stop-opacity="1"/>
+<stop offset="0.230" stop-color="rgb(83.137%, 90.980%, 90.980%)" stop-opacity="1"/>
+<stop offset="0.234" stop-color="rgb(82.745%, 90.588%, 90.980%)" stop-opacity="1"/>
+<stop offset="0.238" stop-color="rgb(82.353%, 90.196%, 90.588%)" stop-opacity="1"/>
+<stop offset="0.242" stop-color="rgb(81.961%, 90.196%, 90.196%)" stop-opacity="1"/>
+<stop offset="0.246" stop-color="rgb(81.961%, 90.196%, 90.196%)" stop-opacity="1"/>
+<stop offset="0.25" stop-color="rgb(81.568%, 90.196%, 90.196%)" stop-opacity="1"/>
+<stop offset="0.253" stop-color="rgb(81.176%, 89.804%, 89.804%)" stop-opacity="1"/>
+<stop offset="0.257" stop-color="rgb(80.784%, 89.804%, 89.804%)" stop-opacity="1"/>
+<stop offset="0.261" stop-color="rgb(80.392%, 89.411%, 89.411%)" stop-opacity="1"/>
+<stop offset="0.265" stop-color="rgb(80.000%, 89.411%, 89.411%)" stop-opacity="1"/>
+<stop offset="0.269" stop-color="rgb(80.000%, 89.411%, 89.411%)" stop-opacity="1"/>
+<stop offset="0.273" stop-color="rgb(80.000%, 89.411%, 89.411%)" stop-opacity="1"/>
+<stop offset="0.277" stop-color="rgb(79.608%, 89.019%, 88.627%)" stop-opacity="1"/>
+<stop offset="0.281" stop-color="rgb(79.216%, 88.627%, 88.627%)" stop-opacity="1"/>
+<stop offset="0.285" stop-color="rgb(78.823%, 88.627%, 88.627%)" stop-opacity="1"/>
+<stop offset="0.289" stop-color="rgb(78.823%, 88.627%, 88.627%)" stop-opacity="1"/>
+<stop offset="0.292" stop-color="rgb(78.431%, 88.627%, 88.627%)" stop-opacity="1"/>
+<stop offset="0.296" stop-color="rgb(78.039%, 88.235%, 88.235%)" stop-opacity="1"/>
+<stop offset="0.300" stop-color="rgb(77.647%, 88.235%, 88.235%)" stop-opacity="1"/>
+<stop offset="0.304" stop-color="rgb(77.255%, 87.843%, 87.843%)" stop-opacity="1"/>
+<stop offset="0.308" stop-color="rgb(77.255%, 87.843%, 87.843%)" stop-opacity="1"/>
+<stop offset="0.312" stop-color="rgb(76.863%, 87.843%, 87.843%)" stop-opacity="1"/>
+<stop offset="0.316" stop-color="rgb(76.863%, 87.843%, 87.451%)" stop-opacity="1"/>
+<stop offset="0.320" stop-color="rgb(76.078%, 87.451%, 87.059%)" stop-opacity="1"/>
+<stop offset="0.324" stop-color="rgb(75.686%, 87.059%, 87.059%)" stop-opacity="1"/>
+<stop offset="0.328" stop-color="rgb(75.686%, 87.059%, 87.059%)" stop-opacity="1"/>
+<stop offset="0.332" stop-color="rgb(75.294%, 86.666%, 86.666%)" stop-opacity="1"/>
+<stop offset="0.335" stop-color="rgb(74.902%, 86.666%, 86.666%)" stop-opacity="1"/>
+<stop offset="0.339" stop-color="rgb(74.510%, 86.274%, 86.666%)" stop-opacity="1"/>
+<stop offset="0.343" stop-color="rgb(74.118%, 86.274%, 86.274%)" stop-opacity="1"/>
+<stop offset="0.347" stop-color="rgb(74.118%, 86.274%, 86.274%)" stop-opacity="1"/>
+<stop offset="0.351" stop-color="rgb(74.118%, 86.274%, 85.882%)" stop-opacity="1"/>
+<stop offset="0.355" stop-color="rgb(73.725%, 85.882%, 85.882%)" stop-opacity="1"/>
+<stop offset="0.359" stop-color="rgb(73.333%, 85.882%, 85.490%)" stop-opacity="1"/>
+<stop offset="0.363" stop-color="rgb(72.941%, 85.882%, 85.490%)" stop-opacity="1"/>
+<stop offset="0.367" stop-color="rgb(72.941%, 85.882%, 85.490%)" stop-opacity="1"/>
+<stop offset="0.371" stop-color="rgb(72.549%, 85.490%, 85.098%)" stop-opacity="1"/>
+<stop offset="0.375" stop-color="rgb(72.157%, 85.490%, 85.098%)" stop-opacity="1"/>
+<stop offset="0.378" stop-color="rgb(71.765%, 85.098%, 84.706%)" stop-opacity="1"/>
+<stop offset="0.382" stop-color="rgb(71.765%, 85.098%, 84.706%)" stop-opacity="1"/>
+<stop offset="0.386" stop-color="rgb(71.372%, 84.706%, 84.313%)" stop-opacity="1"/>
+<stop offset="0.390" stop-color="rgb(70.980%, 84.706%, 84.313%)" stop-opacity="1"/>
+<stop offset="0.394" stop-color="rgb(70.588%, 84.706%, 84.313%)" stop-opacity="1"/>
+<stop offset="0.398" stop-color="rgb(70.196%, 84.313%, 83.921%)" stop-opacity="1"/>
+<stop offset="0.402" stop-color="rgb(70.196%, 84.313%, 83.921%)" stop-opacity="1"/>
+<stop offset="0.406" stop-color="rgb(69.804%, 83.921%, 83.529%)" stop-opacity="1"/>
+<stop offset="0.410" stop-color="rgb(69.412%, 83.921%, 83.529%)" stop-opacity="1"/>
+<stop offset="0.414" stop-color="rgb(69.020%, 83.529%, 83.529%)" stop-opacity="1"/>
+<stop offset="0.417" stop-color="rgb(69.020%, 83.529%, 83.137%)" stop-opacity="1"/>
+<stop offset="0.421" stop-color="rgb(68.627%, 83.529%, 83.137%)" stop-opacity="1"/>
+<stop offset="0.425" stop-color="rgb(68.235%, 83.529%, 82.745%)" stop-opacity="1"/>
+<stop offset="0.429" stop-color="rgb(67.843%, 83.137%, 82.745%)" stop-opacity="1"/>
+<stop offset="0.433" stop-color="rgb(67.843%, 83.137%, 82.353%)" stop-opacity="1"/>
+<stop offset="0.437" stop-color="rgb(67.451%, 83.137%, 82.353%)" stop-opacity="1"/>
+<stop offset="0.441" stop-color="rgb(67.059%, 82.745%, 82.353%)" stop-opacity="1"/>
+<stop offset="0.445" stop-color="rgb(66.667%, 82.353%, 81.961%)" stop-opacity="1"/>
+<stop offset="0.449" stop-color="rgb(66.275%, 82.353%, 81.961%)" stop-opacity="1"/>
+<stop offset="0.453" stop-color="rgb(66.275%, 82.353%, 81.568%)" stop-opacity="1"/>
+<stop offset="0.457" stop-color="rgb(65.882%, 82.353%, 81.568%)" stop-opacity="1"/>
+<stop offset="0.460" stop-color="rgb(65.490%, 81.961%, 81.568%)" stop-opacity="1"/>
+<stop offset="0.464" stop-color="rgb(65.098%, 81.961%, 81.176%)" stop-opacity="1"/>
+<stop offset="0.468" stop-color="rgb(65.098%, 81.961%, 81.176%)" stop-opacity="1"/>
+<stop offset="0.472" stop-color="rgb(64.706%, 81.568%, 81.176%)" stop-opacity="1"/>
+<stop offset="0.476" stop-color="rgb(64.314%, 81.568%, 81.176%)" stop-opacity="1"/>
+<stop offset="0.480" stop-color="rgb(63.922%, 81.568%, 81.176%)" stop-opacity="1"/>
+<stop offset="0.484" stop-color="rgb(63.922%, 81.176%, 80.784%)" stop-opacity="1"/>
+<stop offset="0.488" stop-color="rgb(63.529%, 81.176%, 80.784%)" stop-opacity="1"/>
+<stop offset="0.492" stop-color="rgb(62.745%, 80.784%, 80.000%)" stop-opacity="1"/>
+<stop offset="0.496" stop-color="rgb(62.745%, 80.784%, 80.000%)" stop-opacity="1"/>
+<stop offset="0.5" stop-color="rgb(62.353%, 80.784%, 80.000%)" stop-opacity="1"/>
+<stop offset="0.503" stop-color="rgb(61.961%, 80.392%, 79.608%)" stop-opacity="1"/>
+<stop offset="0.507" stop-color="rgb(61.569%, 80.000%, 79.608%)" stop-opacity="1"/>
+<stop offset="0.511" stop-color="rgb(61.569%, 80.000%, 79.608%)" stop-opacity="1"/>
+<stop offset="0.515" stop-color="rgb(61.177%, 80.000%, 79.608%)" stop-opacity="1"/>
+<stop offset="0.519" stop-color="rgb(60.784%, 80.000%, 79.216%)" stop-opacity="1"/>
+<stop offset="0.523" stop-color="rgb(60.392%, 79.608%, 79.216%)" stop-opacity="1"/>
+<stop offset="0.527" stop-color="rgb(60.392%, 79.608%, 79.216%)" stop-opacity="1"/>
+<stop offset="0.531" stop-color="rgb(60.000%, 79.608%, 79.216%)" stop-opacity="1"/>
+<stop offset="0.535" stop-color="rgb(59.608%, 79.216%, 78.823%)" stop-opacity="1"/>
+<stop offset="0.539" stop-color="rgb(59.608%, 79.216%, 78.823%)" stop-opacity="1"/>
+<stop offset="0.542" stop-color="rgb(59.216%, 79.216%, 78.431%)" stop-opacity="1"/>
+<stop offset="0.546" stop-color="rgb(58.824%, 79.216%, 78.431%)" stop-opacity="1"/>
+<stop offset="0.550" stop-color="rgb(58.432%, 78.823%, 78.431%)" stop-opacity="1"/>
+<stop offset="0.554" stop-color="rgb(58.432%, 78.823%, 78.039%)" stop-opacity="1"/>
+<stop offset="0.558" stop-color="rgb(58.039%, 78.823%, 78.039%)" stop-opacity="1"/>
+<stop offset="0.562" stop-color="rgb(57.647%, 78.431%, 77.647%)" stop-opacity="1"/>
+<stop offset="0.566" stop-color="rgb(57.647%, 78.431%, 77.647%)" stop-opacity="1"/>
+<stop offset="0.570" stop-color="rgb(57.255%, 78.039%, 77.647%)" stop-opacity="1"/>
+<stop offset="0.574" stop-color="rgb(56.471%, 78.039%, 77.255%)" stop-opacity="1"/>
+<stop offset="0.578" stop-color="rgb(56.079%, 78.039%, 77.255%)" stop-opacity="1"/>
+<stop offset="0.582" stop-color="rgb(56.079%, 78.039%, 77.255%)" stop-opacity="1"/>
+<stop offset="0.585" stop-color="rgb(55.686%, 77.647%, 76.863%)" stop-opacity="1"/>
+<stop offset="0.589" stop-color="rgb(55.294%, 77.255%, 76.863%)" stop-opacity="1"/>
+<stop offset="0.593" stop-color="rgb(55.294%, 77.255%, 76.470%)" stop-opacity="1"/>
+<stop offset="0.597" stop-color="rgb(54.902%, 77.255%, 76.470%)" stop-opacity="1"/>
+<stop offset="0.601" stop-color="rgb(54.118%, 77.255%, 76.470%)" stop-opacity="1"/>
+<stop offset="0.605" stop-color="rgb(54.118%, 76.863%, 76.078%)" stop-opacity="1"/>
+<stop offset="0.609" stop-color="rgb(53.726%, 76.863%, 76.078%)" stop-opacity="1"/>
+<stop offset="0.613" stop-color="rgb(53.334%, 76.863%, 76.078%)" stop-opacity="1"/>
+<stop offset="0.617" stop-color="rgb(53.334%, 76.863%, 75.686%)" stop-opacity="1"/>
+<stop offset="0.621" stop-color="rgb(52.941%, 76.470%, 75.686%)" stop-opacity="1"/>
+<stop offset="0.625" stop-color="rgb(52.549%, 76.470%, 75.686%)" stop-opacity="1"/>
+<stop offset="0.628" stop-color="rgb(52.549%, 76.078%, 75.294%)" stop-opacity="1"/>
+<stop offset="0.632" stop-color="rgb(52.157%, 76.078%, 75.294%)" stop-opacity="1"/>
+<stop offset="0.636" stop-color="rgb(51.765%, 76.078%, 75.294%)" stop-opacity="1"/>
+<stop offset="0.640" stop-color="rgb(51.765%, 76.078%, 75.294%)" stop-opacity="1"/>
+<stop offset="0.644" stop-color="rgb(50.981%, 75.686%, 74.902%)" stop-opacity="1"/>
+<stop offset="0.648" stop-color="rgb(50.588%, 75.686%, 74.902%)" stop-opacity="1"/>
+<stop offset="0.652" stop-color="rgb(50.588%, 75.686%, 74.902%)" stop-opacity="1"/>
+<stop offset="0.656" stop-color="rgb(50.196%, 75.294%, 74.902%)" stop-opacity="1"/>
+<stop offset="0.660" stop-color="rgb(49.803%, 75.294%, 74.510%)" stop-opacity="1"/>
+<stop offset="0.664" stop-color="rgb(49.803%, 75.294%, 74.510%)" stop-opacity="1"/>
+<stop offset="0.667" stop-color="rgb(49.411%, 75.294%, 74.510%)" stop-opacity="1"/>
+<stop offset="0.671" stop-color="rgb(49.018%, 74.902%, 74.118%)" stop-opacity="1"/>
+<stop offset="0.675" stop-color="rgb(49.018%, 74.902%, 74.118%)" stop-opacity="1"/>
+<stop offset="0.679" stop-color="rgb(48.234%, 74.902%, 73.725%)" stop-opacity="1"/>
+<stop offset="0.683" stop-color="rgb(47.842%, 74.510%, 73.725%)" stop-opacity="1"/>
+<stop offset="0.687" stop-color="rgb(47.842%, 74.510%, 73.725%)" stop-opacity="1"/>
+<stop offset="0.691" stop-color="rgb(47.058%, 74.118%, 73.333%)" stop-opacity="1"/>
+<stop offset="0.695" stop-color="rgb(46.665%, 74.118%, 73.333%)" stop-opacity="1"/>
+<stop offset="0.699" stop-color="rgb(46.665%, 74.118%, 73.333%)" stop-opacity="1"/>
+<stop offset="0.703" stop-color="rgb(46.273%, 73.725%, 72.941%)" stop-opacity="1"/>
+<stop offset="0.707" stop-color="rgb(45.881%, 73.725%, 72.941%)" stop-opacity="1"/>
+<stop offset="0.710" stop-color="rgb(45.881%, 73.725%, 72.941%)" stop-opacity="1"/>
+<stop offset="0.714" stop-color="rgb(45.097%, 73.333%, 72.549%)" stop-opacity="1"/>
+<stop offset="0.718" stop-color="rgb(45.097%, 73.333%, 72.549%)" stop-opacity="1"/>
+<stop offset="0.722" stop-color="rgb(44.705%, 73.333%, 72.549%)" stop-opacity="1"/>
+<stop offset="0.726" stop-color="rgb(44.313%, 72.941%, 72.157%)" stop-opacity="1"/>
+<stop offset="0.730" stop-color="rgb(44.313%, 72.941%, 72.157%)" stop-opacity="1"/>
+<stop offset="0.734" stop-color="rgb(43.920%, 72.941%, 72.157%)" stop-opacity="1"/>
+<stop offset="0.738" stop-color="rgb(43.136%, 72.941%, 71.765%)" stop-opacity="1"/>
+<stop offset="0.742" stop-color="rgb(43.136%, 72.941%, 71.765%)" stop-opacity="1"/>
+<stop offset="0.746" stop-color="rgb(42.744%, 72.549%, 71.765%)" stop-opacity="1"/>
+<stop offset="0.75" stop-color="rgb(42.744%, 72.549%, 71.765%)" stop-opacity="1"/>
+<stop offset="0.753" stop-color="rgb(42.352%, 72.549%, 71.372%)" stop-opacity="1"/>
+<stop offset="0.757" stop-color="rgb(41.567%, 72.157%, 71.372%)" stop-opacity="1"/>
+<stop offset="0.761" stop-color="rgb(41.567%, 72.157%, 71.372%)" stop-opacity="1"/>
+<stop offset="0.765" stop-color="rgb(41.175%, 72.157%, 70.980%)" stop-opacity="1"/>
+<stop offset="0.769" stop-color="rgb(41.175%, 72.157%, 70.980%)" stop-opacity="1"/>
+<stop offset="0.773" stop-color="rgb(40.783%, 71.765%, 70.980%)" stop-opacity="1"/>
+<stop offset="0.777" stop-color="rgb(39.999%, 71.765%, 70.980%)" stop-opacity="1"/>
+<stop offset="0.781" stop-color="rgb(39.999%, 71.765%, 70.980%)" stop-opacity="1"/>
+<stop offset="0.785" stop-color="rgb(39.607%, 71.372%, 70.588%)" stop-opacity="1"/>
+<stop offset="0.789" stop-color="rgb(39.607%, 71.372%, 70.588%)" stop-opacity="1"/>
+<stop offset="0.792" stop-color="rgb(38.822%, 70.980%, 70.196%)" stop-opacity="1"/>
+<stop offset="0.796" stop-color="rgb(38.822%, 70.980%, 70.196%)" stop-opacity="1"/>
+<stop offset="0.800" stop-color="rgb(38.430%, 70.980%, 69.804%)" stop-opacity="1"/>
+<stop offset="0.804" stop-color="rgb(37.646%, 70.980%, 69.804%)" stop-opacity="1"/>
+<stop offset="0.808" stop-color="rgb(37.646%, 70.980%, 69.804%)" stop-opacity="1"/>
+<stop offset="0.812" stop-color="rgb(37.254%, 70.588%, 69.804%)" stop-opacity="1"/>
+<stop offset="0.816" stop-color="rgb(37.254%, 70.588%, 69.804%)" stop-opacity="1"/>
+<stop offset="0.820" stop-color="rgb(36.470%, 70.588%, 69.804%)" stop-opacity="1"/>
+<stop offset="0.824" stop-color="rgb(36.470%, 70.588%, 69.804%)" stop-opacity="1"/>
+<stop offset="0.828" stop-color="rgb(36.077%, 70.196%, 69.412%)" stop-opacity="1"/>
+<stop offset="0.832" stop-color="rgb(36.077%, 70.196%, 69.412%)" stop-opacity="1"/>
+<stop offset="0.835" stop-color="rgb(35.293%, 70.196%, 69.412%)" stop-opacity="1"/>
+<stop offset="0.839" stop-color="rgb(35.293%, 70.196%, 69.020%)" stop-opacity="1"/>
+<stop offset="0.843" stop-color="rgb(34.901%, 69.804%, 69.020%)" stop-opacity="1"/>
+<stop offset="0.847" stop-color="rgb(34.117%, 69.804%, 69.020%)" stop-opacity="1"/>
+<stop offset="0.851" stop-color="rgb(34.117%, 69.804%, 68.627%)" stop-opacity="1"/>
+<stop offset="0.855" stop-color="rgb(33.332%, 69.412%, 68.627%)" stop-opacity="1"/>
+<stop offset="0.859" stop-color="rgb(33.332%, 69.412%, 68.627%)" stop-opacity="1"/>
+<stop offset="0.863" stop-color="rgb(32.940%, 69.412%, 68.627%)" stop-opacity="1"/>
+<stop offset="0.867" stop-color="rgb(32.940%, 69.412%, 68.235%)" stop-opacity="1"/>
+<stop offset="0.871" stop-color="rgb(32.156%, 69.412%, 68.235%)" stop-opacity="1"/>
+<stop offset="0.875" stop-color="rgb(32.156%, 69.412%, 68.235%)" stop-opacity="1"/>
+<stop offset="0.882" stop-color="rgb(31.372%, 69.020%, 68.235%)" stop-opacity="1"/>
+<stop offset="0.890" stop-color="rgb(30.979%, 69.020%, 67.843%)" stop-opacity="1"/>
+<stop offset="0.898" stop-color="rgb(30.195%, 68.627%, 67.843%)" stop-opacity="1"/>
+<stop offset="0.906" stop-color="rgb(30.195%, 68.627%, 67.451%)" stop-opacity="1"/>
+<stop offset="0.914" stop-color="rgb(29.411%, 68.627%, 67.451%)" stop-opacity="1"/>
+<stop offset="0.921" stop-color="rgb(29.019%, 68.627%, 67.451%)" stop-opacity="1"/>
+<stop offset="0.929" stop-color="rgb(27.842%, 68.235%, 67.059%)" stop-opacity="1"/>
+<stop offset="0.937" stop-color="rgb(27.450%, 67.843%, 66.667%)" stop-opacity="1"/>
+<stop offset="0.945" stop-color="rgb(26.666%, 67.451%, 66.667%)" stop-opacity="1"/>
+<stop offset="0.953" stop-color="rgb(25.881%, 67.451%, 66.275%)" stop-opacity="1"/>
+<stop offset="0.960" stop-color="rgb(25.881%, 67.451%, 66.275%)" stop-opacity="1"/>
+<stop offset="0.968" stop-color="rgb(25.097%, 67.451%, 65.882%)" stop-opacity="1"/>
+<stop offset="0.976" stop-color="rgb(24.313%, 67.059%, 65.882%)" stop-opacity="1"/>
+<stop offset="0.984" stop-color="rgb(24.313%, 67.059%, 65.882%)" stop-opacity="1"/>
+<stop offset="0.992" stop-color="rgb(23.529%, 67.059%, 65.882%)" stop-opacity="1"/>
+<stop offset="1" stop-color="rgb(22.744%, 67.059%, 65.882%)" stop-opacity="1"/>
+</linearGradient>
+<g id="glyph-5-11">
+<path d="M 2.625 -1.046 C 2.570 -0.753 2.421 -0.503 2.171 -0.296 C 1.941 -0.097 1.675 0 1.375 0 L 1.093 0 C 0.800 0 0.570 -0.097 0.406 -0.296 C 0.238 -0.503 0.179 -0.753 0.234 -1.046 L 0.718 -3.718 C 0.769 -4.007 0.914 -4.257 1.156 -4.468 C 1.406 -4.675 1.675 -4.781 1.968 -4.781 L 2.25 -4.781 C 2.539 -4.781 2.769 -4.675 2.937 -4.468 C 3.101 -4.269 3.156 -4.019 3.093 -3.718 Z M 2.625 -3.718 C 2.656 -3.875 2.625 -4.007 2.531 -4.125 C 2.437 -4.238 2.312 -4.296 2.156 -4.296 L 1.875 -4.296 C 1.718 -4.296 1.570 -4.238 1.437 -4.125 C 1.300 -4.007 1.222 -3.875 1.203 -3.718 L 0.718 -1.046 C 0.687 -0.890 0.710 -0.753 0.796 -0.640 C 0.890 -0.523 1.019 -0.468 1.187 -0.468 L 1.468 -0.468 C 1.625 -0.468 1.765 -0.523 1.890 -0.640 C 2.023 -0.753 2.109 -0.890 2.140 -1.046 Z M 2.625 -3.718 "/>
+</g>
+<g id="glyph-5-7">
+<path d="M 0.265 -1.25 C 0.273 -1.281 0.285 -1.300 0.296 -1.312 L 1.921 -4.812 C 1.972 -4.937 2.066 -5 2.203 -5 C 2.367 -5 2.437 -4.914 2.406 -4.75 C 2.394 -4.726 2.382 -4.703 2.375 -4.671 L 0.890 -1.5 L 2.062 -1.5 L 2.203 -2.25 C 2.234 -2.414 2.332 -2.5 2.5 -2.5 C 2.664 -2.5 2.734 -2.414 2.703 -2.25 L 2.562 -1.5 L 3.062 -1.5 C 3.226 -1.5 3.296 -1.414 3.265 -1.25 C 3.234 -1.082 3.132 -1 2.968 -1 L 2.468 -1 L 2.343 -0.25 C 2.312 -0.082 2.210 0 2.046 0 C 1.878 0 1.812 -0.082 1.843 -0.25 L 1.968 -1 L 0.484 -1 C 0.316 -1 0.242 -1.082 0.265 -1.25 Z M 0.265 -1.25 "/>
+</g>
+<linearGradient id="linear-pattern-20" gradientUnits="userSpaceOnUse" x1="425.590" y1="107.982" x2="417.203" y2="90.001" gradientTransform="matrix(0.998, 0, 0, -0.998, 0, 841.323)">
+<stop offset="0" stop-color="rgb(35.293%, 70.196%, 69.412%)" stop-opacity="1"/>
+<stop offset="0.003" stop-color="rgb(36.077%, 70.196%, 69.412%)" stop-opacity="1"/>
+<stop offset="0.007" stop-color="rgb(36.470%, 70.588%, 69.804%)" stop-opacity="1"/>
+<stop offset="0.011" stop-color="rgb(37.254%, 70.588%, 69.804%)" stop-opacity="1"/>
+<stop offset="0.015" stop-color="rgb(37.646%, 70.980%, 69.804%)" stop-opacity="1"/>
+<stop offset="0.019" stop-color="rgb(38.430%, 70.980%, 69.804%)" stop-opacity="1"/>
+<stop offset="0.023" stop-color="rgb(38.430%, 70.980%, 70.196%)" stop-opacity="1"/>
+<stop offset="0.027" stop-color="rgb(38.822%, 70.980%, 70.196%)" stop-opacity="1"/>
+<stop offset="0.031" stop-color="rgb(39.607%, 71.372%, 70.588%)" stop-opacity="1"/>
+<stop offset="0.035" stop-color="rgb(39.999%, 71.765%, 70.980%)" stop-opacity="1"/>
+<stop offset="0.039" stop-color="rgb(40.783%, 71.765%, 70.980%)" stop-opacity="1"/>
+<stop offset="0.042" stop-color="rgb(41.175%, 72.157%, 70.980%)" stop-opacity="1"/>
+<stop offset="0.046" stop-color="rgb(41.567%, 72.157%, 71.372%)" stop-opacity="1"/>
+<stop offset="0.050" stop-color="rgb(42.352%, 72.549%, 71.372%)" stop-opacity="1"/>
+<stop offset="0.054" stop-color="rgb(42.744%, 72.549%, 71.765%)" stop-opacity="1"/>
+<stop offset="0.058" stop-color="rgb(43.136%, 72.941%, 71.765%)" stop-opacity="1"/>
+<stop offset="0.062" stop-color="rgb(43.920%, 72.941%, 71.765%)" stop-opacity="1"/>
+<stop offset="0.066" stop-color="rgb(44.313%, 72.941%, 72.157%)" stop-opacity="1"/>
+<stop offset="0.070" stop-color="rgb(44.313%, 72.941%, 72.157%)" stop-opacity="1"/>
+<stop offset="0.074" stop-color="rgb(44.705%, 73.333%, 72.549%)" stop-opacity="1"/>
+<stop offset="0.078" stop-color="rgb(45.097%, 73.333%, 72.549%)" stop-opacity="1"/>
+<stop offset="0.082" stop-color="rgb(45.881%, 73.725%, 72.941%)" stop-opacity="1"/>
+<stop offset="0.085" stop-color="rgb(46.273%, 73.725%, 72.941%)" stop-opacity="1"/>
+<stop offset="0.089" stop-color="rgb(46.665%, 74.118%, 73.333%)" stop-opacity="1"/>
+<stop offset="0.093" stop-color="rgb(47.058%, 74.118%, 73.333%)" stop-opacity="1"/>
+<stop offset="0.097" stop-color="rgb(47.842%, 74.510%, 73.725%)" stop-opacity="1"/>
+<stop offset="0.101" stop-color="rgb(48.234%, 74.902%, 73.725%)" stop-opacity="1"/>
+<stop offset="0.105" stop-color="rgb(49.018%, 74.902%, 74.118%)" stop-opacity="1"/>
+<stop offset="0.109" stop-color="rgb(49.411%, 75.294%, 74.118%)" stop-opacity="1"/>
+<stop offset="0.113" stop-color="rgb(49.411%, 75.294%, 74.510%)" stop-opacity="1"/>
+<stop offset="0.117" stop-color="rgb(49.803%, 75.294%, 74.510%)" stop-opacity="1"/>
+<stop offset="0.121" stop-color="rgb(50.196%, 75.294%, 74.902%)" stop-opacity="1"/>
+<stop offset="0.125" stop-color="rgb(50.588%, 75.686%, 74.902%)" stop-opacity="1"/>
+<stop offset="0.128" stop-color="rgb(50.981%, 75.686%, 74.902%)" stop-opacity="1"/>
+<stop offset="0.132" stop-color="rgb(51.765%, 76.078%, 75.294%)" stop-opacity="1"/>
+<stop offset="0.136" stop-color="rgb(52.157%, 76.078%, 75.294%)" stop-opacity="1"/>
+<stop offset="0.140" stop-color="rgb(52.549%, 76.078%, 75.294%)" stop-opacity="1"/>
+<stop offset="0.144" stop-color="rgb(52.941%, 76.470%, 75.686%)" stop-opacity="1"/>
+<stop offset="0.148" stop-color="rgb(52.941%, 76.470%, 75.686%)" stop-opacity="1"/>
+<stop offset="0.152" stop-color="rgb(53.334%, 76.863%, 76.078%)" stop-opacity="1"/>
+<stop offset="0.156" stop-color="rgb(53.726%, 76.863%, 76.078%)" stop-opacity="1"/>
+<stop offset="0.160" stop-color="rgb(54.118%, 77.255%, 76.470%)" stop-opacity="1"/>
+<stop offset="0.164" stop-color="rgb(54.902%, 77.255%, 76.470%)" stop-opacity="1"/>
+<stop offset="0.167" stop-color="rgb(55.294%, 77.255%, 76.470%)" stop-opacity="1"/>
+<stop offset="0.171" stop-color="rgb(55.686%, 77.647%, 76.863%)" stop-opacity="1"/>
+<stop offset="0.175" stop-color="rgb(56.079%, 78.039%, 77.255%)" stop-opacity="1"/>
+<stop offset="0.179" stop-color="rgb(56.079%, 78.039%, 77.255%)" stop-opacity="1"/>
+<stop offset="0.183" stop-color="rgb(56.471%, 78.039%, 77.255%)" stop-opacity="1"/>
+<stop offset="0.187" stop-color="rgb(57.255%, 78.039%, 77.647%)" stop-opacity="1"/>
+<stop offset="0.191" stop-color="rgb(57.647%, 78.431%, 77.647%)" stop-opacity="1"/>
+<stop offset="0.195" stop-color="rgb(58.039%, 78.823%, 78.039%)" stop-opacity="1"/>
+<stop offset="0.199" stop-color="rgb(58.432%, 78.823%, 78.039%)" stop-opacity="1"/>
+<stop offset="0.203" stop-color="rgb(58.824%, 79.216%, 78.431%)" stop-opacity="1"/>
+<stop offset="0.207" stop-color="rgb(58.824%, 79.216%, 78.431%)" stop-opacity="1"/>
+<stop offset="0.210" stop-color="rgb(59.216%, 79.216%, 78.823%)" stop-opacity="1"/>
+<stop offset="0.214" stop-color="rgb(59.608%, 79.216%, 78.823%)" stop-opacity="1"/>
+<stop offset="0.218" stop-color="rgb(60.000%, 79.608%, 79.216%)" stop-opacity="1"/>
+<stop offset="0.222" stop-color="rgb(60.392%, 79.608%, 79.216%)" stop-opacity="1"/>
+<stop offset="0.226" stop-color="rgb(60.784%, 80.000%, 79.216%)" stop-opacity="1"/>
+<stop offset="0.230" stop-color="rgb(61.177%, 80.000%, 79.608%)" stop-opacity="1"/>
+<stop offset="0.234" stop-color="rgb(61.177%, 80.000%, 79.608%)" stop-opacity="1"/>
+<stop offset="0.238" stop-color="rgb(61.569%, 80.000%, 79.608%)" stop-opacity="1"/>
+<stop offset="0.242" stop-color="rgb(61.961%, 80.392%, 79.608%)" stop-opacity="1"/>
+<stop offset="0.246" stop-color="rgb(62.353%, 80.784%, 80.000%)" stop-opacity="1"/>
+<stop offset="0.25" stop-color="rgb(62.745%, 80.784%, 80.000%)" stop-opacity="1"/>
+<stop offset="0.253" stop-color="rgb(63.529%, 81.176%, 80.784%)" stop-opacity="1"/>
+<stop offset="0.257" stop-color="rgb(63.529%, 81.176%, 80.784%)" stop-opacity="1"/>
+<stop offset="0.261" stop-color="rgb(63.922%, 81.568%, 81.176%)" stop-opacity="1"/>
+<stop offset="0.265" stop-color="rgb(64.314%, 81.568%, 81.176%)" stop-opacity="1"/>
+<stop offset="0.269" stop-color="rgb(64.706%, 81.568%, 81.176%)" stop-opacity="1"/>
+<stop offset="0.273" stop-color="rgb(65.098%, 81.961%, 81.176%)" stop-opacity="1"/>
+<stop offset="0.277" stop-color="rgb(65.490%, 81.961%, 81.568%)" stop-opacity="1"/>
+<stop offset="0.281" stop-color="rgb(65.490%, 81.961%, 81.568%)" stop-opacity="1"/>
+<stop offset="0.285" stop-color="rgb(65.882%, 82.353%, 81.568%)" stop-opacity="1"/>
+<stop offset="0.289" stop-color="rgb(66.275%, 82.353%, 81.961%)" stop-opacity="1"/>
+<stop offset="0.292" stop-color="rgb(66.667%, 82.353%, 81.961%)" stop-opacity="1"/>
+<stop offset="0.296" stop-color="rgb(67.059%, 82.745%, 82.353%)" stop-opacity="1"/>
+<stop offset="0.300" stop-color="rgb(67.451%, 83.137%, 82.353%)" stop-opacity="1"/>
+<stop offset="0.304" stop-color="rgb(67.451%, 83.137%, 82.353%)" stop-opacity="1"/>
+<stop offset="0.308" stop-color="rgb(67.843%, 83.137%, 82.745%)" stop-opacity="1"/>
+<stop offset="0.312" stop-color="rgb(68.235%, 83.529%, 82.745%)" stop-opacity="1"/>
+<stop offset="0.316" stop-color="rgb(68.627%, 83.529%, 83.137%)" stop-opacity="1"/>
+<stop offset="0.320" stop-color="rgb(69.020%, 83.529%, 83.137%)" stop-opacity="1"/>
+<stop offset="0.324" stop-color="rgb(69.020%, 83.529%, 83.529%)" stop-opacity="1"/>
+<stop offset="0.328" stop-color="rgb(69.412%, 83.921%, 83.529%)" stop-opacity="1"/>
+<stop offset="0.332" stop-color="rgb(69.804%, 83.921%, 83.529%)" stop-opacity="1"/>
+<stop offset="0.335" stop-color="rgb(70.196%, 84.313%, 83.921%)" stop-opacity="1"/>
+<stop offset="0.339" stop-color="rgb(70.588%, 84.706%, 83.921%)" stop-opacity="1"/>
+<stop offset="0.343" stop-color="rgb(70.588%, 84.706%, 84.313%)" stop-opacity="1"/>
+<stop offset="0.347" stop-color="rgb(70.980%, 84.706%, 84.313%)" stop-opacity="1"/>
+<stop offset="0.351" stop-color="rgb(71.372%, 85.098%, 84.706%)" stop-opacity="1"/>
+<stop offset="0.355" stop-color="rgb(71.765%, 85.098%, 84.706%)" stop-opacity="1"/>
+<stop offset="0.359" stop-color="rgb(72.157%, 85.490%, 84.706%)" stop-opacity="1"/>
+<stop offset="0.363" stop-color="rgb(72.157%, 85.490%, 85.098%)" stop-opacity="1"/>
+<stop offset="0.367" stop-color="rgb(72.549%, 85.490%, 85.098%)" stop-opacity="1"/>
+<stop offset="0.371" stop-color="rgb(72.941%, 85.882%, 85.490%)" stop-opacity="1"/>
+<stop offset="0.375" stop-color="rgb(73.333%, 85.882%, 85.490%)" stop-opacity="1"/>
+<stop offset="0.378" stop-color="rgb(73.725%, 85.882%, 85.882%)" stop-opacity="1"/>
+<stop offset="0.382" stop-color="rgb(73.725%, 85.882%, 85.882%)" stop-opacity="1"/>
+<stop offset="0.386" stop-color="rgb(74.118%, 86.274%, 85.882%)" stop-opacity="1"/>
+<stop offset="0.390" stop-color="rgb(74.118%, 86.274%, 86.274%)" stop-opacity="1"/>
+<stop offset="0.394" stop-color="rgb(74.510%, 86.274%, 86.274%)" stop-opacity="1"/>
+<stop offset="0.398" stop-color="rgb(74.510%, 86.274%, 86.666%)" stop-opacity="1"/>
+<stop offset="0.402" stop-color="rgb(74.902%, 86.666%, 86.666%)" stop-opacity="1"/>
+<stop offset="0.406" stop-color="rgb(75.294%, 86.666%, 86.666%)" stop-opacity="1"/>
+<stop offset="0.410" stop-color="rgb(75.686%, 87.059%, 87.059%)" stop-opacity="1"/>
+<stop offset="0.414" stop-color="rgb(76.078%, 87.451%, 87.059%)" stop-opacity="1"/>
+<stop offset="0.417" stop-color="rgb(76.078%, 87.451%, 87.059%)" stop-opacity="1"/>
+<stop offset="0.421" stop-color="rgb(76.863%, 87.843%, 87.451%)" stop-opacity="1"/>
+<stop offset="0.425" stop-color="rgb(76.863%, 87.843%, 87.843%)" stop-opacity="1"/>
+<stop offset="0.429" stop-color="rgb(77.255%, 87.843%, 87.843%)" stop-opacity="1"/>
+<stop offset="0.433" stop-color="rgb(77.255%, 87.843%, 87.843%)" stop-opacity="1"/>
+<stop offset="0.437" stop-color="rgb(77.647%, 88.235%, 88.235%)" stop-opacity="1"/>
+<stop offset="0.441" stop-color="rgb(78.039%, 88.235%, 88.235%)" stop-opacity="1"/>
+<stop offset="0.445" stop-color="rgb(78.431%, 88.627%, 88.627%)" stop-opacity="1"/>
+<stop offset="0.449" stop-color="rgb(78.431%, 88.627%, 88.627%)" stop-opacity="1"/>
+<stop offset="0.453" stop-color="rgb(78.823%, 88.627%, 88.627%)" stop-opacity="1"/>
+<stop offset="0.457" stop-color="rgb(79.216%, 88.627%, 88.627%)" stop-opacity="1"/>
+<stop offset="0.460" stop-color="rgb(79.608%, 89.019%, 88.627%)" stop-opacity="1"/>
+<stop offset="0.464" stop-color="rgb(79.608%, 89.019%, 89.019%)" stop-opacity="1"/>
+<stop offset="0.468" stop-color="rgb(80.000%, 89.411%, 89.411%)" stop-opacity="1"/>
+<stop offset="0.472" stop-color="rgb(80.000%, 89.411%, 89.411%)" stop-opacity="1"/>
+<stop offset="0.476" stop-color="rgb(80.000%, 89.411%, 89.411%)" stop-opacity="1"/>
+<stop offset="0.480" stop-color="rgb(80.392%, 89.411%, 89.411%)" stop-opacity="1"/>
+<stop offset="0.484" stop-color="rgb(80.784%, 89.804%, 89.804%)" stop-opacity="1"/>
+<stop offset="0.488" stop-color="rgb(81.176%, 89.804%, 89.804%)" stop-opacity="1"/>
+<stop offset="0.492" stop-color="rgb(81.176%, 89.804%, 89.804%)" stop-opacity="1"/>
+<stop offset="0.496" stop-color="rgb(81.568%, 90.196%, 90.196%)" stop-opacity="1"/>
+<stop offset="0.5" stop-color="rgb(81.961%, 90.196%, 90.196%)" stop-opacity="1"/>
+<stop offset="0.503" stop-color="rgb(81.961%, 90.196%, 90.196%)" stop-opacity="1"/>
+<stop offset="0.507" stop-color="rgb(82.353%, 90.196%, 90.588%)" stop-opacity="1"/>
+<stop offset="0.511" stop-color="rgb(82.745%, 90.588%, 90.980%)" stop-opacity="1"/>
+<stop offset="0.515" stop-color="rgb(83.137%, 90.980%, 90.980%)" stop-opacity="1"/>
+<stop offset="0.519" stop-color="rgb(83.137%, 90.980%, 90.980%)" stop-opacity="1"/>
+<stop offset="0.523" stop-color="rgb(83.529%, 90.980%, 90.980%)" stop-opacity="1"/>
+<stop offset="0.527" stop-color="rgb(83.921%, 91.372%, 91.372%)" stop-opacity="1"/>
+<stop offset="0.531" stop-color="rgb(83.921%, 91.372%, 91.372%)" stop-opacity="1"/>
+<stop offset="0.535" stop-color="rgb(84.313%, 91.764%, 91.764%)" stop-opacity="1"/>
+<stop offset="0.539" stop-color="rgb(84.313%, 91.764%, 91.764%)" stop-opacity="1"/>
+<stop offset="0.542" stop-color="rgb(84.313%, 91.764%, 91.764%)" stop-opacity="1"/>
+<stop offset="0.546" stop-color="rgb(84.706%, 91.764%, 92.156%)" stop-opacity="1"/>
+<stop offset="0.550" stop-color="rgb(85.098%, 92.156%, 92.156%)" stop-opacity="1"/>
+<stop offset="0.554" stop-color="rgb(85.098%, 92.156%, 92.156%)" stop-opacity="1"/>
+<stop offset="0.558" stop-color="rgb(85.490%, 92.156%, 92.549%)" stop-opacity="1"/>
+<stop offset="0.562" stop-color="rgb(85.882%, 92.156%, 92.549%)" stop-opacity="1"/>
+<stop offset="0.566" stop-color="rgb(85.882%, 92.156%, 92.549%)" stop-opacity="1"/>
+<stop offset="0.570" stop-color="rgb(85.882%, 92.549%, 92.941%)" stop-opacity="1"/>
+<stop offset="0.574" stop-color="rgb(86.274%, 92.549%, 92.941%)" stop-opacity="1"/>
+<stop offset="0.578" stop-color="rgb(86.274%, 92.549%, 92.941%)" stop-opacity="1"/>
+<stop offset="0.582" stop-color="rgb(86.666%, 92.941%, 93.333%)" stop-opacity="1"/>
+<stop offset="0.585" stop-color="rgb(87.059%, 92.941%, 93.333%)" stop-opacity="1"/>
+<stop offset="0.589" stop-color="rgb(87.059%, 92.941%, 93.333%)" stop-opacity="1"/>
+<stop offset="0.593" stop-color="rgb(87.451%, 93.333%, 93.725%)" stop-opacity="1"/>
+<stop offset="0.597" stop-color="rgb(87.843%, 93.333%, 93.725%)" stop-opacity="1"/>
+<stop offset="0.601" stop-color="rgb(87.843%, 93.725%, 93.725%)" stop-opacity="1"/>
+<stop offset="0.605" stop-color="rgb(87.843%, 93.725%, 93.725%)" stop-opacity="1"/>
+<stop offset="0.609" stop-color="rgb(88.627%, 94.117%, 94.117%)" stop-opacity="1"/>
+<stop offset="0.613" stop-color="rgb(88.627%, 94.117%, 94.509%)" stop-opacity="1"/>
+<stop offset="0.617" stop-color="rgb(89.019%, 94.117%, 94.509%)" stop-opacity="1"/>
+<stop offset="0.621" stop-color="rgb(89.019%, 94.117%, 94.509%)" stop-opacity="1"/>
+<stop offset="0.625" stop-color="rgb(89.411%, 94.509%, 94.902%)" stop-opacity="1"/>
+<stop offset="0.628" stop-color="rgb(89.411%, 94.509%, 94.902%)" stop-opacity="1"/>
+<stop offset="0.632" stop-color="rgb(89.411%, 94.509%, 94.902%)" stop-opacity="1"/>
+<stop offset="0.636" stop-color="rgb(89.804%, 94.902%, 94.902%)" stop-opacity="1"/>
+<stop offset="0.640" stop-color="rgb(89.804%, 94.902%, 94.902%)" stop-opacity="1"/>
+<stop offset="0.644" stop-color="rgb(90.196%, 94.902%, 95.294%)" stop-opacity="1"/>
+<stop offset="0.648" stop-color="rgb(90.588%, 94.902%, 95.294%)" stop-opacity="1"/>
+<stop offset="0.652" stop-color="rgb(90.588%, 94.902%, 95.294%)" stop-opacity="1"/>
+<stop offset="0.656" stop-color="rgb(90.980%, 95.294%, 95.294%)" stop-opacity="1"/>
+<stop offset="0.660" stop-color="rgb(90.980%, 95.294%, 95.294%)" stop-opacity="1"/>
+<stop offset="0.664" stop-color="rgb(90.980%, 95.294%, 95.686%)" stop-opacity="1"/>
+<stop offset="0.667" stop-color="rgb(91.372%, 95.686%, 95.686%)" stop-opacity="1"/>
+<stop offset="0.671" stop-color="rgb(91.372%, 95.686%, 95.686%)" stop-opacity="1"/>
+<stop offset="0.675" stop-color="rgb(91.764%, 95.686%, 96.078%)" stop-opacity="1"/>
+<stop offset="0.679" stop-color="rgb(91.764%, 95.686%, 96.078%)" stop-opacity="1"/>
+<stop offset="0.683" stop-color="rgb(92.156%, 96.078%, 96.078%)" stop-opacity="1"/>
+<stop offset="0.687" stop-color="rgb(92.156%, 96.078%, 96.470%)" stop-opacity="1"/>
+<stop offset="0.691" stop-color="rgb(92.549%, 96.078%, 96.470%)" stop-opacity="1"/>
+<stop offset="0.695" stop-color="rgb(92.549%, 96.078%, 96.470%)" stop-opacity="1"/>
+<stop offset="0.699" stop-color="rgb(92.941%, 96.470%, 96.470%)" stop-opacity="1"/>
+<stop offset="0.703" stop-color="rgb(92.941%, 96.470%, 96.862%)" stop-opacity="1"/>
+<stop offset="0.707" stop-color="rgb(92.941%, 96.470%, 96.862%)" stop-opacity="1"/>
+<stop offset="0.710" stop-color="rgb(93.333%, 96.470%, 96.862%)" stop-opacity="1"/>
+<stop offset="0.714" stop-color="rgb(93.333%, 96.470%, 97.254%)" stop-opacity="1"/>
+<stop offset="0.718" stop-color="rgb(93.725%, 96.862%, 97.254%)" stop-opacity="1"/>
+<stop offset="0.722" stop-color="rgb(93.725%, 96.862%, 97.254%)" stop-opacity="1"/>
+<stop offset="0.726" stop-color="rgb(94.509%, 97.254%, 97.254%)" stop-opacity="1"/>
+<stop offset="0.734" stop-color="rgb(94.117%, 97.254%, 97.647%)" stop-opacity="1"/>
+<stop offset="0.742" stop-color="rgb(94.509%, 97.254%, 97.647%)" stop-opacity="1"/>
+<stop offset="0.75" stop-color="rgb(94.902%, 97.647%, 98.039%)" stop-opacity="1"/>
+<stop offset="0.757" stop-color="rgb(95.294%, 98.039%, 98.039%)" stop-opacity="1"/>
+<stop offset="0.765" stop-color="rgb(95.686%, 98.039%, 98.431%)" stop-opacity="1"/>
+<stop offset="0.773" stop-color="rgb(96.078%, 98.039%, 98.431%)" stop-opacity="1"/>
+<stop offset="0.781" stop-color="rgb(96.078%, 98.039%, 98.431%)" stop-opacity="1"/>
+<stop offset="0.789" stop-color="rgb(96.078%, 98.431%, 98.823%)" stop-opacity="1"/>
+<stop offset="0.796" stop-color="rgb(96.470%, 98.431%, 98.823%)" stop-opacity="1"/>
+<stop offset="0.812" stop-color="rgb(96.862%, 98.431%, 99.215%)" stop-opacity="1"/>
+<stop offset="0.875" stop-color="rgb(96.862%, 98.431%, 99.215%)" stop-opacity="1"/>
+<stop offset="1" stop-color="rgb(96.862%, 98.431%, 99.215%)" stop-opacity="1"/>
+</linearGradient>
+<g id="glyph-5-3">
+<path d="M 2.203 -1.25 C 2.265 -1.25 2.316 -1.25 2.359 -1.25 C 2.703 -1.25 2.984 -1.367 3.203 -1.609 C 3.429 -1.859 3.531 -2.156 3.5 -2.5 C 3.457 -2.988 3.218 -3.347 2.781 -3.578 Z M 2.093 -0.781 L 1.937 -0.171 C 1.914 -0.054 1.843 0 1.718 0 C 1.550 0 1.460 -0.082 1.453 -0.25 C 1.441 -0.269 1.488 -0.5 1.593 -0.937 C 1.289 -1.082 1.039 -1.296 0.843 -1.578 C 0.644 -1.859 0.531 -2.164 0.5 -2.5 C 0.457 -2.976 0.593 -3.390 0.906 -3.734 C 1.218 -4.078 1.613 -4.25 2.093 -4.25 C 2.187 -4.25 2.289 -4.238 2.406 -4.218 L 2.562 -4.828 C 2.582 -4.941 2.656 -5 2.781 -5 C 2.945 -5 3.035 -4.914 3.046 -4.75 C 3.054 -4.726 3.003 -4.5 2.890 -4.062 C 3.203 -3.914 3.457 -3.703 3.656 -3.421 C 3.851 -3.140 3.968 -2.832 4 -2.5 C 4.039 -2.007 3.906 -1.593 3.593 -1.25 C 3.281 -0.914 2.882 -0.75 2.406 -0.75 C 2.289 -0.75 2.187 -0.757 2.093 -0.781 Z M 1.718 -1.421 L 2.296 -3.734 C 2.222 -3.742 2.171 -3.75 2.140 -3.75 C 1.796 -3.75 1.507 -3.625 1.281 -3.375 C 1.062 -3.132 0.968 -2.843 1 -2.5 C 1.039 -2.019 1.281 -1.660 1.718 -1.421 Z M 1.718 -1.421 "/>
+</g>
+<g id="glyph-5-5">
+<path d="M 1 -2.5 L 0.765 -1.25 C 0.734 -1.039 0.773 -0.863 0.890 -0.718 C 1.015 -0.570 1.179 -0.5 1.390 -0.5 C 1.597 -0.5 1.785 -0.570 1.953 -0.718 C 2.128 -0.863 2.234 -1.039 2.265 -1.25 L 2.359 -1.75 C 2.398 -1.957 2.359 -2.132 2.234 -2.281 C 2.117 -2.425 1.957 -2.5 1.75 -2.5 Z M 2.703 -5 C 2.859 -5 2.925 -4.914 2.906 -4.75 C 2.882 -4.625 2.828 -4.550 2.734 -4.531 C 2.347 -4.437 1.984 -4.210 1.640 -3.859 C 1.367 -3.585 1.191 -3.300 1.109 -3 L 1.843 -3 C 2.187 -3 2.457 -2.875 2.656 -2.625 C 2.851 -2.382 2.921 -2.093 2.859 -1.75 L 2.765 -1.25 C 2.703 -0.906 2.523 -0.609 2.234 -0.359 C 1.953 -0.117 1.640 0 1.296 0 C 0.953 0 0.675 -0.117 0.468 -0.359 C 0.269 -0.597 0.203 -0.890 0.265 -1.234 L 0.546 -2.75 C 0.648 -3.312 0.925 -3.804 1.375 -4.234 C 1.726 -4.566 2.085 -4.800 2.453 -4.937 C 2.554 -4.976 2.640 -5 2.703 -5 Z M 2.703 -5 "/>
+</g>
+<clipPath id="clip-48">
+<path clip-rule="evenodd" d="M 448.218 744.75 L 465.757 744.75 L 467.007 743.589 L 467.007 736.625 L 465.757 735.464 L 448.218 735.464 Z M 448.218 744.75 "/>
+</clipPath>
+<linearGradient id="linear-pattern-9" gradientUnits="userSpaceOnUse" x1="339.728" y1="64.606" x2="367.974" y2="125.198" gradientTransform="matrix(0.998, 0, 0, -0.998, 0, 841.323)">
+<stop offset="0" stop-color="rgb(32.156%, 74.510%, 76.470%)" stop-opacity="1"/>
+<stop offset="0.125" stop-color="rgb(32.156%, 74.510%, 76.470%)" stop-opacity="1"/>
+<stop offset="0.187" stop-color="rgb(32.156%, 74.510%, 76.470%)" stop-opacity="1"/>
+<stop offset="0.191" stop-color="rgb(33.724%, 74.510%, 76.863%)" stop-opacity="1"/>
+<stop offset="0.195" stop-color="rgb(34.509%, 74.902%, 76.863%)" stop-opacity="1"/>
+<stop offset="0.199" stop-color="rgb(35.293%, 74.902%, 76.863%)" stop-opacity="1"/>
+<stop offset="0.203" stop-color="rgb(36.470%, 75.294%, 77.255%)" stop-opacity="1"/>
+<stop offset="0.207" stop-color="rgb(37.254%, 75.686%, 77.255%)" stop-opacity="1"/>
+<stop offset="0.210" stop-color="rgb(38.038%, 75.686%, 77.255%)" stop-opacity="1"/>
+<stop offset="0.214" stop-color="rgb(38.430%, 75.686%, 77.647%)" stop-opacity="1"/>
+<stop offset="0.218" stop-color="rgb(39.215%, 76.078%, 77.647%)" stop-opacity="1"/>
+<stop offset="0.222" stop-color="rgb(40.391%, 76.470%, 78.039%)" stop-opacity="1"/>
+<stop offset="0.226" stop-color="rgb(40.783%, 76.470%, 78.039%)" stop-opacity="1"/>
+<stop offset="0.230" stop-color="rgb(41.567%, 76.863%, 78.431%)" stop-opacity="1"/>
+<stop offset="0.234" stop-color="rgb(41.960%, 76.863%, 78.431%)" stop-opacity="1"/>
+<stop offset="0.238" stop-color="rgb(42.744%, 76.863%, 78.823%)" stop-opacity="1"/>
+<stop offset="0.242" stop-color="rgb(43.920%, 77.255%, 78.823%)" stop-opacity="1"/>
+<stop offset="0.246" stop-color="rgb(44.313%, 77.647%, 79.216%)" stop-opacity="1"/>
+<stop offset="0.25" stop-color="rgb(45.097%, 77.647%, 79.608%)" stop-opacity="1"/>
+<stop offset="0.253" stop-color="rgb(45.489%, 78.039%, 79.608%)" stop-opacity="1"/>
+<stop offset="0.257" stop-color="rgb(45.881%, 78.039%, 80.000%)" stop-opacity="1"/>
+<stop offset="0.261" stop-color="rgb(47.058%, 78.431%, 80.000%)" stop-opacity="1"/>
+<stop offset="0.265" stop-color="rgb(47.842%, 78.431%, 80.392%)" stop-opacity="1"/>
+<stop offset="0.269" stop-color="rgb(48.234%, 78.823%, 80.392%)" stop-opacity="1"/>
+<stop offset="0.273" stop-color="rgb(48.626%, 78.823%, 80.392%)" stop-opacity="1"/>
+<stop offset="0.277" stop-color="rgb(49.411%, 78.823%, 80.392%)" stop-opacity="1"/>
+<stop offset="0.281" stop-color="rgb(49.803%, 79.216%, 80.784%)" stop-opacity="1"/>
+<stop offset="0.285" stop-color="rgb(50.588%, 79.608%, 80.784%)" stop-opacity="1"/>
+<stop offset="0.289" stop-color="rgb(51.373%, 79.608%, 81.176%)" stop-opacity="1"/>
+<stop offset="0.292" stop-color="rgb(51.765%, 80.000%, 81.176%)" stop-opacity="1"/>
+<stop offset="0.296" stop-color="rgb(52.157%, 80.000%, 81.568%)" stop-opacity="1"/>
+<stop offset="0.300" stop-color="rgb(52.549%, 80.000%, 81.568%)" stop-opacity="1"/>
+<stop offset="0.304" stop-color="rgb(53.334%, 80.392%, 81.961%)" stop-opacity="1"/>
+<stop offset="0.308" stop-color="rgb(53.726%, 80.392%, 81.961%)" stop-opacity="1"/>
+<stop offset="0.312" stop-color="rgb(54.510%, 80.784%, 82.353%)" stop-opacity="1"/>
+<stop offset="0.316" stop-color="rgb(54.902%, 80.784%, 82.353%)" stop-opacity="1"/>
+<stop offset="0.320" stop-color="rgb(55.686%, 81.176%, 82.745%)" stop-opacity="1"/>
+<stop offset="0.324" stop-color="rgb(56.079%, 81.176%, 82.745%)" stop-opacity="1"/>
+<stop offset="0.328" stop-color="rgb(56.471%, 81.568%, 83.137%)" stop-opacity="1"/>
+<stop offset="0.332" stop-color="rgb(56.863%, 81.568%, 83.137%)" stop-opacity="1"/>
+<stop offset="0.335" stop-color="rgb(57.255%, 81.961%, 83.137%)" stop-opacity="1"/>
+<stop offset="0.339" stop-color="rgb(58.432%, 81.961%, 83.529%)" stop-opacity="1"/>
+<stop offset="0.343" stop-color="rgb(58.824%, 82.353%, 83.529%)" stop-opacity="1"/>
+<stop offset="0.347" stop-color="rgb(59.216%, 82.353%, 83.921%)" stop-opacity="1"/>
+<stop offset="0.351" stop-color="rgb(59.608%, 82.745%, 83.921%)" stop-opacity="1"/>
+<stop offset="0.355" stop-color="rgb(60.000%, 82.745%, 84.313%)" stop-opacity="1"/>
+<stop offset="0.359" stop-color="rgb(60.392%, 82.745%, 84.313%)" stop-opacity="1"/>
+<stop offset="0.363" stop-color="rgb(60.784%, 83.137%, 84.313%)" stop-opacity="1"/>
+<stop offset="0.367" stop-color="rgb(61.177%, 83.137%, 84.706%)" stop-opacity="1"/>
+<stop offset="0.371" stop-color="rgb(62.353%, 83.529%, 84.706%)" stop-opacity="1"/>
+<stop offset="0.375" stop-color="rgb(62.745%, 83.921%, 84.706%)" stop-opacity="1"/>
+<stop offset="0.378" stop-color="rgb(63.137%, 83.921%, 85.098%)" stop-opacity="1"/>
+<stop offset="0.382" stop-color="rgb(63.529%, 83.921%, 85.098%)" stop-opacity="1"/>
+<stop offset="0.386" stop-color="rgb(63.922%, 84.313%, 85.490%)" stop-opacity="1"/>
+<stop offset="0.390" stop-color="rgb(64.314%, 84.313%, 85.490%)" stop-opacity="1"/>
+<stop offset="0.394" stop-color="rgb(64.706%, 84.706%, 85.882%)" stop-opacity="1"/>
+<stop offset="0.398" stop-color="rgb(65.098%, 84.706%, 85.882%)" stop-opacity="1"/>
+<stop offset="0.402" stop-color="rgb(65.490%, 85.098%, 86.274%)" stop-opacity="1"/>
+<stop offset="0.406" stop-color="rgb(65.882%, 85.098%, 86.274%)" stop-opacity="1"/>
+<stop offset="0.410" stop-color="rgb(66.275%, 85.098%, 86.666%)" stop-opacity="1"/>
+<stop offset="0.414" stop-color="rgb(66.667%, 85.490%, 86.666%)" stop-opacity="1"/>
+<stop offset="0.417" stop-color="rgb(67.843%, 85.882%, 86.666%)" stop-opacity="1"/>
+<stop offset="0.421" stop-color="rgb(68.235%, 85.882%, 87.059%)" stop-opacity="1"/>
+<stop offset="0.425" stop-color="rgb(68.627%, 85.882%, 87.059%)" stop-opacity="1"/>
+<stop offset="0.429" stop-color="rgb(69.020%, 86.274%, 87.451%)" stop-opacity="1"/>
+<stop offset="0.433" stop-color="rgb(69.412%, 86.274%, 87.451%)" stop-opacity="1"/>
+<stop offset="0.437" stop-color="rgb(69.804%, 86.666%, 87.843%)" stop-opacity="1"/>
+<stop offset="0.441" stop-color="rgb(70.196%, 86.666%, 87.843%)" stop-opacity="1"/>
+<stop offset="0.445" stop-color="rgb(70.588%, 87.059%, 88.235%)" stop-opacity="1"/>
+<stop offset="0.449" stop-color="rgb(70.980%, 87.059%, 88.235%)" stop-opacity="1"/>
+<stop offset="0.453" stop-color="rgb(71.372%, 87.059%, 88.235%)" stop-opacity="1"/>
+<stop offset="0.457" stop-color="rgb(71.765%, 87.451%, 88.627%)" stop-opacity="1"/>
+<stop offset="0.460" stop-color="rgb(72.157%, 87.451%, 88.627%)" stop-opacity="1"/>
+<stop offset="0.464" stop-color="rgb(72.549%, 87.843%, 88.627%)" stop-opacity="1"/>
+<stop offset="0.468" stop-color="rgb(72.941%, 87.843%, 89.019%)" stop-opacity="1"/>
+<stop offset="0.472" stop-color="rgb(72.941%, 87.843%, 89.019%)" stop-opacity="1"/>
+<stop offset="0.476" stop-color="rgb(73.333%, 88.235%, 89.019%)" stop-opacity="1"/>
+<stop offset="0.480" stop-color="rgb(73.725%, 88.235%, 89.411%)" stop-opacity="1"/>
+<stop offset="0.484" stop-color="rgb(74.118%, 88.627%, 89.411%)" stop-opacity="1"/>
+<stop offset="0.488" stop-color="rgb(74.510%, 88.627%, 89.804%)" stop-opacity="1"/>
+<stop offset="0.492" stop-color="rgb(74.902%, 88.627%, 89.804%)" stop-opacity="1"/>
+<stop offset="0.496" stop-color="rgb(75.294%, 89.019%, 89.804%)" stop-opacity="1"/>
+<stop offset="0.5" stop-color="rgb(75.686%, 89.019%, 90.196%)" stop-opacity="1"/>
+<stop offset="0.503" stop-color="rgb(76.078%, 89.411%, 90.196%)" stop-opacity="1"/>
+<stop offset="0.507" stop-color="rgb(76.470%, 89.411%, 90.588%)" stop-opacity="1"/>
+<stop offset="0.511" stop-color="rgb(76.863%, 89.411%, 90.588%)" stop-opacity="1"/>
+<stop offset="0.515" stop-color="rgb(77.255%, 89.804%, 90.980%)" stop-opacity="1"/>
+<stop offset="0.519" stop-color="rgb(77.647%, 89.804%, 90.980%)" stop-opacity="1"/>
+<stop offset="0.523" stop-color="rgb(78.039%, 89.804%, 90.980%)" stop-opacity="1"/>
+<stop offset="0.527" stop-color="rgb(78.431%, 90.196%, 91.372%)" stop-opacity="1"/>
+<stop offset="0.531" stop-color="rgb(78.823%, 90.196%, 91.372%)" stop-opacity="1"/>
+<stop offset="0.535" stop-color="rgb(78.823%, 90.588%, 91.372%)" stop-opacity="1"/>
+<stop offset="0.539" stop-color="rgb(79.216%, 90.588%, 91.372%)" stop-opacity="1"/>
+<stop offset="0.542" stop-color="rgb(79.608%, 90.588%, 91.764%)" stop-opacity="1"/>
+<stop offset="0.546" stop-color="rgb(80.000%, 90.980%, 91.764%)" stop-opacity="1"/>
+<stop offset="0.550" stop-color="rgb(80.392%, 90.980%, 91.764%)" stop-opacity="1"/>
+<stop offset="0.554" stop-color="rgb(80.784%, 91.372%, 92.156%)" stop-opacity="1"/>
+<stop offset="0.558" stop-color="rgb(81.176%, 91.372%, 92.156%)" stop-opacity="1"/>
+<stop offset="0.562" stop-color="rgb(81.568%, 91.372%, 92.549%)" stop-opacity="1"/>
+<stop offset="0.566" stop-color="rgb(81.961%, 91.764%, 92.549%)" stop-opacity="1"/>
+<stop offset="0.570" stop-color="rgb(82.353%, 91.764%, 92.549%)" stop-opacity="1"/>
+<stop offset="0.574" stop-color="rgb(82.353%, 92.156%, 92.941%)" stop-opacity="1"/>
+<stop offset="0.578" stop-color="rgb(82.745%, 92.156%, 92.941%)" stop-opacity="1"/>
+<stop offset="0.582" stop-color="rgb(83.137%, 92.156%, 93.333%)" stop-opacity="1"/>
+<stop offset="0.585" stop-color="rgb(83.137%, 92.156%, 93.333%)" stop-opacity="1"/>
+<stop offset="0.589" stop-color="rgb(83.529%, 92.549%, 93.333%)" stop-opacity="1"/>
+<stop offset="0.593" stop-color="rgb(83.921%, 92.549%, 93.725%)" stop-opacity="1"/>
+<stop offset="0.597" stop-color="rgb(84.313%, 92.941%, 93.725%)" stop-opacity="1"/>
+<stop offset="0.601" stop-color="rgb(84.706%, 92.941%, 93.725%)" stop-opacity="1"/>
+<stop offset="0.605" stop-color="rgb(84.706%, 92.941%, 93.725%)" stop-opacity="1"/>
+<stop offset="0.609" stop-color="rgb(85.098%, 93.333%, 94.117%)" stop-opacity="1"/>
+<stop offset="0.613" stop-color="rgb(85.490%, 93.333%, 94.117%)" stop-opacity="1"/>
+<stop offset="0.617" stop-color="rgb(85.882%, 93.333%, 94.117%)" stop-opacity="1"/>
+<stop offset="0.621" stop-color="rgb(85.882%, 93.333%, 94.117%)" stop-opacity="1"/>
+<stop offset="0.625" stop-color="rgb(86.274%, 93.725%, 94.509%)" stop-opacity="1"/>
+<stop offset="0.628" stop-color="rgb(86.666%, 93.725%, 94.509%)" stop-opacity="1"/>
+<stop offset="0.632" stop-color="rgb(87.059%, 94.117%, 94.902%)" stop-opacity="1"/>
+<stop offset="0.636" stop-color="rgb(87.059%, 94.117%, 94.902%)" stop-opacity="1"/>
+<stop offset="0.640" stop-color="rgb(87.451%, 94.117%, 94.902%)" stop-opacity="1"/>
+<stop offset="0.644" stop-color="rgb(87.843%, 94.509%, 95.294%)" stop-opacity="1"/>
+<stop offset="0.648" stop-color="rgb(87.843%, 94.509%, 95.294%)" stop-opacity="1"/>
+<stop offset="0.652" stop-color="rgb(88.235%, 94.509%, 95.294%)" stop-opacity="1"/>
+<stop offset="0.656" stop-color="rgb(88.627%, 94.902%, 95.686%)" stop-opacity="1"/>
+<stop offset="0.660" stop-color="rgb(89.019%, 94.902%, 95.686%)" stop-opacity="1"/>
+<stop offset="0.664" stop-color="rgb(89.019%, 94.902%, 95.686%)" stop-opacity="1"/>
+<stop offset="0.667" stop-color="rgb(89.411%, 95.294%, 95.686%)" stop-opacity="1"/>
+<stop offset="0.671" stop-color="rgb(89.411%, 95.294%, 95.686%)" stop-opacity="1"/>
+<stop offset="0.675" stop-color="rgb(89.804%, 95.294%, 96.078%)" stop-opacity="1"/>
+<stop offset="0.679" stop-color="rgb(90.196%, 95.686%, 96.078%)" stop-opacity="1"/>
+<stop offset="0.683" stop-color="rgb(90.588%, 95.686%, 96.078%)" stop-opacity="1"/>
+<stop offset="0.687" stop-color="rgb(90.588%, 95.686%, 96.078%)" stop-opacity="1"/>
+<stop offset="0.691" stop-color="rgb(90.980%, 95.686%, 96.470%)" stop-opacity="1"/>
+<stop offset="0.695" stop-color="rgb(90.980%, 96.078%, 96.470%)" stop-opacity="1"/>
+<stop offset="0.699" stop-color="rgb(91.372%, 96.078%, 96.470%)" stop-opacity="1"/>
+<stop offset="0.703" stop-color="rgb(91.764%, 96.078%, 96.862%)" stop-opacity="1"/>
+<stop offset="0.707" stop-color="rgb(91.764%, 96.078%, 96.862%)" stop-opacity="1"/>
+<stop offset="0.710" stop-color="rgb(92.156%, 96.470%, 96.862%)" stop-opacity="1"/>
+<stop offset="0.714" stop-color="rgb(92.549%, 96.470%, 97.254%)" stop-opacity="1"/>
+<stop offset="0.718" stop-color="rgb(92.549%, 96.470%, 97.254%)" stop-opacity="1"/>
+<stop offset="0.722" stop-color="rgb(92.549%, 96.862%, 97.254%)" stop-opacity="1"/>
+<stop offset="0.726" stop-color="rgb(92.941%, 96.862%, 97.647%)" stop-opacity="1"/>
+<stop offset="0.730" stop-color="rgb(93.333%, 96.862%, 97.647%)" stop-opacity="1"/>
+<stop offset="0.734" stop-color="rgb(93.333%, 96.862%, 97.647%)" stop-opacity="1"/>
+<stop offset="0.738" stop-color="rgb(93.725%, 97.254%, 97.647%)" stop-opacity="1"/>
+<stop offset="0.742" stop-color="rgb(94.117%, 97.254%, 97.647%)" stop-opacity="1"/>
+<stop offset="0.746" stop-color="rgb(94.117%, 97.254%, 97.647%)" stop-opacity="1"/>
+<stop offset="0.75" stop-color="rgb(94.509%, 97.647%, 97.647%)" stop-opacity="1"/>
+<stop offset="0.753" stop-color="rgb(94.117%, 97.647%, 98.039%)" stop-opacity="1"/>
+<stop offset="0.757" stop-color="rgb(94.509%, 97.647%, 98.039%)" stop-opacity="1"/>
+<stop offset="0.761" stop-color="rgb(94.902%, 97.647%, 98.039%)" stop-opacity="1"/>
+<stop offset="0.765" stop-color="rgb(94.902%, 97.647%, 98.039%)" stop-opacity="1"/>
+<stop offset="0.769" stop-color="rgb(95.294%, 98.039%, 98.431%)" stop-opacity="1"/>
+<stop offset="0.773" stop-color="rgb(95.294%, 98.039%, 98.431%)" stop-opacity="1"/>
+<stop offset="0.777" stop-color="rgb(95.686%, 98.039%, 98.431%)" stop-opacity="1"/>
+<stop offset="0.781" stop-color="rgb(96.078%, 98.039%, 98.431%)" stop-opacity="1"/>
+<stop offset="0.785" stop-color="rgb(96.078%, 98.039%, 98.823%)" stop-opacity="1"/>
+<stop offset="0.789" stop-color="rgb(96.078%, 98.431%, 98.823%)" stop-opacity="1"/>
+<stop offset="0.796" stop-color="rgb(96.078%, 98.431%, 98.823%)" stop-opacity="1"/>
+<stop offset="0.804" stop-color="rgb(96.470%, 98.431%, 98.823%)" stop-opacity="1"/>
+<stop offset="0.812" stop-color="rgb(96.862%, 98.431%, 99.215%)" stop-opacity="1"/>
+<stop offset="0.875" stop-color="rgb(96.862%, 98.431%, 99.215%)" stop-opacity="1"/>
+<stop offset="1" stop-color="rgb(96.862%, 98.431%, 99.215%)" stop-opacity="1"/>
+</linearGradient>
+<clipPath id="clip-21">
+<path clip-rule="nonzero" d="M 289 719 L 331 719 L 331 774 L 289 774 Z M 289 719 "/>
+</clipPath>
+</defs><g clip-path="url(#clip-21)">
+<g clip-path="url(#clip-22)">
+<path fill-rule="nonzero" fill="url(#linear-pattern-8)" d="M 289.187 773.800 L 289.187 719.269 L 330.238 719.269 L 330.238 773.800 Z M 289.187 773.800 "/>
+</g>
+</g>
+<path fill="none" stroke-width="0.283" stroke-linecap="butt" stroke-linejoin="miter" stroke="rgb(10.195%, 10.195%, 9.411%)" stroke-opacity="1" stroke-miterlimit="22.926" d="M 0.001 -0.000 L 0.001 -28.703 " transform="matrix(0.998, 0, 0, -0.998, 309.713, 755.823)"/>
+<path fill="none" stroke-width="0.283" stroke-linecap="butt" stroke-linejoin="miter" stroke="rgb(10.195%, 10.195%, 9.411%)" stroke-opacity="1" stroke-miterlimit="22.926" d="M -0.000 0.001 L -0.000 -10.703 " transform="matrix(0.998, 0, 0, -0.998, 330.238, 773.802)"/>
+<path fill-rule="nonzero" fill="rgb(10.195%, 10.195%, 9.411%)" fill-opacity="1" d="M 325.796 783.648 L 325.796 782.136 L 330.238 782.890 Z M 314.082 782.75 L 325.871 782.75 L 325.871 783.035 L 314.082 783.035 Z M 314.156 783.648 L 309.714 782.890 L 314.156 782.136 Z M 314.156 783.648 "/>
+<path fill-rule="nonzero" fill="rgb(10.195%, 10.195%, 9.411%)" fill-opacity="1" d="M 309.957 749.917 L 311.835 749.179 L 313.109 755.183 Z M 308.046 741.902 L 311.644 751.066 L 311.378 751.167 L 307.781 742.007 Z M 307.589 743.890 L 306.320 737.886 L 309.468 743.152 Z M 307.589 743.890 "/>
+<path fill="none" stroke-width="0.283" stroke-linecap="round" stroke-linejoin="round" stroke="rgb(10.195%, 10.195%, 9.411%)" stroke-opacity="1" stroke-miterlimit="22.926" d="M 0.001 -0.001 L -12.044 -0.001 M 2.051 -5.222 L 0.001 -0.001 " transform="matrix(0.998, 0, 0, -0.998, 304.271, 732.670)"/>
+<g fill="rgb(10.195%, 10.195%, 9.411%)" fill-opacity="1">
+<use xlink:href="#glyph-5-3" x="292.689" y="731.927"/>
+<use xlink:href="#glyph-5-4" x="297.192" y="731.927"/>
+<use xlink:href="#glyph-5-5" x="299.695" y="731.927"/>
+</g>
+<g fill="rgb(10.195%, 10.195%, 9.411%)" fill-opacity="1">
+<use xlink:href="#glyph-5-0" x="314.210" y="782.123"/>
+<use xlink:href="#glyph-5-0" x="317.713" y="782.123"/>
+</g>
+<g fill="rgb(10.195%, 10.195%, 9.411%)" fill-opacity="1">
+<use xlink:href="#glyph-5-1" x="320.379" y="782.123"/>
+<use xlink:href="#glyph-5-2" x="322.490" y="782.123"/>
+</g>
+<path fill="none" stroke-width="0.85" stroke-linecap="butt" stroke-linejoin="miter" stroke="rgb(10.195%, 10.195%, 9.411%)" stroke-opacity="1" stroke-miterlimit="22.926" d="M -0.000 -0.000 L -0.000 -54.598 " transform="matrix(0.998, 0, 0, -0.998, 330.238, 719.268)"/>
+<path fill="none" stroke-width="0.85" stroke-linecap="butt" stroke-linejoin="miter" stroke="rgb(10.195%, 10.195%, 9.411%)" stroke-opacity="1" stroke-miterlimit="22.926" d="M 0.001 0.000 C -5.137 0.000 -9.298 -4.164 -9.298 -9.299 C -9.298 -14.434 -5.137 -18.600 0.001 -18.600 C 5.136 -18.600 9.298 -14.434 9.298 -9.299 C 9.298 -4.164 5.136 0.000 0.001 0.000 Z M 0.001 0.000 " transform="matrix(0.998, 0, 0, -0.998, 309.713, 737.246)"/>
+<g clip-path="url(#clip-23)">
+<g clip-path="url(#clip-24)">
+<path fill-rule="nonzero" fill="url(#linear-pattern-9)" d="M 332.894 773.800 L 332.894 719.269 L 373.945 719.269 L 373.945 773.800 Z M 332.894 773.800 "/>
+</g>
+</g>
+<path fill="none" stroke-width="0.283" stroke-linecap="butt" stroke-linejoin="miter" stroke="rgb(10.195%, 10.195%, 9.411%)" stroke-opacity="1" stroke-miterlimit="22.926" d="M 0.001 -0.000 L 0.001 -28.703 " transform="matrix(0.998, 0, 0, -0.998, 353.420, 755.823)"/>
+<path fill="none" stroke-width="0.283" stroke-linecap="butt" stroke-linejoin="miter" stroke="rgb(10.195%, 10.195%, 9.411%)" stroke-opacity="1" stroke-miterlimit="22.926" d="M -0.001 0.001 L -0.001 -10.703 " transform="matrix(0.998, 0, 0, -0.998, 332.895, 773.802)"/>
+<path fill-rule="nonzero" fill="rgb(10.195%, 10.195%, 9.411%)" fill-opacity="1" d="M 337.335 782.136 L 337.335 783.648 L 332.894 782.890 Z M 349.050 783.035 L 337.265 783.035 L 337.265 782.75 L 349.050 782.75 Z M 348.980 782.136 L 353.421 782.890 L 348.980 783.648 Z M 348.980 782.136 "/>
+<path fill-rule="nonzero" fill="rgb(10.195%, 10.195%, 9.411%)" fill-opacity="1" d="M 351.296 749.179 L 353.175 749.917 L 350.027 755.183 Z M 355.351 742.007 L 351.753 751.167 L 351.492 751.066 L 355.085 741.902 Z M 353.664 743.152 L 356.816 737.886 L 355.542 743.890 Z M 353.664 743.152 "/>
+<path fill="none" stroke-width="0.283" stroke-linecap="round" stroke-linejoin="round" stroke="rgb(10.195%, 10.195%, 9.411%)" stroke-opacity="1" stroke-miterlimit="22.926" d="M 0.000 -0.001 L 12.046 -0.001 M -2.048 -5.222 L 0.000 -0.001 " transform="matrix(0.998, 0, 0, -0.998, 358.862, 732.670)"/>
+<g fill="rgb(10.195%, 10.195%, 9.411%)" fill-opacity="1">
+<use xlink:href="#glyph-5-3" x="359.736" y="731.927"/>
+<use xlink:href="#glyph-5-4" x="364.238" y="731.927"/>
+<use xlink:href="#glyph-5-5" x="366.741" y="731.927"/>
+</g>
+<g fill="rgb(10.195%, 10.195%, 9.411%)" fill-opacity="1">
+<use xlink:href="#glyph-5-0" x="338.299" y="782.123"/>
+<use xlink:href="#glyph-5-0" x="341.802" y="782.123"/>
+</g>
+<g fill="rgb(10.195%, 10.195%, 9.411%)" fill-opacity="1">
+<use xlink:href="#glyph-5-1" x="344.468" y="782.123"/>
+<use xlink:href="#glyph-5-2" x="346.579" y="782.123"/>
+</g>
+<path fill="none" stroke-width="0.85" stroke-linecap="butt" stroke-linejoin="miter" stroke="rgb(10.195%, 10.195%, 9.411%)" stroke-opacity="1" stroke-miterlimit="22.926" d="M -0.001 -0.000 L -0.001 -54.598 " transform="matrix(0.998, 0, 0, -0.998, 332.895, 719.268)"/>
+<path fill="none" stroke-width="0.85" stroke-linecap="butt" stroke-linejoin="miter" stroke="rgb(10.195%, 10.195%, 9.411%)" stroke-opacity="1" stroke-miterlimit="22.926" d="M 0.001 0.000 C 5.136 0.000 9.301 -4.164 9.301 -9.299 C 9.301 -14.434 5.136 -18.600 0.001 -18.600 C -5.137 -18.600 -9.299 -14.434 -9.299 -9.299 C -9.299 -4.164 -5.137 0.000 0.001 0.000 Z M 0.001 0.000 " transform="matrix(0.998, 0, 0, -0.998, 353.420, 737.246)"/>
+<path fill="none" stroke-width="0.198" stroke-linecap="butt" stroke-linejoin="miter" stroke="rgb(10.195%, 10.195%, 9.411%)" stroke-opacity="1" stroke-miterlimit="22.926" d="M 0.001 0.000 L 0.001 -11.021 " transform="matrix(0.998, 0, 0, -0.998, 526.307, 748.105)"/>
+<path fill="none" stroke-width="0.198" stroke-linecap="butt" stroke-linejoin="miter" stroke="rgb(10.195%, 10.195%, 9.411%)" stroke-opacity="1" stroke-dasharray="2.78 0.4 0.6 0.4" stroke-miterlimit="22.926" d="M 0.000 -0.000 L 0.000 -26.575 " transform="matrix(0.998, 0, 0, -0.998, 497.928, 725.706)"/>
+<path fill="none" stroke-width="0.425" stroke-linecap="round" stroke-linejoin="round" stroke="rgb(10.195%, 10.195%, 9.411%)" stroke-opacity="1" stroke-miterlimit="22.926" d="M 0.000 0.001 L 116.199 0.001 L 116.199 4.459 L 0.000 4.459 Z M 0.000 0.001 " transform="matrix(0.998, 0, 0, -0.998, 410.249, 734.001)"/>
+<g fill="rgb(10.195%, 10.195%, 9.411%)" fill-opacity="1">
+<use xlink:href="#glyph-5-7" x="493.772" y="757.008"/>
+<use xlink:href="#glyph-5-2" x="497.771" y="757.008"/>
+</g>
+<path fill="none" stroke-width="0.216" stroke-linecap="butt" stroke-linejoin="miter" stroke="rgb(10.195%, 10.195%, 9.411%)" stroke-opacity="1" stroke-miterlimit="22.926" d="M 0.001 -0.001 L -28.412 -0.001 " transform="matrix(0.998, 0, 0, -0.998, 526.307, 727.455)"/>
+<path fill-rule="evenodd" fill="rgb(10.195%, 10.195%, 9.411%)" fill-opacity="1" d="M 521.878 728.210 L 526.308 727.457 L 521.878 726.699 Z M 521.878 728.210 "/>
+<path fill-rule="evenodd" fill="rgb(10.195%, 10.195%, 9.411%)" fill-opacity="1" d="M 502.359 728.210 L 497.929 727.457 L 502.359 726.699 Z M 502.359 728.210 "/>
+<path fill="none" stroke-width="0.198" stroke-linecap="butt" stroke-linejoin="miter" stroke="rgb(10.195%, 10.195%, 9.411%)" stroke-opacity="1" stroke-miterlimit="22.926" d="M 0.001 0.001 L 0.001 -11.351 " transform="matrix(0.998, 0, 0, -0.998, 526.307, 718.189)"/>
+<path fill="none" stroke-width="0.216" stroke-linecap="butt" stroke-linejoin="miter" stroke="rgb(10.195%, 10.195%, 9.411%)" stroke-opacity="1" stroke-miterlimit="22.926" d="M -0.001 -0.001 L -0.001 -5.277 " transform="matrix(0.998, 0, 0, -0.998, 452.919, 734.006)"/>
+<path fill-rule="evenodd" fill="rgb(10.195%, 10.195%, 9.411%)" fill-opacity="1" d="M 453.675 738.437 L 452.917 734.007 L 452.164 738.437 Z M 453.675 738.437 "/>
+<g clip-path="url(#clip-43)">
+<g clip-path="url(#clip-44)">
+<path fill-rule="nonzero" fill="url(#linear-pattern-19)" d="M 469.550 744.75 L 469.550 735.464 L 488.339 735.464 L 488.339 744.75 Z M 469.550 744.75 "/>
+</g>
+</g>
+<path fill="none" stroke-width="0.567" stroke-linecap="round" stroke-linejoin="round" stroke="rgb(10.195%, 10.195%, 9.411%)" stroke-opacity="1" stroke-miterlimit="22.926" d="M 0.000 0.000 L 1.252 -1.160 M 1.252 -1.160 L 18.812 -1.160 L 18.812 8.135 L 1.252 8.135 M 18.812 0.000 L 0.000 0.000 M 18.812 1.741 L 0.000 1.741 M 18.812 6.974 L 0.000 6.974 M 18.812 5.229 L 0.000 5.229 M 18.812 3.485 L 0.000 3.485 M 0.000 0.000 L 0.000 6.974 M 0.000 6.974 L 1.252 8.135 " transform="matrix(0.998, 0, 0, -0.998, 469.549, 743.590)"/>
+<path fill="none" stroke-width="0.567" stroke-linecap="round" stroke-linejoin="round" stroke="rgb(10.195%, 10.195%, 9.411%)" stroke-opacity="1" stroke-miterlimit="22.926" d="M -0.000 0.001 L 19.933 0.001 M 35.769 0.001 L 56.435 0.001 " transform="matrix(0.998, 0, 0, -0.998, 470.086, 745.466)"/>
+<path fill="none" stroke-width="0.567" stroke-linecap="round" stroke-linejoin="round" stroke="rgb(10.195%, 10.195%, 9.411%)" stroke-opacity="1" stroke-miterlimit="22.926" d="M 0.001 -0.000 L 19.145 -0.000 M 35.075 -0.000 L 55.772 -0.000 " transform="matrix(0.998, 0, 0, -0.998, 470.873, 734.749)"/>
+<path fill="none" stroke-width="0.216" stroke-linecap="butt" stroke-linejoin="miter" stroke="rgb(10.195%, 10.195%, 9.411%)" stroke-opacity="1" stroke-miterlimit="22.926" d="M 0.000 -0.001 L 28.413 -0.001 " transform="matrix(0.998, 0, 0, -0.998, 410.249, 727.455)"/>
+<path fill-rule="evenodd" fill="rgb(10.195%, 10.195%, 9.411%)" fill-opacity="1" d="M 414.691 726.699 L 410.25 727.457 L 414.691 728.210 Z M 414.691 726.699 "/>
+<path fill-rule="evenodd" fill="rgb(10.195%, 10.195%, 9.411%)" fill-opacity="1" d="M 434.187 726.699 L 438.628 727.457 L 434.187 728.210 Z M 434.187 726.699 "/>
+<path fill="none" stroke-width="0.198" stroke-linecap="butt" stroke-linejoin="bevel" stroke="rgb(10.195%, 10.195%, 9.411%)" stroke-opacity="1" stroke-dasharray="15.87 2.98 1.98 2.98" stroke-miterlimit="22.926" d="M 0.000 -0.001 L 0.000 -11.828 " transform="matrix(0.998, 0, 0, -0.998, 410.249, 717.682)"/>
+<path fill="none" stroke-width="0.198" stroke-linecap="butt" stroke-linejoin="bevel" stroke="rgb(10.195%, 10.195%, 9.411%)" stroke-opacity="1" stroke-dasharray="2.78 0.4 0.6 0.4" stroke-miterlimit="22.926" d="M 0.000 0.001 L 0.000 -21.626 " transform="matrix(0.998, 0, 0, -0.998, 438.628, 726.231)"/>
+<path fill="none" stroke-width="0.198" stroke-linecap="butt" stroke-linejoin="miter" stroke="rgb(10.195%, 10.195%, 9.411%)" stroke-opacity="1" stroke-miterlimit="22.926" d="M 0.000 0.001 L 0.000 -18.055 " transform="matrix(0.998, 0, 0, -0.998, 469.550, 748.353)"/>
+<path fill="none" stroke-width="0.198" stroke-linecap="butt" stroke-linejoin="miter" stroke="rgb(10.195%, 10.195%, 9.411%)" stroke-opacity="1" stroke-miterlimit="22.926" d="M 0.000 0.000 L 0.000 -10.935 " transform="matrix(0.998, 0, 0, -0.998, 410.249, 748.105)"/>
+<path fill="none" stroke-width="0.425" stroke-linecap="round" stroke-linejoin="round" stroke="rgb(10.195%, 10.195%, 9.411%)" stroke-opacity="1" stroke-miterlimit="22.926" d="M -0.000 -0.000 L -0.000 -12.030 M -21.025 -14.303 L 35.801 -14.303 L 35.801 -12.030 L -21.025 -12.030 Z M 35.801 -14.303 L 33.517 -16.583 L -18.729 -16.598 L -21.025 -14.303 M 14.775 0.034 L 14.775 -12.030 " transform="matrix(0.998, 0, 0, -0.998, 431.250, 734.038)"/>
+<path fill="none" stroke-width="0.216" stroke-linecap="butt" stroke-linejoin="miter" stroke="rgb(10.195%, 10.195%, 9.411%)" stroke-opacity="1" stroke-miterlimit="22.926" d="M 0.000 0.000 L -56.826 0.000 " transform="matrix(0.998, 0, 0, -0.998, 467.007, 757.437)"/>
+<path fill-rule="evenodd" fill="rgb(10.195%, 10.195%, 9.411%)" fill-opacity="1" d="M 462.578 758.191 L 467.007 757.437 L 462.578 756.683 Z M 462.578 758.191 "/>
+<path fill-rule="evenodd" fill="rgb(10.195%, 10.195%, 9.411%)" fill-opacity="1" d="M 414.679 758.191 L 410.25 757.437 L 414.679 756.683 Z M 414.679 758.191 "/>
+<g fill="rgb(10.195%, 10.195%, 9.411%)" fill-opacity="1">
+<use xlink:href="#glyph-5-7" x="435.470" y="757.008"/>
+<use xlink:href="#glyph-5-2" x="439.469" y="757.008"/>
+</g>
+<g clip-path="url(#clip-45)">
+<g clip-path="url(#clip-46)">
+<path fill-rule="nonzero" fill="url(#linear-pattern-20)" d="M 402.375 744.75 L 402.375 735.464 L 429.347 735.464 L 429.347 744.75 Z M 402.375 744.75 "/>
+</g>
+</g>
+<path fill="none" stroke-width="0.283" stroke-linecap="round" stroke-linejoin="round" stroke="rgb(10.195%, 10.195%, 9.411%)" stroke-opacity="1" stroke-miterlimit="22.926" d="M 0.001 0.000 L -0.292 0.388 L -0.487 0.712 L -0.593 0.982 L -0.640 1.205 L -0.640 1.393 L -0.620 1.553 L -0.593 1.694 L -0.585 1.831 L -0.612 1.972 L -0.659 2.108 L -0.726 2.249 L -0.800 2.386 L -0.867 2.519 L -0.921 2.652 L -0.949 2.773 L -0.945 2.891 L -0.894 2.996 L -0.812 3.098 L -0.710 3.196 L -0.593 3.293 L -0.479 3.391 L -0.374 3.497 L -0.292 3.610 L -0.249 3.735 L -0.241 3.876 L -0.276 4.025 L -0.335 4.181 L -0.409 4.342 L -0.495 4.502 L -0.577 4.658 L -0.648 4.803 L -0.702 4.940 L -0.726 5.061 L -0.726 5.171 L -0.714 5.272 L -0.691 5.362 L -0.667 5.448 L -0.648 5.531 L -0.640 5.613 L -0.648 5.699 L -0.683 5.789 L -0.734 5.883 L -0.796 5.980 L -0.863 6.078 L -0.921 6.176 L -0.968 6.270 L -0.996 6.364 L -0.996 6.457 L -0.960 6.543 L -0.902 6.626 L -0.820 6.708 L -0.734 6.790 L -0.644 6.872 L -0.565 6.954 L -0.503 7.036 L -0.464 7.126 L -0.460 7.220 L -0.479 7.314 L -0.515 7.416 L -0.558 7.517 L -0.597 7.623 L -0.620 7.729 L -0.620 7.838 L -0.589 7.944 L -0.519 8.049 L -0.421 8.163 L -0.307 8.284 L -0.194 8.425 L -0.092 8.593 L -0.014 8.788 L 0.020 9.019 L 0.001 9.297 " transform="matrix(0.998, 0, 0, -0.998, 403.369, 744.750)"/>
+<path fill="none" stroke-width="0.567" stroke-linecap="round" stroke-linejoin="round" stroke="rgb(10.195%, 10.195%, 9.411%)" stroke-opacity="1" stroke-miterlimit="22.926" d="M 0.001 0.001 L 26.009 0.001 L 26.009 -9.295 L 0.001 -9.295 M -0.628 -8.133 L 26.009 -8.133 M -0.937 -6.389 L 26.009 -6.389 M -0.573 -4.649 L 26.009 -4.649 M -0.996 -2.904 L 26.009 -2.904 M -0.444 -1.160 L 26.009 -1.160 " transform="matrix(0.998, 0, 0, -0.998, 403.369, 735.465)"/>
+<g clip-path="url(#clip-47)">
+<g clip-path="url(#clip-48)">
+<path fill-rule="nonzero" fill="url(#linear-pattern-21)" d="M 448.218 744.75 L 448.218 735.464 L 467.007 735.464 L 467.007 744.75 Z M 448.218 744.75 "/>
+</g>
+</g>
+<path fill="none" stroke-width="0.567" stroke-linecap="round" stroke-linejoin="round" stroke="rgb(10.195%, 10.195%, 9.411%)" stroke-opacity="1" stroke-miterlimit="22.926" d="M 0.000 0.000 L -1.251 -1.160 M -1.251 -1.160 L -18.811 -1.160 L -18.811 8.135 L -1.251 8.135 M -18.811 0.000 L 0.000 0.000 M -18.811 1.741 L 0.000 1.741 M -18.811 6.974 L 0.000 6.974 M -18.811 5.229 L 0.000 5.229 M -18.811 3.485 L 0.000 3.485 M 0.000 0.000 L 0.000 6.974 M 0.000 6.974 L -1.251 8.135 " transform="matrix(0.998, 0, 0, -0.998, 467.007, 743.590)"/>
+<path fill="none" stroke-width="0.567" stroke-linecap="round" stroke-linejoin="round" stroke="rgb(10.195%, 10.195%, 9.411%)" stroke-opacity="1" stroke-miterlimit="22.926" d="M 0.001 0.001 L -19.932 0.001 M -35.768 0.001 L -56.437 0.001 " transform="matrix(0.998, 0, 0, -0.998, 466.470, 745.466)"/>
+<path fill="none" stroke-width="0.567" stroke-linecap="round" stroke-linejoin="round" stroke="rgb(10.195%, 10.195%, 9.411%)" stroke-opacity="1" stroke-miterlimit="22.926" d="M -0.000 -0.000 L -19.144 -0.000 M -35.074 -0.000 L -55.771 -0.000 " transform="matrix(0.998, 0, 0, -0.998, 465.683, 734.749)"/>
+<path fill="none" stroke-width="0.198" stroke-linecap="butt" stroke-linejoin="miter" stroke="rgb(10.195%, 10.195%, 9.411%)" stroke-opacity="1" stroke-miterlimit="22.926" d="M 0.000 0.000 L 0.000 -18.057 " transform="matrix(0.998, 0, 0, -0.998, 467.007, 748.351)"/>
+<g clip-path="url(#clip-49)">
+<g clip-path="url(#clip-50)">
+<path fill-rule="nonzero" fill="url(#linear-pattern-22)" d="M 507.210 744.691 L 507.210 735.402 L 534.183 735.402 L 534.183 744.691 Z M 507.210 744.691 "/>
+</g>
+</g>
+<path fill="none" stroke-width="0.283" stroke-linecap="round" stroke-linejoin="round" stroke="rgb(10.195%, 10.195%, 9.411%)" stroke-opacity="1" stroke-miterlimit="22.926" d="M 0.000 -0.001 L 0.293 -0.388 L 0.485 -0.713 L 0.594 -0.983 L 0.637 -1.206 L 0.641 -1.390 L 0.621 -1.550 L 0.594 -1.695 L 0.586 -1.832 L 0.610 -1.972 L 0.661 -2.109 L 0.727 -2.250 L 0.801 -2.387 L 0.868 -2.520 L 0.923 -2.649 L 0.950 -2.774 L 0.942 -2.891 L 0.895 -2.997 L 0.813 -3.099 L 0.711 -3.197 L 0.477 -3.392 L 0.375 -3.498 L 0.293 -3.611 L 0.246 -3.736 L 0.242 -3.877 L 0.273 -4.026 L 0.332 -4.182 L 0.410 -4.342 L 0.492 -4.499 L 0.578 -4.655 L 0.649 -4.804 L 0.700 -4.941 L 0.723 -5.062 L 0.727 -5.172 L 0.715 -5.269 L 0.692 -5.363 L 0.668 -5.449 L 0.645 -5.531 L 0.637 -5.614 L 0.649 -5.700 L 0.684 -5.790 L 0.735 -5.883 L 0.797 -5.981 L 0.860 -6.075 L 0.923 -6.173 L 0.969 -6.271 L 0.997 -6.364 L 0.993 -6.458 L 0.962 -6.544 L 0.899 -6.626 L 0.821 -6.709 L 0.735 -6.791 L 0.645 -6.869 L 0.563 -6.951 L 0.500 -7.037 L 0.465 -7.127 L 0.461 -7.217 L 0.481 -7.315 L 0.516 -7.416 L 0.559 -7.518 L 0.594 -7.624 L 0.621 -7.729 L 0.621 -7.835 L 0.590 -7.941 L 0.520 -8.050 L 0.418 -8.160 L 0.305 -8.285 L 0.191 -8.426 L 0.089 -8.594 L 0.015 -8.789 L -0.019 -9.020 L 0.000 -9.294 " transform="matrix(0.998, 0, 0, -0.998, 533.187, 735.404)"/>
+<path fill="none" stroke-width="0.567" stroke-linecap="round" stroke-linejoin="round" stroke="rgb(10.195%, 10.195%, 9.411%)" stroke-opacity="1" stroke-miterlimit="22.926" d="M 0.000 0.001 L -26.008 0.001 L -26.008 9.294 L 0.000 9.294 M 0.629 8.136 L -26.008 8.136 M 0.938 6.392 L -26.008 6.392 M 0.571 4.648 L -26.008 4.648 M 0.997 2.903 L -26.008 2.903 M 0.445 1.163 L -26.008 1.163 " transform="matrix(0.998, 0, 0, -0.998, 533.187, 744.689)"/>
+<path fill="none" stroke-width="0.425" stroke-linecap="round" stroke-linejoin="round" stroke="rgb(10.195%, 10.195%, 9.411%)" stroke-opacity="1" stroke-miterlimit="22.926" d="M 0.000 -0.000 L 0.000 -12.030 M -21.025 -14.303 L 35.801 -14.303 L 35.801 -12.030 L -21.025 -12.030 Z M 35.801 -14.303 L 33.517 -16.583 L -18.729 -16.598 L -21.025 -14.303 M 14.776 0.034 L 14.776 -12.030 " transform="matrix(0.998, 0, 0, -0.998, 490.550, 734.038)"/>
+<path fill="none" stroke-width="0.216" stroke-linecap="butt" stroke-linejoin="miter" stroke="rgb(10.195%, 10.195%, 9.411%)" stroke-opacity="1" stroke-miterlimit="22.926" d="M 0.001 0.000 L -56.825 0.000 " transform="matrix(0.998, 0, 0, -0.998, 526.307, 757.437)"/>
+<path fill-rule="evenodd" fill="rgb(10.195%, 10.195%, 9.411%)" fill-opacity="1" d="M 521.878 758.191 L 526.308 757.437 L 521.878 756.683 Z M 521.878 758.191 "/>
+<path fill-rule="evenodd" fill="rgb(10.195%, 10.195%, 9.411%)" fill-opacity="1" d="M 473.980 758.191 L 469.550 757.437 L 473.980 756.683 Z M 473.980 758.191 "/>
+<path fill="none" stroke-width="0.216" stroke-linecap="butt" stroke-linejoin="miter" stroke="rgb(10.195%, 10.195%, 9.411%)" stroke-opacity="1" stroke-miterlimit="22.926" d="M 0.000 0.000 L 116.199 0.000 " transform="matrix(0.998, 0, 0, -0.998, 410.249, 720.503)"/>
+<path fill-rule="evenodd" fill="rgb(10.195%, 10.195%, 9.411%)" fill-opacity="1" d="M 414.691 719.75 L 410.25 720.503 L 414.691 721.257 Z M 414.691 719.75 "/>
+<path fill-rule="evenodd" fill="rgb(10.195%, 10.195%, 9.411%)" fill-opacity="1" d="M 521.867 719.75 L 526.308 720.503 L 521.867 721.257 Z M 521.867 719.75 "/>
+<g fill="rgb(10.195%, 10.195%, 9.411%)" fill-opacity="1">
+<use xlink:href="#glyph-5-10" x="464.690" y="720.160"/>
+<use xlink:href="#glyph-5-11" x="468.193" y="720.160"/>
+</g>
+<g fill="rgb(10.195%, 10.195%, 9.411%)" fill-opacity="1">
+<use xlink:href="#glyph-5-0" x="418.757" y="727.112"/>
+<use xlink:href="#glyph-5-4" x="422.260" y="727.112"/>
+<use xlink:href="#glyph-5-1" x="424.763" y="727.112"/>
+<use xlink:href="#glyph-5-2" x="426.874" y="727.112"/>
+</g>
+<g fill="rgb(10.195%, 10.195%, 9.411%)" fill-opacity="1">
+<use xlink:href="#glyph-5-0" x="506.436" y="727.112"/>
+<use xlink:href="#glyph-5-4" x="509.939" y="727.112"/>
+<use xlink:href="#glyph-5-1" x="512.442" y="727.112"/>
+<use xlink:href="#glyph-5-2" x="514.553" y="727.112"/>
+</g>
+<g fill="rgb(10.195%, 10.195%, 9.411%)" fill-opacity="1">
+<use xlink:href="#glyph-5-0" x="474.616" y="764.814"/>
+</g>
+<path fill="none" stroke-width="0.216" stroke-linecap="butt" stroke-linejoin="miter" stroke="rgb(10.195%, 10.195%, 9.411%)" stroke-opacity="1" stroke-miterlimit="22.926" d="M -0.000 0.001 L -7.877 0.001 " transform="matrix(0.998, 0, 0, -0.998, 477.418, 765.243)"/>
+<path fill-rule="evenodd" fill="rgb(10.195%, 10.195%, 9.411%)" fill-opacity="1" d="M 473.980 766 L 469.550 765.242 L 473.980 764.488 Z M 473.980 766 "/>
+<path fill="none" stroke-width="0.216" stroke-linecap="butt" stroke-linejoin="miter" stroke="rgb(10.195%, 10.195%, 9.411%)" stroke-opacity="1" stroke-miterlimit="22.926" d="M -0.001 0.001 L 5.063 0.001 " transform="matrix(0.998, 0, 0, -0.998, 461.950, 765.243)"/>
+<path fill-rule="evenodd" fill="rgb(10.195%, 10.195%, 9.411%)" fill-opacity="1" d="M 462.578 764.488 L 467.007 765.242 L 462.578 766 Z M 462.578 764.488 "/>
+<path fill="none" stroke-width="0.198" stroke-linecap="butt" stroke-linejoin="miter" stroke="rgb(10.195%, 10.195%, 9.411%)" stroke-opacity="1" stroke-miterlimit="22.926" d="M 0.000 0.001 L 2.546 0.001 " transform="matrix(0.998, 0, 0, -0.998, 467.007, 765.243)"/>
+</svg>

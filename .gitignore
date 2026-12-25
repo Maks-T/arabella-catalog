@@ -1,2 +1,17 @@
 dist/
 node_modules/
+__pycache__/
+/parser/b.pdf
+/parser/dist/
+/parser/out/
+/parser/pg/
+/parser/pk/
+/parser/site/
+/parser/svg/
+/parser/types/
+/parser/raw.json
+/parser/stage1.json
+/parser/items.json
+/parser/ui.json
+/parser/manual.json
+/parser/patch.json

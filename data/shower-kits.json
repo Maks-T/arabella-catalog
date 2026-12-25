@@ -1,0 +1,5849 @@
+{
+ "meta": {
+  "source": "Broshure.pdf",
+  "supplier": "Арабелла",
+  "catalog_date": "08.12.2026",
+  "pdf_pages": 184,
+  "prices": "В PDF нет цен, поле price везде null",
+  "page_numbers": "pdf_page = номер страницы в файле, catalog_page = номер, напечатанный на странице",
+  "note": "kit.kind: shower готовый комплект душевой, series общая карточка серии, hardware_set набор роликов и крепежа без чертежа душевой. kit.forms: line прямая, corner угловая, ushaped П-образная, door распашная в проём. kit.types: похожие типы душевых. item_id: деталь из каталога, null если её отдельной карточки нет.",
+  "count": 30
+ },
+ "items": [
+  {
+   "id": "A-B-S-2-p132",
+   "sku": "A-B-S-2",
+   "side": null,
+   "name": "Набор фурнитуры для раздвижной душевой",
+   "shower": true,
+   "group": "shower_kit",
+   "type": "sliding_hardware_set",
+   "mount": null,
+   "angle": null,
+   "glass_mm": null,
+   "glass_options": [],
+   "material": null,
+   "material_type_id": null,
+   "finishes": [
+    "PSS",
+    "BM",
+    "Br",
+    "BG"
+   ],
+   "furniture_type_ids": [
+    "black",
+    "bronze",
+    "chrome",
+    "gold_matte"
+   ],
+   "max_door_weight_kg": null,
+   "rod_shape": null,
+   "rod_size": null,
+   "lengths_mm": [],
+   "sizes": [],
+   "size_table": [],
+   "gap_mm": null,
+   "seal_colors": null,
+   "hole_in_glass_mm": null,
+   "cutout_holes_mm": [],
+   "cutout_radii_mm": [],
+   "features": [],
+   "kit": {
+    "limits": {},
+    "configurations": [
+     {
+      "form": "set",
+      "components": [
+       {
+        "name": "ролик",
+        "sku": "A-B-S-002-1",
+        "qty": 2,
+        "item_id": "A-B-S-002-1"
+       },
+       {
+        "name": "крепёж трубы к стеклу",
+        "sku": "A-B-S-002-2",
+        "qty": 2,
+        "item_id": "A-B-S-002-2"
+       },
+       {
+        "name": "фиксирующий ролик снизу трубы",
+        "sku": "A-B-S-003-3",
+        "qty": 2,
+        "item_id": null
+       },
+       {
+        "name": "крепёж штанги к стене",
+        "sku": "A-B-ST-4206",
+        "qty": 2,
+        "item_id": "A-B-ST-4206"
+       },
+       {
+        "name": "стопор роликов",
+        "sku": "A-B-LS-217",
+        "qty": 2,
+        "item_id": "A-B-LS-217"
+       },
+       {
+        "name": "нижняя направляющая",
+        "sku": "A-B-LS-220",
+        "qty": 1,
+        "item_id": "A-B-LS-220"
+       },
+       {
+        "name": "ручка-кноб(глухая)",
+        "sku": "A-SF-04S",
+        "qty": 1,
+        "item_id": "A-SF-04S"
+       },
+       {
+        "name": "Метизы",
+        "sku": null,
+        "qty": 1,
+        "item_id": null
+       }
+      ]
+     }
+    ],
+    "kind": "hardware_set",
+    "forms": [
+     "set"
+    ],
+    "types": []
+   },
+   "description": [
+    "Комплект душевой:",
+    "- A-B-S-002-1, ролик: 2шт.",
+    "- A-B-S-002-2, крепёж трубы к стеклу: 2шт.",
+    "- A-B-S-003-3, фиксирующий ролик снизу трубы: 2шт.",
+    "- A-B-ST-4206, крепёж штанги к стене: 2шт.",
+    "- A-B-LS-217, стопор роликов: 2шт.",
+    "- A-B-LS-220, нижняя направляющая: 1шт.",
+    "- A-SF-04S, ручка-кноб(глухая): 1шт.",
+    "- Метизы, 1шт.",
+    "Размеры стёкол, отверстия, вырезы аналогичны A-B-S-2"
+   ],
+   "notes": [],
+   "section": "Комплектующие для раздвижных душевых кабин",
+   "pdf_page": 132,
+   "catalog_page": 134,
+   "is_new": false,
+   "price": null,
+   "images": {
+    "photo": "images/photo/A-B-S-2-p132.jpg",
+    "extra": [],
+    "drawing": null,
+    "cutout": null,
+    "profiles": null
+   },
+   "name_note": null
+  },
+  {
+   "id": "A-OF-WS",
+   "sku": "A-OF-WS",
+   "side": null,
+   "name": "Набор фурнитуры для раздвижной душевой",
+   "shower": true,
+   "group": "shower_kit",
+   "type": "sliding_hardware_set",
+   "mount": null,
+   "angle": null,
+   "glass_mm": null,
+   "glass_options": [],
+   "material": null,
+   "material_type_id": null,
+   "finishes": [
+    "PSS",
+    "BM",
+    "Br",
+    "BG"
+   ],
+   "furniture_type_ids": [
+    "black",
+    "bronze",
+    "chrome",
+    "gold_matte"
+   ],
+   "max_door_weight_kg": null,
+   "rod_shape": null,
+   "rod_size": null,
+   "lengths_mm": [],
+   "sizes": [],
+   "size_table": [],
+   "gap_mm": null,
+   "seal_colors": null,
+   "hole_in_glass_mm": null,
+   "cutout_holes_mm": [],
+   "cutout_radii_mm": [],
+   "features": [],
+   "kit": {
+    "limits": {},
+    "configurations": [
+     {
+      "form": "set",
+      "components": [
+       {
+        "name": "ролик",
+        "sku": "A-B-S-002-1",
+        "qty": 2,
+        "item_id": "A-B-S-002-1"
+       },
+       {
+        "name": "крепёж трубы к стеклу",
+        "sku": "A-B-S-002-2",
+        "qty": 2,
+        "item_id": "A-B-S-002-2"
+       },
+       {
+        "name": "фиксирующий ролик снизу трубы",
+        "sku": "A-B-S-003-3",
+        "qty": 2,
+        "item_id": null
+       },
+       {
+        "name": "крепёж штанги к стене",
+        "sku": "A-B-ST-4206",
+        "qty": 2,
+        "item_id": "A-B-ST-4206"
+       },
+       {
+        "name": "стопор роликов",
+        "sku": "A-B-LS-217",
+        "qty": 2,
+        "item_id": "A-B-LS-217"
+       },
+       {
+        "name": "нижняя направляющая",
+        "sku": "A-B-LS-220",
+        "qty": 1,
+        "item_id": "A-B-LS-220"
+       },
+       {
+        "name": "ручка-кноб(глухая)",
+        "sku": "A-SF-04S",
+        "qty": 1,
+        "item_id": "A-SF-04S"
+       },
+       {
+        "name": "Метизы",
+        "sku": null,
+        "qty": 1,
+        "item_id": null
+       }
+      ]
+     }
+    ],
+    "kind": "hardware_set",
+    "forms": [
+     "set"
+    ],
+    "types": []
+   },
+   "description": [
+    "Комплект душевой:",
+    "- A-B-S-002-1, ролик: 2шт.",
+    "- A-B-S-002-2, крепёж трубы к стеклу: 2шт.",
+    "- A-B-S-003-3, фиксирующий ролик снизу трубы: 2шт.",
+    "- A-B-ST-4206, крепёж штанги к стене: 2шт.",
+    "- A-B-LS-217, стопор роликов: 2шт.",
+    "- A-B-LS-220, нижняя направляющая: 1шт.",
+    "- A-SF-04S, ручка-кноб(глухая): 1шт.",
+    "- Метизы, 1шт.",
+    "Размеры стёкол, отверстия, вырезы аналогичны A-B-S-2"
+   ],
+   "notes": [
+    "В каталоге указан на той же карточке, что и A-B-S-2 Set"
+   ],
+   "section": "Комплектующие для раздвижных душевых кабин",
+   "pdf_page": 132,
+   "catalog_page": 134,
+   "is_new": false,
+   "price": null,
+   "images": {
+    "photo": "images/photo/A-B-S-2-p132.jpg",
+    "extra": [],
+    "drawing": null,
+    "cutout": null,
+    "profiles": null
+   },
+   "name_note": null
+  },
+  {
+   "id": "A-B-S-2A",
+   "sku": "A-B-S-2A",
+   "side": null,
+   "name": "Набор фурнитуры для раздвижной душевой",
+   "shower": true,
+   "group": "shower_kit",
+   "type": "sliding_hardware_set",
+   "mount": null,
+   "angle": null,
+   "glass_mm": null,
+   "glass_options": [],
+   "material": null,
+   "material_type_id": null,
+   "finishes": [
+    "Ti",
+    "WM"
+   ],
+   "furniture_type_ids": [
+    "gold",
+    "white"
+   ],
+   "max_door_weight_kg": null,
+   "rod_shape": null,
+   "rod_size": null,
+   "lengths_mm": [],
+   "sizes": [],
+   "size_table": [],
+   "gap_mm": null,
+   "seal_colors": null,
+   "hole_in_glass_mm": null,
+   "cutout_holes_mm": [],
+   "cutout_radii_mm": [],
+   "features": [],
+   "kit": {
+    "limits": {},
+    "configurations": [
+     {
+      "form": "set",
+      "components": [
+       {
+        "name": "ролик",
+        "sku": "A-B-S-002-1",
+        "qty": 2,
+        "item_id": "A-B-S-002-1"
+       },
+       {
+        "name": "крепёж трубы к стеклу",
+        "sku": "A-B-S-002-2",
+        "qty": 2,
+        "item_id": "A-B-S-002-2"
+       },
+       {
+        "name": "фиксирующий ролик снизу трубы",
+        "sku": "A-B-S-003-3",
+        "qty": 2,
+        "item_id": null
+       },
+       {
+        "name": "крепёж штанги к стене",
+        "sku": "A-B-ST-4206",
+        "qty": 2,
+        "item_id": "A-B-ST-4206"
+       },
+       {
+        "name": "стопор роликов",
+        "sku": "A-B-LS-217",
+        "qty": 2,
+        "item_id": "A-B-LS-217"
+       },
+       {
+        "name": "нижняя направляющая",
+        "sku": "A-B-LS-220",
+        "qty": 1,
+        "item_id": "A-B-LS-220"
+       },
+       {
+        "name": "ручка-кноб(сквозная)",
+        "sku": "A-B-LS-273",
+        "qty": 1,
+        "item_id": "A-B-LS-273"
+       },
+       {
+        "name": "Метизы",
+        "sku": null,
+        "qty": 1,
+        "item_id": null
+       }
+      ]
+     }
+    ],
+    "kind": "hardware_set",
+    "forms": [
+     "set"
+    ],
+    "types": []
+   },
+   "description": [
+    "Комплект душевой:",
+    "- A-B-S-002-1, ролик: 2шт.",
+    "- A-B-S-002-2, крепёж трубы к стеклу: 2шт.",
+    "- A-B-S-003-3, фиксирующий ролик снизу трубы: 2шт.",
+    "- A-B-ST-4206, крепёж штанги к стене: 2шт.",
+    "- A-B-LS-217, стопор роликов: 2шт.",
+    "- A-B-LS-220, нижняя направляющая: 1шт.",
+    "- A-B-LS-273, ручка-кноб(сквозная): 1шт.",
+    "- Метизы, 1шт.",
+    "Размеры стёкол, отверстия, вырезы аналогичны A-B-S-2.",
+    "Диаметр отверстия под ручку-кноб: 52мм."
+   ],
+   "notes": [],
+   "section": "Комплектующие для раздвижных душевых кабин",
+   "pdf_page": 132,
+   "catalog_page": 134,
+   "is_new": false,
+   "price": null,
+   "images": {
+    "photo": "images/photo/A-B-S-2A-p132.jpg",
+    "extra": [],
+    "drawing": null,
+    "cutout": null,
+    "profiles": null
+   },
+   "name_note": null
+  },
+  {
+   "id": "A-B-S-2-866A-p133",
+   "sku": "A-B-S-2/866A",
+   "side": null,
+   "name": "Набор фурнитуры для раздвижной душевой",
+   "shower": true,
+   "group": "shower_kit",
+   "type": "sliding_hardware_set",
+   "mount": null,
+   "angle": null,
+   "glass_mm": null,
+   "glass_options": [],
+   "material": "сталь SUS304",
+   "material_type_id": "stainless",
+   "finishes": [
+    "PSS",
+    "SC",
+    "BM"
+   ],
+   "furniture_type_ids": [
+    "black",
+    "chrome",
+    "chrome_matte"
+   ],
+   "max_door_weight_kg": null,
+   "rod_shape": null,
+   "rod_size": null,
+   "lengths_mm": [],
+   "sizes": [],
+   "size_table": [],
+   "gap_mm": null,
+   "seal_colors": null,
+   "hole_in_glass_mm": null,
+   "cutout_holes_mm": [],
+   "cutout_radii_mm": [],
+   "features": [
+    "самозакрывание / доводчик"
+   ],
+   "kit": {
+    "limits": {},
+    "configurations": [
+     {
+      "form": "set",
+      "components": [
+       {
+        "name": "крепёж стена-штанга",
+        "sku": "A-866A-0",
+        "qty": 2,
+        "item_id": null
+       },
+       {
+        "name": "стопор",
+        "sku": "A-866A-217",
+        "qty": 2,
+        "item_id": null
+       },
+       {
+        "name": "ролик",
+        "sku": "A-866A-1",
+        "qty": 2,
+        "item_id": null
+       },
+       {
+        "name": "фиксатор",
+        "sku": "A-866A-2",
+        "qty": 2,
+        "item_id": null
+       },
+       {
+        "name": "ограничитель",
+        "sku": "A-866A-3",
+        "qty": 2,
+        "item_id": null
+       },
+       {
+        "name": "нижняя направляющая",
+        "sku": "A-866A-220",
+        "qty": 1,
+        "item_id": null
+       },
+       {
+        "name": "доводчик",
+        "sku": "A-866A-273",
+        "qty": 2,
+        "item_id": null
+       },
+       {
+        "name": "Метизы",
+        "sku": null,
+        "qty": 1,
+        "item_id": null
+       }
+      ]
+     }
+    ],
+    "kind": "hardware_set",
+    "forms": [
+     "set"
+    ],
+    "types": []
+   },
+   "description": [
+    "Комплект душевой:",
+    "- A-866A-0, крепёж стена-штанга: 2шт.",
+    "- A-866A-217, стопор: 2шт.",
+    "- A-866A-1, ролик: 2шт.",
+    "- A-866A-2, фиксатор: 2шт.",
+    "- A-866A-3, ограничитель: 2шт.",
+    "- A-866A-220, нижняя направляющая: 1шт.",
+    "- A-866A-273, доводчик: 2шт.",
+    "- Метизы, 1шт.",
+    "Материал: сталь SUS304"
+   ],
+   "notes": [
+    "Пометка каталога: «В настоящий момент редактируется»"
+   ],
+   "section": "Новинки 2024 года",
+   "pdf_page": 133,
+   "catalog_page": 135,
+   "is_new": false,
+   "price": null,
+   "images": {
+    "photo": "images/photo/A-B-S-2-866A-p133.jpg",
+    "extra": [],
+    "drawing": null,
+    "cutout": null,
+    "profiles": null
+   },
+   "name_note": null
+  },
+  {
+   "id": "A-B-S-2-866B",
+   "sku": "A-B-S-2/866B",
+   "side": null,
+   "name": "Набор фурнитуры для раздвижной душевой",
+   "shower": true,
+   "group": "shower_kit",
+   "type": "sliding_hardware_set",
+   "mount": null,
+   "angle": null,
+   "glass_mm": null,
+   "glass_options": [],
+   "material": "сталь SUS304",
+   "material_type_id": "stainless",
+   "finishes": [
+    "PSS",
+    "SC",
+    "BM"
+   ],
+   "furniture_type_ids": [
+    "black",
+    "chrome",
+    "chrome_matte"
+   ],
+   "max_door_weight_kg": null,
+   "rod_shape": null,
+   "rod_size": null,
+   "lengths_mm": [],
+   "sizes": [],
+   "size_table": [],
+   "gap_mm": null,
+   "seal_colors": null,
+   "hole_in_glass_mm": null,
+   "cutout_holes_mm": [],
+   "cutout_radii_mm": [],
+   "features": [
+    "самозакрывание / доводчик"
+   ],
+   "kit": {
+    "limits": {},
+    "configurations": [
+     {
+      "form": "set",
+      "components": [
+       {
+        "name": "крепёж стена-штанга",
+        "sku": "A-866A-0",
+        "qty": 2,
+        "item_id": null
+       },
+       {
+        "name": "стопор",
+        "sku": "A-866A-217",
+        "qty": 2,
+        "item_id": null
+       },
+       {
+        "name": "ролик",
+        "sku": "A-866A-1",
+        "qty": 2,
+        "item_id": null
+       },
+       {
+        "name": "фиксатор",
+        "sku": "A-866A-2",
+        "qty": 2,
+        "item_id": null
+       },
+       {
+        "name": "ограничитель",
+        "sku": "A-866A-3",
+        "qty": 2,
+        "item_id": null
+       },
+       {
+        "name": "нижняя направляющая",
+        "sku": "A-866A-220",
+        "qty": 1,
+        "item_id": null
+       },
+       {
+        "name": "доводчик",
+        "sku": "A-866A-273",
+        "qty": 2,
+        "item_id": null
+       },
+       {
+        "name": "Метизы",
+        "sku": null,
+        "qty": 1,
+        "item_id": null
+       }
+      ]
+     }
+    ],
+    "kind": "hardware_set",
+    "forms": [
+     "set"
+    ],
+    "types": []
+   },
+   "description": [
+    "Комплект душевой:",
+    "- A-866A-0, крепёж стена-штанга: 2шт.",
+    "- A-866A-217, стопор: 2шт.",
+    "- A-866A-1, ролик: 2шт.",
+    "- A-866A-2, фиксатор: 2шт.",
+    "- A-866A-3, ограничитель: 2шт.",
+    "- A-866A-220, нижняя направляющая: 1шт.",
+    "- A-866A-273, доводчик: 2шт.",
+    "- Метизы, 1шт.",
+    "Материал: сталь SUS304"
+   ],
+   "notes": [
+    "Пометка каталога: «В настоящий момент редактируется»"
+   ],
+   "section": "Новинки 2024 года",
+   "pdf_page": 133,
+   "catalog_page": 135,
+   "is_new": false,
+   "price": null,
+   "images": {
+    "photo": "images/photo/A-B-S-2-866B-p133.jpg",
+    "extra": [],
+    "drawing": null,
+    "cutout": null,
+    "profiles": null
+   },
+   "name_note": null
+  },
+  {
+   "id": "A-SF90-H",
+   "sku": "A-SF90-H",
+   "side": null,
+   "name": "Раздвижная душевая, угловая",
+   "shower": true,
+   "group": "shower_kit",
+   "type": "sliding",
+   "mount": null,
+   "angle": null,
+   "glass_mm": [
+    8,
+    8
+   ],
+   "glass_options": [
+    8
+   ],
+   "material": null,
+   "material_type_id": null,
+   "finishes": [
+    "PSS"
+   ],
+   "furniture_type_ids": [
+    "chrome"
+   ],
+   "max_door_weight_kg": null,
+   "rod_shape": null,
+   "rod_size": null,
+   "lengths_mm": [],
+   "sizes": [],
+   "size_table": [],
+   "gap_mm": null,
+   "seal_colors": null,
+   "hole_in_glass_mm": null,
+   "cutout_holes_mm": [],
+   "cutout_radii_mm": [],
+   "features": [],
+   "kit": {
+    "form": "corner",
+    "limits": {
+     "height_max_mm": 2000,
+     "width_max_mm": null,
+     "sides": "1100x1100"
+    },
+    "configurations": [
+     {
+      "form": "corner",
+      "components": [
+       {
+        "name": "Труба направляющая 25мм",
+        "sku": null,
+        "qty": 2,
+        "item_id": null
+       },
+       {
+        "name": "соединение стекло-стена",
+        "sku": "OF-E-3(75мм)",
+        "qty": 4,
+        "item_id": "A-OF-E-3"
+       },
+       {
+        "name": "направляющая напольная",
+        "sku": "OF-A9",
+        "qty": 2,
+        "item_id": "A-OF-A-9"
+       },
+       {
+        "name": "кноб глухой для раздвижной двери",
+        "sku": "SF-04S",
+        "qty": 2,
+        "item_id": "A-SF-04S"
+       },
+       {
+        "name": "соединение труба-труба 90°",
+        "sku": "SF-13S",
+        "qty": 1,
+        "item_id": null
+       },
+       {
+        "name": "ролик",
+        "sku": "SF-1H",
+        "qty": 8,
+        "item_id": null
+       },
+       {
+        "name": "крепёж труба-стекло",
+        "sku": "SF-2H",
+        "qty": 4,
+        "item_id": null
+       },
+       {
+        "name": "крепёж труба-стена",
+        "sku": "SF-3H",
+        "qty": 2,
+        "item_id": null
+       },
+       {
+        "name": "ограничители хода",
+        "sku": "SF-4H",
+        "qty": 4,
+        "item_id": null
+       },
+       {
+        "name": "уплотнитель 2000мм",
+        "sku": "PS-13",
+        "qty": 2,
+        "item_id": null
+       },
+       {
+        "name": "уплотнитель универсальный 2000мм",
+        "sku": "PS-11",
+        "qty": 2,
+        "item_id": "A-PS-11"
+       },
+       {
+        "name": "уплотнитель угловой 90° 2000мм",
+        "sku": "PS-10M",
+        "qty": 1,
+        "item_id": "A-PS-10M"
+       },
+       {
+        "name": null,
+        "sku": "A-S-120L",
+        "qty": 1,
+        "item_id": "A-S-120L"
+       },
+       {
+        "name": null,
+        "sku": "A-S-130",
+        "qty": 2,
+        "item_id": "A-S-130"
+       },
+       {
+        "name": null,
+        "sku": "A-S-0/0",
+        "qty": 1,
+        "item_id": "A-S-0-0"
+       }
+      ]
+     }
+    ],
+    "formula_notes": [
+     "L= 75мм. Монтаж без зазора",
+     "L= 70мм. Монтаж с уплотнителем"
+    ],
+    "kind": "shower",
+    "forms": [
+     "corner"
+    ],
+    "types": [
+     {
+      "id": 17,
+      "match": "similar"
+     }
+    ]
+   },
+   "description": [
+    "Комплект душевой состоит из:",
+    "- Труба направляющая 25мм, 2шт.",
+    "- OF-E-3(75мм), соединение стекло-стена, 4шт.",
+    "- OF-A9, направляющая напольная, 2шт.",
+    "- SF-04S, кноб глухой для раздвижной двери, 2шт.",
+    "- SF-13S, соединение труба-труба 90°, 1шт.",
+    "- SF-1H, ролик, 8шт.",
+    "- SF-2H, крепёж труба-стекло, 4шт.",
+    "- SF-3H, крепёж труба-стена, 2шт.",
+    "- SF-4H, ограничители хода, 4шт.",
+    "- PS-13, уплотнитель 2000мм, 2шт.",
+    "- PS-11, уплотнитель универсальный 2000мм, 2шт.",
+    "- PS-10M, уплотнитель угловой 90° 2000мм, 1шт.",
+    "- A-S-120L, 1шт.",
+    "- A-S-130, 2шт.",
+    "- A-S-0/0, 1шт.",
+    "Комплект фурнитуры для душевой кабины",
+    "из нержавеющей стали (цвет деталей PSS)",
+    "с уплотнителями.",
+    "Толщина стекла: 8мм",
+    "Максимальный размер кабины: 1100х1100x2000мм",
+    "Труба, 25мм OF-E-3 OF-A9 SF-04S SF-13S",
+    "SF-1H SF-2H SF-3H SF-4H PS-10M",
+    "PS-11 PS-13 A-S-120L A-S-130 A-S-0/0",
+    "Подвижная часть Глухая часть",
+    "L= 75мм. Монтаж без зазора",
+    "L= 70мм. Монтаж с уплотнителем"
+   ],
+   "notes": [],
+   "section": "Фурнитура для раздвижных душевых кабин",
+   "pdf_page": 153,
+   "catalog_page": 155,
+   "is_new": false,
+   "price": null,
+   "images": {
+    "photo": "images/photo/A-SF90-H-p153.jpg",
+    "extra": [
+     {
+      "file": "images/photo/A-SF90-H-p153-2.jpg",
+      "label": "A-S-120L"
+     },
+     {
+      "file": "images/photo/A-SF90-H-p153-3.jpg",
+      "label": "SF-1H"
+     },
+     {
+      "file": "images/photo/A-SF90-H-p153-4.jpg",
+      "label": "SF-2H"
+     },
+     {
+      "file": "images/photo/A-SF90-H-p153-5.jpg",
+      "label": "PS-10M"
+     },
+     {
+      "file": "images/photo/A-SF90-H-p153-6.jpg",
+      "label": "SF-04S"
+     },
+     {
+      "file": "images/photo/A-SF90-H-p153-7.jpg",
+      "label": "SF-3H"
+     },
+     {
+      "file": "images/photo/A-SF90-H-p153-8.jpg",
+      "label": "OF-A9"
+     },
+     {
+      "file": "images/photo/A-SF90-H-p153-9.jpg",
+      "label": "A-S-0/0"
+     },
+     {
+      "file": "images/photo/A-SF90-H-p153-10.jpg",
+      "label": "PS-13"
+     },
+     {
+      "file": "images/photo/A-SF90-H-p153-11.jpg",
+      "label": "PS-11"
+     },
+     {
+      "file": "images/photo/A-SF90-H-p153-12.jpg",
+      "label": "A-S-130"
+     },
+     {
+      "file": "images/photo/A-SF90-H-p153-13.jpg",
+      "label": null
+     },
+     {
+      "file": "images/photo/A-SF90-H-p153-14.jpg",
+      "label": "SF-4H"
+     },
+     {
+      "file": "images/photo/A-SF90-H-p153-15.jpg",
+      "label": "SF-13S"
+     },
+     {
+      "file": "images/photo/A-SF90-H-p153-16.jpg",
+      "label": "OF-E-3"
+     }
+    ],
+    "drawing": {
+     "svg": "images/drawing/A-SF90-H-p153.svg",
+     "png": "images/drawing/A-SF90-H-p153.png"
+    },
+    "cutout": null,
+    "profiles": null
+   },
+   "name_note": null
+  },
+  {
+   "id": "A-SF90-S",
+   "sku": "A-SF90-S",
+   "side": null,
+   "name": "Раздвижная душевая, угловая",
+   "shower": true,
+   "group": "shower_kit",
+   "type": "sliding",
+   "mount": null,
+   "angle": null,
+   "glass_mm": [
+    8,
+    8
+   ],
+   "glass_options": [
+    8
+   ],
+   "material": null,
+   "material_type_id": null,
+   "finishes": [
+    "PSS"
+   ],
+   "furniture_type_ids": [
+    "chrome"
+   ],
+   "max_door_weight_kg": null,
+   "rod_shape": null,
+   "rod_size": null,
+   "lengths_mm": [],
+   "sizes": [],
+   "size_table": [],
+   "gap_mm": null,
+   "seal_colors": null,
+   "hole_in_glass_mm": null,
+   "cutout_holes_mm": [],
+   "cutout_radii_mm": [],
+   "features": [
+    "регулируемая"
+   ],
+   "kit": {
+    "form": "corner",
+    "limits": {
+     "height_max_mm": 2000,
+     "width_max_mm": null,
+     "sides": "1100x1100"
+    },
+    "configurations": [
+     {
+      "form": "corner",
+      "components": [
+       {
+        "name": "направляющая труба 25мм. Длина 1100мм",
+        "sku": null,
+        "qty": 2,
+        "item_id": null
+       },
+       {
+        "name": "кноб глухой для раздвижной двери",
+        "sku": "SF-04S",
+        "qty": 2,
+        "item_id": "A-SF-04S"
+       },
+       {
+        "name": "каретка с эксцентриковой регулировкой высоты",
+        "sku": "SF-05S",
+        "qty": 4,
+        "item_id": null
+       },
+       {
+        "name": "крепление стекло-стена с резиновым упором",
+        "sku": "SF-07S",
+        "qty": 4,
+        "item_id": null
+       },
+       {
+        "name": "крепёж труба-стена",
+        "sku": "SF-09S",
+        "qty": 2,
+        "item_id": null
+       },
+       {
+        "name": "опора направляющей трубы",
+        "sku": "SF-10S",
+        "qty": 2,
+        "item_id": null
+       },
+       {
+        "name": "напольная направляющая",
+        "sku": "SF-11S",
+        "qty": 2,
+        "item_id": null
+       },
+       {
+        "name": "пластиковый ограничитель хода двери",
+        "sku": "SF-12S",
+        "qty": 2,
+        "item_id": null
+       },
+       {
+        "name": "соединение труба-труба 90°",
+        "sku": "SF-13S",
+        "qty": 1,
+        "item_id": null
+       },
+       {
+        "name": "универсальный уплотнитель 2000мм",
+        "sku": "PS-11",
+        "qty": 2,
+        "item_id": "A-PS-11"
+       },
+       {
+        "name": "угловой уплотнитель 90° 2000мм",
+        "sku": "PS-10M",
+        "qty": 1,
+        "item_id": "A-PS-10M"
+       }
+      ]
+     }
+    ],
+    "formula_notes": [
+     "L= 40мм. Монтаж без зазора",
+     "L= 32мм. Монтаж с уплотнителем"
+    ],
+    "kind": "shower",
+    "forms": [
+     "corner"
+    ],
+    "types": [
+     {
+      "id": 17,
+      "match": "similar"
+     }
+    ]
+   },
+   "description": [
+    "Комплект душевой состоит из:",
+    "- направляющая труба 25мм. Длина 1100мм, 2шт.",
+    "- SF-04S, кноб глухой для раздвижной двери, 2шт.",
+    "- SF-05S, каретка с эксцентриковой регулировкой высоты, 4шт.",
+    "- SF-07S, крепление стекло-стена с резиновым упором, 4шт.",
+    "- SF-09S, крепёж труба-стена, 2шт.",
+    "- SF-10S, опора направляющей трубы, 2шт.",
+    "- SF-11S, напольная направляющая, 2шт.",
+    "- SF-12S, пластиковый ограничитель хода двери, 2шт.",
+    "- SF-13S, соединение труба-труба 90°, 1шт.",
+    "- PS-11, универсальный уплотнитель 2000мм, 2шт.",
+    "- PS-10M, угловой уплотнитель 90° 2000мм, 1шт.",
+    "Комплект фурнитуры для душевой кабины из",
+    "нержавеющей стали (цвет деталей PSS) с",
+    "уплотнителями.",
+    "Толщина стекла: 8мм",
+    "Максимальный размер кабины: 1100x1100x2000мм",
+    "Труба, 25мм SF-04S SF-05S SF-07S SF-09S SF-10S",
+    "SF-11S SF-12S SF-13S PS-11 PS-10M",
+    "Подвижная часть Глухая часть",
+    "L= 40мм. Монтаж без зазора",
+    "L= 32мм. Монтаж с уплотнителем"
+   ],
+   "notes": [],
+   "section": "Фурнитура для раздвижных душевых кабин",
+   "pdf_page": 154,
+   "catalog_page": 156,
+   "is_new": false,
+   "price": null,
+   "images": {
+    "photo": "images/photo/A-SF90-S-p154.jpg",
+    "extra": [
+     {
+      "file": "images/photo/A-SF90-S-p154-2.jpg",
+      "label": "SF-12S"
+     },
+     {
+      "file": "images/photo/A-SF90-S-p154-3.jpg",
+      "label": "SF-04S"
+     },
+     {
+      "file": "images/photo/A-SF90-S-p154-4.jpg",
+      "label": "PS-10M"
+     },
+     {
+      "file": "images/photo/A-SF90-S-p154-5.jpg",
+      "label": "SF-11S"
+     },
+     {
+      "file": "images/photo/A-SF90-S-p154-6.jpg",
+      "label": "PS-11"
+     },
+     {
+      "file": "images/photo/A-SF90-S-p154-7.jpg",
+      "label": null
+     },
+     {
+      "file": "images/photo/A-SF90-S-p154-8.jpg",
+      "label": "SF-09S"
+     },
+     {
+      "file": "images/photo/A-SF90-S-p154-9.jpg",
+      "label": "SF-07S"
+     },
+     {
+      "file": "images/photo/A-SF90-S-p154-10.jpg",
+      "label": "SF-10S"
+     },
+     {
+      "file": "images/photo/A-SF90-S-p154-11.jpg",
+      "label": "SF-05S"
+     },
+     {
+      "file": "images/photo/A-SF90-S-p154-12.jpg",
+      "label": "SF-13S"
+     }
+    ],
+    "drawing": {
+     "svg": "images/drawing/A-SF90-S-p154.svg",
+     "png": "images/drawing/A-SF90-S-p154.png"
+    },
+    "cutout": null,
+    "profiles": null
+   },
+   "name_note": null
+  },
+  {
+   "id": "A-SF180-P1",
+   "sku": "A-SF180-P1",
+   "side": null,
+   "name": "Раздвижная душевая, прямая",
+   "shower": true,
+   "group": "shower_kit",
+   "type": "sliding",
+   "mount": null,
+   "angle": null,
+   "glass_mm": [
+    8,
+    8
+   ],
+   "glass_options": [
+    8
+   ],
+   "material": "алюминий, ПВХ",
+   "material_type_id": "aluminium",
+   "finishes": [
+    "PSS"
+   ],
+   "furniture_type_ids": [
+    "chrome"
+   ],
+   "max_door_weight_kg": null,
+   "rod_shape": null,
+   "rod_size": null,
+   "lengths_mm": [],
+   "sizes": [],
+   "size_table": [],
+   "gap_mm": null,
+   "seal_colors": null,
+   "hole_in_glass_mm": null,
+   "cutout_holes_mm": [],
+   "cutout_radii_mm": [],
+   "features": [],
+   "kit": {
+    "form": "straight",
+    "limits": {
+     "height_max_mm": 2200,
+     "width_max_mm": 2000,
+     "sides": null
+    },
+    "configurations": [
+     {
+      "form": "line",
+      "components": [
+       {
+        "name": "Ручка",
+        "sku": null,
+        "qty": null,
+        "item_id": null
+       },
+       {
+        "name": "Подвесной ролик",
+        "sku": null,
+        "qty": null,
+        "item_id": null
+       },
+       {
+        "name": "Верхний трек",
+        "sku": null,
+        "qty": null,
+        "item_id": null
+       },
+       {
+        "name": "Заглушка верхнего трека",
+        "sku": null,
+        "qty": null,
+        "item_id": null
+       },
+       {
+        "name": "Пристеночный профиль",
+        "sku": null,
+        "qty": null,
+        "item_id": null
+       },
+       {
+        "name": "Накладной профиль",
+        "sku": null,
+        "qty": null,
+        "item_id": null
+       },
+       {
+        "name": "Напольный порожек",
+        "sku": null,
+        "qty": null,
+        "item_id": null
+       },
+       {
+        "name": "Магнитный уплотнитель",
+        "sku": null,
+        "qty": null,
+        "item_id": null
+       },
+       {
+        "name": "Межстекольный уплотнитель",
+        "sku": null,
+        "qty": null,
+        "item_id": null
+       },
+       {
+        "name": "Односторонний уплотнитель",
+        "sku": null,
+        "qty": null,
+        "item_id": null
+       },
+       {
+        "name": "Дверной отбойник воды",
+        "sku": null,
+        "qty": null,
+        "item_id": null
+       },
+       {
+        "name": "Направляющая. Левая & правая",
+        "sku": null,
+        "qty": null,
+        "item_id": null
+       }
+      ]
+     }
+    ],
+    "formula_notes": [],
+    "kind": "shower",
+    "forms": [
+     "line"
+    ],
+    "types": [
+     {
+      "id": 6,
+      "match": "similar"
+     },
+     {
+      "id": 10,
+      "match": "similar"
+     },
+     {
+      "id": 22,
+      "match": "similar"
+     }
+    ]
+   },
+   "description": [
+    "Технические характеристики:",
+    "Цвет: PSS",
+    "Материал: алюминий, ПВХ",
+    "Максимальные размеры душевой кабины:",
+    "Высота=2200мм, Ширина=2000мм.",
+    "Толщина стекла 8мм.",
+    "- Ручка",
+    "- Подвесной ролик",
+    "- Верхний трек",
+    "- Заглушка верхнего трека",
+    "- Пристеночный профиль",
+    "- Накладной профиль",
+    "- Напольный порожек",
+    "- Магнитный уплотнитель",
+    "- Межстекольный уплотнитель",
+    "- Односторонний уплотнитель",
+    "- Дверной отбойник воды",
+    "- Направляющая. Левая & правая"
+   ],
+   "notes": [],
+   "section": "Фурнитура для раздвижных душевых кабин",
+   "pdf_page": 155,
+   "catalog_page": 157,
+   "is_new": false,
+   "price": null,
+   "images": {
+    "photo": "images/photo/A-SF180-P1-p155.jpg",
+    "extra": [],
+    "drawing": {
+     "svg": "images/drawing/A-SF180-P1-p155.svg",
+     "png": "images/drawing/A-SF180-P1-p155.png"
+    },
+    "cutout": null,
+    "profiles": null
+   },
+   "name_note": null
+  },
+  {
+   "id": "A-S001-180",
+   "sku": "A-S001-180",
+   "side": null,
+   "name": "Раздвижная душевая, прямая",
+   "shower": true,
+   "group": "shower_kit",
+   "type": "sliding",
+   "mount": null,
+   "angle": null,
+   "glass_mm": [
+    8,
+    10
+   ],
+   "glass_options": [
+    8,
+    10
+   ],
+   "material": "алюминий",
+   "material_type_id": "aluminium",
+   "finishes": [
+    "CP"
+   ],
+   "furniture_type_ids": [
+    "chrome"
+   ],
+   "max_door_weight_kg": 60,
+   "rod_shape": null,
+   "rod_size": null,
+   "lengths_mm": [],
+   "sizes": [],
+   "size_table": [],
+   "gap_mm": null,
+   "seal_colors": null,
+   "hole_in_glass_mm": null,
+   "cutout_holes_mm": [],
+   "cutout_radii_mm": [],
+   "features": [],
+   "kit": {
+    "form": "straight",
+    "limits": {
+     "height_max_mm": null,
+     "width_max_mm": 2200,
+     "sides": null
+    },
+    "configurations": [
+     {
+      "form": "line",
+      "components": [
+       {
+        "name": "Трек",
+        "sku": "S001-00",
+        "qty": 1,
+        "item_id": null
+       },
+       {
+        "name": "Монтажная пластина",
+        "sku": "S001-01",
+        "qty": 2,
+        "item_id": null
+       },
+       {
+        "name": "Направляющая",
+        "sku": "S001-03",
+        "qty": 1,
+        "item_id": null
+       },
+       {
+        "name": "Ролик (±4мм)",
+        "sku": "S001-04",
+        "qty": 2,
+        "item_id": null
+       },
+       {
+        "name": "Стопор",
+        "sku": "S001-05A",
+        "qty": 2,
+        "item_id": null
+       },
+       {
+        "name": "Кноб",
+        "sku": "S001-07",
+        "qty": 1,
+        "item_id": null
+       },
+       {
+        "name": "Монтажный инструмент",
+        "sku": "S001S-08",
+        "qty": 1,
+        "item_id": null
+       }
+      ]
+     }
+    ],
+    "formula_notes": [],
+    "kind": "shower",
+    "forms": [
+     "line"
+    ],
+    "types": [
+     {
+      "id": 6,
+      "match": "similar"
+     },
+     {
+      "id": 10,
+      "match": "similar"
+     },
+     {
+      "id": 22,
+      "match": "similar"
+     }
+    ]
+   },
+   "description": [
+    "Трек - S001-00, 1шт.",
+    "Монтажная пластина - S001-01, 2шт.",
+    "Направляющая - S001-03, 1шт.",
+    "Ролик (±4мм) - S001-04, 2шт.",
+    "Стопор - S001-05A, 2шт.",
+    "Кноб - S001-07, 1шт.",
+    "Монтажный инструмент - S001S-08, 1шт.",
+    "Уплотнители, боковой и напольный",
+    "профиль приобретаются отдельно.",
+    "Материал: алюминий",
+    "Цвет: CP",
+    "Толщина стекла: 8, 10мм",
+    "Вес двери: до 60кг",
+    "Уплотнители приобретаются отдельно. PS-15 приобретается",
+    "как альтернатива силиконовой герметизации.",
+    "Максимальные размеры душевой:",
+    "Ширина - 2200мм.",
+    "Высота: не регламентирована",
+    "S-001-00 S-001-01 S-001-03 S-001-04",
+    "S-001-05A S-001-07 S-001-08",
+    "Размеры стёкол даны без учёта уплотнителей и дополнительных профилей"
+   ],
+   "notes": [],
+   "section": "Фурнитура для раздвижных душевых кабин",
+   "pdf_page": 156,
+   "catalog_page": 158,
+   "is_new": false,
+   "price": null,
+   "images": {
+    "photo": "images/photo/A-S001-180-p156.jpg",
+    "extra": [
+     {
+      "file": "images/photo/A-S001-180-p156-2.jpg",
+      "label": "S-001-04"
+     },
+     {
+      "file": "images/photo/A-S001-180-p156-3.jpg",
+      "label": "S-001-08"
+     },
+     {
+      "file": "images/photo/A-S001-180-p156-4.jpg",
+      "label": "S-001-01"
+     },
+     {
+      "file": "images/photo/A-S001-180-p156-5.jpg",
+      "label": "S-001-07"
+     },
+     {
+      "file": "images/photo/A-S001-180-p156-6.jpg",
+      "label": "S-001-03"
+     },
+     {
+      "file": "images/photo/A-S001-180-p156-7.jpg",
+      "label": "S-001-05A"
+     }
+    ],
+    "drawing": {
+     "svg": "images/drawing/A-S001-180-p156.svg",
+     "png": "images/drawing/A-S001-180-p156.png"
+    },
+    "cutout": null,
+    "profiles": null
+   },
+   "name_note": null
+  },
+  {
+   "id": "A-B-EN-180",
+   "sku": "A-B-EN-180",
+   "side": null,
+   "name": "Раздвижная душевая, прямая",
+   "shower": true,
+   "group": "shower_kit",
+   "type": "sliding",
+   "mount": null,
+   "angle": null,
+   "glass_mm": [
+    8,
+    10
+   ],
+   "glass_options": [
+    8,
+    10
+   ],
+   "material": "алюминий",
+   "material_type_id": "aluminium",
+   "finishes": [
+    "CP"
+   ],
+   "furniture_type_ids": [
+    "chrome"
+   ],
+   "max_door_weight_kg": 60,
+   "rod_shape": null,
+   "rod_size": null,
+   "lengths_mm": [],
+   "sizes": [],
+   "size_table": [],
+   "gap_mm": null,
+   "seal_colors": null,
+   "hole_in_glass_mm": null,
+   "cutout_holes_mm": [],
+   "cutout_radii_mm": [],
+   "features": [],
+   "kit": {
+    "form": "straight",
+    "limits": {
+     "height_max_mm": null,
+     "width_max_mm": null,
+     "sides": null
+    },
+    "configurations": [
+     {
+      "form": "line",
+      "components": [
+       {
+        "name": "Трек",
+        "sku": "E-N-00",
+        "qty": 1,
+        "note": "2200мм",
+        "item_id": null
+       },
+       {
+        "name": "Монтажная пластина",
+        "sku": "E-N-01",
+        "qty": 2,
+        "item_id": null
+       },
+       {
+        "name": "Направляющая",
+        "sku": "E-N-03",
+        "qty": 1,
+        "item_id": null
+       },
+       {
+        "name": "Ролик(±4мм)",
+        "sku": "E-N-04",
+        "qty": 2,
+        "item_id": null
+       },
+       {
+        "name": "Стопор",
+        "sku": "E-N-05",
+        "qty": 2,
+        "item_id": null
+       },
+       {
+        "name": "Кноб",
+        "sku": "E-N-06",
+        "qty": 1,
+        "item_id": null
+       }
+      ]
+     }
+    ],
+    "formula_notes": [],
+    "kind": "shower",
+    "forms": [
+     "line"
+    ],
+    "types": [
+     {
+      "id": 6,
+      "match": "similar"
+     },
+     {
+      "id": 10,
+      "match": "similar"
+     },
+     {
+      "id": 22,
+      "match": "similar"
+     }
+    ]
+   },
+   "description": [
+    "Трек - E-N-00 (2200мм), 1шт.",
+    "Монтажная пластина - E-N-01, 2шт.",
+    "Направляющая - E-N-03, 1шт.",
+    "Ролик(±4мм) - E-N-04, 2шт.",
+    "Стопор - E-N-05, 2шт.",
+    "Кноб - E-N-06, 1шт.",
+    "Уплотнители, боковой и напольный профиль",
+    "приобретаются отдельно.",
+    "Материал: алюминий",
+    "Цвет: CP",
+    "Толщина стекла: 8, 10мм",
+    "Вес двери: до 60кг",
+    "Уплотнители приобретаются отдельно. PS-15 приобретается",
+    "как альтернатива силиконовой герметизации.",
+    "Высота не регламентирована",
+    "E-N-00 E-N-01 E-N-03",
+    "E-N-04 E-N-05A E-N-06",
+    "Размеры стёкол даны без учёта уплотнителей и дополнительных профилей"
+   ],
+   "notes": [],
+   "section": "Фурнитура для раздвижных душевых кабин",
+   "pdf_page": 157,
+   "catalog_page": 159,
+   "is_new": false,
+   "price": null,
+   "images": {
+    "photo": "images/photo/A-B-EN-180-p157.jpg",
+    "extra": [
+     {
+      "file": "images/photo/A-B-EN-180-p157-2.jpg",
+      "label": "E-N-03"
+     },
+     {
+      "file": "images/photo/A-B-EN-180-p157-3.jpg",
+      "label": "E-N-04"
+     },
+     {
+      "file": "images/photo/A-B-EN-180-p157-4.jpg",
+      "label": "E-N-01"
+     },
+     {
+      "file": "images/photo/A-B-EN-180-p157-5.jpg",
+      "label": "E-N-06"
+     },
+     {
+      "file": "images/photo/A-B-EN-180-p157-6.jpg",
+      "label": "E-N-05A"
+     }
+    ],
+    "drawing": {
+     "svg": "images/drawing/A-B-EN-180-p157.svg",
+     "png": "images/drawing/A-B-EN-180-p157.png"
+    },
+    "cutout": null,
+    "profiles": null
+   },
+   "name_note": null
+  },
+  {
+   "id": "A-B-EN-90",
+   "sku": "A-B-EN-90",
+   "side": null,
+   "name": "Раздвижная душевая, угловая",
+   "shower": true,
+   "group": "shower_kit",
+   "type": "sliding",
+   "mount": null,
+   "angle": null,
+   "glass_mm": [
+    8,
+    10
+   ],
+   "glass_options": [
+    8,
+    10
+   ],
+   "material": "алюминий",
+   "material_type_id": "aluminium",
+   "finishes": [
+    "CP"
+   ],
+   "furniture_type_ids": [
+    "chrome"
+   ],
+   "max_door_weight_kg": 60,
+   "rod_shape": null,
+   "rod_size": null,
+   "lengths_mm": [],
+   "sizes": [],
+   "size_table": [],
+   "gap_mm": null,
+   "seal_colors": null,
+   "hole_in_glass_mm": null,
+   "cutout_holes_mm": [],
+   "cutout_radii_mm": [],
+   "features": [],
+   "kit": {
+    "form": "corner",
+    "limits": {
+     "height_max_mm": null,
+     "width_max_mm": null,
+     "sides": null
+    },
+    "configurations": [
+     {
+      "form": "corner",
+      "components": [
+       {
+        "name": "Трек",
+        "sku": "E-N-00",
+        "qty": 1,
+        "note": "2700мм",
+        "item_id": null
+       },
+       {
+        "name": "Монтажная пластина",
+        "sku": "E-N-01",
+        "qty": 2,
+        "item_id": null
+       },
+       {
+        "name": "Пластиковый уголок",
+        "sku": "E-N-02",
+        "qty": 1,
+        "item_id": null
+       },
+       {
+        "name": "Направляющая",
+        "sku": "E-N-03",
+        "qty": 1,
+        "item_id": null
+       },
+       {
+        "name": "Ролик(±4мм)",
+        "sku": "E-N-04",
+        "qty": 2,
+        "item_id": null
+       },
+       {
+        "name": "Стопор",
+        "sku": "E-N-05",
+        "qty": 2,
+        "item_id": null
+       },
+       {
+        "name": "Кноб",
+        "sku": "E-N-06",
+        "qty": 1,
+        "item_id": null
+       }
+      ]
+     }
+    ],
+    "formula_notes": [],
+    "kind": "shower",
+    "forms": [
+     "corner"
+    ],
+    "types": [
+     {
+      "id": 2,
+      "match": "similar"
+     },
+     {
+      "id": 3,
+      "match": "similar"
+     },
+     {
+      "id": 12,
+      "match": "similar"
+     }
+    ]
+   },
+   "description": [
+    "Трек - E-N-00 (2700мм), 1шт.",
+    "Монтажная пластина - E-N-01, 2шт.",
+    "Пластиковый уголок - E-N-02, 1шт.",
+    "Направляющая - E-N-03, 1шт.",
+    "Ролик(±4мм) - E-N-04, 2шт.",
+    "Стопор - E-N-05, 2шт.",
+    "Кноб - E-N-06, 1шт.",
+    "Уплотнители, боковой и напольный профиль",
+    "приобретаются отдельно.",
+    "Материал: алюминий",
+    "Цвет: CP",
+    "Толщина стекла: 8, 10мм",
+    "Вес двери: до 60кг",
+    "Уплотнители приобретаются отдельно. PS-15 приобретается",
+    "как альтернатива силиконовой герметизации.",
+    "Высота: не регламентирована",
+    "E-N-00 E-N-01 E-N-02 E-N-03",
+    "E-N-04 E-N-05 E-N-06",
+    "Размеры стёкол даны без учёта уплотнителей и дополнительных профилей"
+   ],
+   "notes": [],
+   "section": "Фурнитура для раздвижных душевых кабин",
+   "pdf_page": 158,
+   "catalog_page": 160,
+   "is_new": false,
+   "price": null,
+   "images": {
+    "photo": "images/photo/A-B-EN-90-p158.jpg",
+    "extra": [
+     {
+      "file": "images/photo/A-B-EN-90-p158-2.jpg",
+      "label": "E-N-03"
+     },
+     {
+      "file": "images/photo/A-B-EN-90-p158-3.jpg",
+      "label": "E-N-04"
+     },
+     {
+      "file": "images/photo/A-B-EN-90-p158-4.jpg",
+      "label": "E-N-01"
+     },
+     {
+      "file": "images/photo/A-B-EN-90-p158-5.jpg",
+      "label": "E-N-06"
+     },
+     {
+      "file": "images/photo/A-B-EN-90-p158-6.jpg",
+      "label": "E-N-02"
+     },
+     {
+      "file": "images/photo/A-B-EN-90-p158-7.jpg",
+      "label": "E-N-05"
+     }
+    ],
+    "drawing": {
+     "svg": "images/drawing/A-B-EN-90-p158.svg",
+     "png": "images/drawing/A-B-EN-90-p158.png"
+    },
+    "cutout": null,
+    "profiles": null
+   },
+   "name_note": null
+  },
+  {
+   "id": "A-S001S-180",
+   "sku": "A-S001S-180",
+   "side": null,
+   "name": "Раздвижная душевая, прямая",
+   "shower": true,
+   "group": "shower_kit",
+   "type": "sliding",
+   "mount": null,
+   "angle": null,
+   "glass_mm": [
+    8,
+    8
+   ],
+   "glass_options": [
+    8
+   ],
+   "material": "алюминий",
+   "material_type_id": "aluminium",
+   "finishes": [
+    "CP",
+    "BM"
+   ],
+   "furniture_type_ids": [
+    "black",
+    "chrome"
+   ],
+   "max_door_weight_kg": 60,
+   "rod_shape": null,
+   "rod_size": null,
+   "lengths_mm": [],
+   "sizes": [],
+   "size_table": [],
+   "gap_mm": null,
+   "seal_colors": null,
+   "hole_in_glass_mm": null,
+   "cutout_holes_mm": [],
+   "cutout_radii_mm": [],
+   "features": [],
+   "kit": {
+    "form": "straight",
+    "limits": {
+     "height_max_mm": null,
+     "width_max_mm": 2200,
+     "sides": null
+    },
+    "configurations": [
+     {
+      "form": "line",
+      "components": [
+       {
+        "name": "Трек + крышка",
+        "sku": "S001S-00",
+        "qty": 1,
+        "item_id": null
+       },
+       {
+        "name": "Монтажная пластина",
+        "sku": "S001-01",
+        "qty": 2,
+        "item_id": null
+       },
+       {
+        "name": "Направляющая",
+        "sku": "S001-03",
+        "qty": 1,
+        "item_id": null
+       },
+       {
+        "name": "Ролик (±4мм)",
+        "sku": "S001-04",
+        "qty": 2,
+        "item_id": null
+       },
+       {
+        "name": "Стопор",
+        "sku": "S001-05A",
+        "qty": 2,
+        "item_id": null
+       },
+       {
+        "name": "Кноб",
+        "sku": "LS-227",
+        "qty": 1,
+        "item_id": null
+       },
+       {
+        "name": "Монтажный инструмент",
+        "sku": "S001-08",
+        "qty": 1,
+        "item_id": null
+       }
+      ]
+     }
+    ],
+    "formula_notes": [],
+    "kind": "shower",
+    "forms": [
+     "line"
+    ],
+    "types": [
+     {
+      "id": 6,
+      "match": "similar"
+     },
+     {
+      "id": 10,
+      "match": "similar"
+     },
+     {
+      "id": 22,
+      "match": "similar"
+     }
+    ]
+   },
+   "description": [
+    "Базовая комплектация:",
+    "Трек + крышка - S001S-00, 1шт.",
+    "Монтажная пластина - S001-01, 2шт.",
+    "Направляющая - S001-03, 1шт.",
+    "Ролик (±4мм) - S001-04, 2шт.",
+    "Стопор - S001-05A, 2шт.",
+    "Кноб - LS-227, 1шт.",
+    "Монтажный инструмент - S001-08, 1шт.",
+    "Уплотнители, боковой и напольный",
+    "профиль приобретаются отдельно.",
+    "Материал: алюминий",
+    "Цвет: CP, BM",
+    "Толщина стекла: 8мм",
+    "Вес двери: до 60кг",
+    "Уплотнители приобретаются отдельно. PS-15 приобретается",
+    "как альтернатива силиконовой герметизации.",
+    "Максимальные размеры душевой:",
+    "Ширина - 2200мм",
+    "Высота: не регламентирована",
+    "S-001S-00 S-001-01 S-001-03 S-001-04",
+    "S-001-05A LS-227 S-001-08",
+    "Размеры стёкол даны без учёта уплотнителей и дополнительных профилей"
+   ],
+   "notes": [],
+   "section": "Фурнитура для раздвижных душевых кабин",
+   "pdf_page": 159,
+   "catalog_page": 161,
+   "is_new": false,
+   "price": null,
+   "images": {
+    "photo": "images/photo/A-S001S-180-p159.jpg",
+    "extra": [
+     {
+      "file": "images/photo/A-S001S-180-p159-2.jpg",
+      "label": "LS-227"
+     },
+     {
+      "file": "images/photo/A-S001S-180-p159-3.jpg",
+      "label": "S-001-04"
+     },
+     {
+      "file": "images/photo/A-S001S-180-p159-4.jpg",
+      "label": "S-001-08"
+     },
+     {
+      "file": "images/photo/A-S001S-180-p159-5.jpg",
+      "label": "S-001-01"
+     },
+     {
+      "file": "images/photo/A-S001S-180-p159-6.jpg",
+      "label": "S-001-03"
+     },
+     {
+      "file": "images/photo/A-S001S-180-p159-7.jpg",
+      "label": "S-001-05A"
+     }
+    ],
+    "drawing": {
+     "svg": "images/drawing/A-S001S-180-p159.svg",
+     "png": "images/drawing/A-S001S-180-p159.png"
+    },
+    "cutout": null,
+    "profiles": null
+   },
+   "name_note": null
+  },
+  {
+   "id": "A-S001S-90",
+   "sku": "A-S001S-90",
+   "side": null,
+   "name": "Раздвижная душевая, угловая",
+   "shower": true,
+   "group": "shower_kit",
+   "type": "sliding",
+   "mount": null,
+   "angle": null,
+   "glass_mm": [
+    8,
+    8
+   ],
+   "glass_options": [
+    8
+   ],
+   "material": "алюминий",
+   "material_type_id": "aluminium",
+   "finishes": [
+    "CP",
+    "BM"
+   ],
+   "furniture_type_ids": [
+    "black",
+    "chrome"
+   ],
+   "max_door_weight_kg": 60,
+   "rod_shape": null,
+   "rod_size": null,
+   "lengths_mm": [],
+   "sizes": [],
+   "size_table": [],
+   "gap_mm": null,
+   "seal_colors": null,
+   "hole_in_glass_mm": null,
+   "cutout_holes_mm": [],
+   "cutout_radii_mm": [],
+   "features": [],
+   "kit": {
+    "form": "corner",
+    "limits": {
+     "height_max_mm": null,
+     "width_max_mm": 2200,
+     "sides": null
+    },
+    "configurations": [
+     {
+      "form": "corner",
+      "components": [
+       {
+        "name": "Монтажная пластина",
+        "sku": "S001-01",
+        "qty": 2,
+        "item_id": null
+       },
+       {
+        "name": "Направляющая",
+        "sku": "S001-03",
+        "qty": 1,
+        "item_id": null
+       },
+       {
+        "name": "Ролик (±4мм)",
+        "sku": "S001-04",
+        "qty": 2,
+        "item_id": null
+       },
+       {
+        "name": "Стопор",
+        "sku": "S001-05A",
+        "qty": 2,
+        "item_id": null
+       },
+       {
+        "name": "Кноб",
+        "sku": "LS-227",
+        "qty": 1,
+        "item_id": null
+       },
+       {
+        "name": "Монтажный инструмент",
+        "sku": "S001-08",
+        "qty": 1,
+        "item_id": null
+       }
+      ]
+     }
+    ],
+    "formula_notes": [],
+    "kind": "shower",
+    "forms": [
+     "corner"
+    ],
+    "types": [
+     {
+      "id": 17,
+      "match": "similar"
+     }
+    ]
+   },
+   "description": [
+    "Базовая комплектация:",
+    "Монтажная пластина - S001-01, 2шт.",
+    "Направляющая - S001-03, 1шт.",
+    "Ролик (±4мм) - S001-04, 2шт.",
+    "Стопор - S001-05A, 2шт.",
+    "Кноб - LS-227, 1шт.",
+    "Монтажный инструмент - S001-08, 1шт.",
+    "Материал: алюминий",
+    "Цвет: CP, BM",
+    "Толщина стекла: 8мм",
+    "Вес двери: до 60кг.",
+    "Трек с крышкой (S-001S-00), уголок (S-001S-02), уплотнители,",
+    "боковой и напольный профиль приобретаются отдельно .",
+    "PS-15 приобретается как альтернатива силиконовой",
+    "герметизации.",
+    "Максимальные размеры душевой:",
+    "Ширина одной стороны - 2200мм",
+    "Высота: не регламентирована",
+    "S-001-04 S-001-01 S-001-03 S-001S-00",
+    "S-001-05A LS-227 S-001-08 S-001S-02",
+    "Размеры стёкол даны без учёта уплотнителей и дополнительных профилей"
+   ],
+   "notes": [],
+   "section": "Фурнитура для раздвижных душевых кабин",
+   "pdf_page": 160,
+   "catalog_page": 162,
+   "is_new": false,
+   "price": null,
+   "images": {
+    "photo": "images/photo/A-S001S-90-p160.jpg",
+    "extra": [
+     {
+      "file": "images/photo/A-S001S-90-p160-2.jpg",
+      "label": "LS-227"
+     },
+     {
+      "file": "images/photo/A-S001S-90-p160-3.jpg",
+      "label": "S-001-04"
+     },
+     {
+      "file": "images/photo/A-S001S-90-p160-4.jpg",
+      "label": "S-001-01"
+     },
+     {
+      "file": "images/photo/A-S001S-90-p160-5.jpg",
+      "label": "S-001-03"
+     },
+     {
+      "file": "images/photo/A-S001S-90-p160-6.jpg",
+      "label": "S-001-05A"
+     },
+     {
+      "file": "images/photo/A-S001S-90-p160-7.jpg",
+      "label": "S-001S-02"
+     },
+     {
+      "file": "images/photo/A-S001S-90-p160-8.jpg",
+      "label": "S-001-08"
+     }
+    ],
+    "drawing": {
+     "svg": "images/drawing/A-S001S-90-p160.svg",
+     "png": "images/drawing/A-S001S-90-p160.png"
+    },
+    "cutout": null,
+    "profiles": null
+   },
+   "name_note": null
+  },
+  {
+   "id": "A-SF180-A1",
+   "sku": "A-SF180-A1",
+   "side": null,
+   "name": "Распашная душевая с подъёмом",
+   "shower": true,
+   "group": "shower_kit",
+   "type": "swing",
+   "mount": null,
+   "angle": null,
+   "glass_mm": [
+    5,
+    5
+   ],
+   "glass_options": [],
+   "material": null,
+   "material_type_id": null,
+   "finishes": [
+    "PSS"
+   ],
+   "furniture_type_ids": [
+    "chrome"
+   ],
+   "max_door_weight_kg": 28,
+   "rod_shape": null,
+   "rod_size": null,
+   "lengths_mm": [],
+   "sizes": [],
+   "size_table": [],
+   "gap_mm": null,
+   "seal_colors": null,
+   "hole_in_glass_mm": null,
+   "cutout_holes_mm": [],
+   "cutout_radii_mm": [],
+   "features": [
+    "с подъёмом"
+   ],
+   "kit": {
+    "form": "swing",
+    "limits": {
+     "height_max_mm": 2100,
+     "width_max_mm": null,
+     "sides": null,
+     "door_width_max_mm": 700,
+     "door_height_max_mm": 2000
+    },
+    "configurations": [
+     {
+      "form": "door",
+      "components": [
+       {
+        "name": "Поворотное основание, с подъёмом и фиксацией на 90°",
+        "sku": null,
+        "qty": 1,
+        "item_id": null
+       },
+       {
+        "name": "Профиль для крепления на стену",
+        "sku": null,
+        "qty": 1,
+        "item_id": null
+       },
+       {
+        "name": "Уплотнитель PS-31B на вертикальную часть стекла",
+        "sku": null,
+        "qty": 1,
+        "item_id": null
+       },
+       {
+        "name": "Уплотнитель PS-44 на нижнюю часть стекла",
+        "sku": null,
+        "qty": 1,
+        "item_id": null
+       },
+       {
+        "name": "Дюбель в стену 8x36 для поворотного основания",
+        "sku": null,
+        "qty": 5,
+        "item_id": null
+       },
+       {
+        "name": "Саморез со сверлом 3x13",
+        "sku": null,
+        "qty": 4,
+        "item_id": null
+       },
+       {
+        "name": "Пластиковые основы для декоративных крышек",
+        "sku": null,
+        "qty": 4,
+        "item_id": null
+       },
+       {
+        "name": "Декоративные крышки на пластиковые основы для саморезов",
+        "sku": null,
+        "qty": 4,
+        "item_id": null
+       },
+       {
+        "name": "Шестигранный ключ",
+        "sku": null,
+        "qty": 1,
+        "item_id": null
+       }
+      ]
+     }
+    ],
+    "formula_notes": [
+     "При необходимости уменьшения высоты душевой, высота стекла"
+    ],
+    "kind": "shower",
+    "forms": [
+     "door"
+    ],
+    "types": [
+     {
+      "id": 7,
+      "match": "similar"
+     },
+     {
+      "id": 15,
+      "match": "same"
+     }
+    ]
+   },
+   "description": [
+    "Комплект душевой состоит из:",
+    "- Поворотное основание, с подъёмом и фиксацией на 90°, 1шт",
+    "- Профиль для крепления на стену, 1 шт.",
+    "- Уплотнитель PS-31B на вертикальную часть стекла, 1шт.",
+    "- Уплотнитель PS-44 на нижнюю часть стекла, 1шт.",
+    "- Дюбель в стену 8x36 для поворотного основания, 5шт.",
+    "- Саморез со сверлом 3x13, 4шт.",
+    "- Пластиковые основы для декоративных крышек, 4шт.",
+    "- Декоративные крышки на пластиковые основы для саморезов, 4шт.",
+    "- Шестигранный ключ, 1шт.",
+    "Технические характеристики:",
+    "Цвет: PSS",
+    "Максимальные размеры душевой кабины:",
+    "Максимальная ширина двери: 700mm",
+    "Максимальная высота двери: 2000mm.",
+    "Максимальная вес двери: 28кг.",
+    "Высота: 2100мм.",
+    "Толщина стекла 5мм.",
+    "При необходимости уменьшения высоты душевой, высота стекла",
+    "уменьшается на ту же величину, что и сама душевая."
+   ],
+   "notes": [],
+   "section": "Фурнитура для распашных душевых кабин",
+   "pdf_page": 161,
+   "catalog_page": 163,
+   "is_new": false,
+   "price": null,
+   "images": {
+    "photo": "images/photo/A-SF180-A1-p161.jpg",
+    "extra": [
+     {
+      "file": "images/photo/A-SF180-A1-p161-2.jpg",
+      "label": null
+     },
+     {
+      "file": "images/photo/A-SF180-A1-p161-3.jpg",
+      "label": null
+     }
+    ],
+    "drawing": {
+     "svg": "images/drawing/A-SF180-A1-p161.svg",
+     "png": "images/drawing/A-SF180-A1-p161.png"
+    },
+    "cutout": null,
+    "profiles": null
+   },
+   "name_note": null
+  },
+  {
+   "id": "A-S012S-W2G",
+   "sku": "A-S012S W2G",
+   "side": null,
+   "name": "Распашная душевая с подъёмом",
+   "shower": true,
+   "group": "shower_kit",
+   "type": "swing",
+   "mount": null,
+   "angle": null,
+   "glass_mm": [
+    8,
+    8
+   ],
+   "glass_options": [
+    8
+   ],
+   "material": null,
+   "material_type_id": null,
+   "finishes": [
+    "PSS",
+    "BM"
+   ],
+   "furniture_type_ids": [
+    "black",
+    "chrome"
+   ],
+   "max_door_weight_kg": 35,
+   "rod_shape": null,
+   "rod_size": null,
+   "lengths_mm": [],
+   "sizes": [],
+   "size_table": [],
+   "gap_mm": null,
+   "seal_colors": null,
+   "hole_in_glass_mm": null,
+   "cutout_holes_mm": [],
+   "cutout_radii_mm": [],
+   "features": [
+    "с подъёмом"
+   ],
+   "kit": {
+    "form": "swing",
+    "limits": {
+     "height_max_mm": 2200,
+     "width_max_mm": null,
+     "sides": null,
+     "door_width_max_mm": 700,
+     "door_height_max_mm": 2170
+    },
+    "configurations": [
+     {
+      "form": "door",
+      "components": [
+       {
+        "name": "Поворотное основание, с подъёмом и фиксацией на 90°",
+        "sku": null,
+        "qty": 1,
+        "item_id": null
+       },
+       {
+        "name": "Профиль для крепления на стену",
+        "sku": null,
+        "qty": 1,
+        "item_id": null
+       },
+       {
+        "name": "Сверло HSS 5мм",
+        "sku": null,
+        "qty": 1,
+        "item_id": null
+       },
+       {
+        "name": "Дюбель в стену 5x26 для основания",
+        "sku": null,
+        "qty": 4,
+        "item_id": null
+       },
+       {
+        "name": "Саморез 11,5x4",
+        "sku": null,
+        "qty": 4,
+        "item_id": null
+       },
+       {
+        "name": "Саморез 40x4",
+        "sku": null,
+        "qty": 4,
+        "item_id": null
+       },
+       {
+        "name": "Стальные основы под саморезы для декоративных крышек",
+        "sku": null,
+        "qty": 4,
+        "item_id": null
+       },
+       {
+        "name": "Декоративные крышки на стальные основы",
+        "sku": null,
+        "qty": 4,
+        "item_id": null
+       },
+       {
+        "name": "Шестигранный ключ 2,5",
+        "sku": null,
+        "qty": 1,
+        "item_id": null
+       },
+       {
+        "name": "Шестигранный ключ 2,5",
+        "sku": null,
+        "qty": 1,
+        "item_id": null
+       }
+      ]
+     }
+    ],
+    "formula_notes": [
+     "При необходимости уменьшения высоты душевой, высота стекла"
+    ],
+    "kind": "shower",
+    "forms": [
+     "door"
+    ],
+    "types": [
+     {
+      "id": 7,
+      "match": "similar"
+     },
+     {
+      "id": 12,
+      "match": "similar"
+     },
+     {
+      "id": 15,
+      "match": "same"
+     },
+     {
+      "id": 17,
+      "match": "similar"
+     }
+    ]
+   },
+   "description": [
+    "Комплект душевой состоит из:",
+    "- Поворотное основание, с подъёмом и фиксацией на 90°, 1шт",
+    "- Профиль для крепления на стену, 1 шт.",
+    "- Сверло HSS 5мм, 1шт.",
+    "- Дюбель в стену 5x26 для основания, 4шт.",
+    "- Саморез 11,5x4, 4шт.",
+    "- Саморез 40x4, 4шт.",
+    "- Заклёпки 3,7x6, 4шт. Являются альтернативой саморезам.",
+    "- Стальные основы под саморезы для декоративных крышек, 4шт.",
+    "- Декоративные крышки на стальные основы, 4шт.",
+    "- Шестигранный ключ 2,5, 1шт.",
+    "- Шестигранный ключ 2,5, 1шт.",
+    "Технические характеристики:",
+    "Цвет: PSS, BM",
+    "Максимальные размеры душевой кабины:",
+    "Максимальная ширина двери: 700mm",
+    "Максимальная высота двери: 2170mm.",
+    "Максимальная вес двери: 35кг.",
+    "Высота: 2200мм.",
+    "Толщина стекла 8мм.",
+    "При необходимости уменьшения высоты душевой, высота стекла",
+    "уменьшается на ту же величину, что и сама душевая."
+   ],
+   "notes": [],
+   "section": "Фурнитура для распашных душевых кабин",
+   "pdf_page": 162,
+   "catalog_page": 164,
+   "is_new": true,
+   "price": null,
+   "images": {
+    "photo": "images/photo/A-S012S-W2G-p162.jpg",
+    "extra": [
+     {
+      "file": "images/photo/A-S012S-W2G-p162-2.jpg",
+      "label": null
+     }
+    ],
+    "drawing": {
+     "png": "images/drawing/A-S012S-W2G-p162.png"
+    },
+    "cutout": null,
+    "profiles": null
+   },
+   "name_note": null
+  },
+  {
+   "id": "A-S012S-G2G",
+   "sku": "A-S012S G2G",
+   "side": null,
+   "name": "Распашная душевая с подъёмом",
+   "shower": true,
+   "group": "shower_kit",
+   "type": "swing",
+   "mount": null,
+   "angle": null,
+   "glass_mm": [
+    8,
+    8
+   ],
+   "glass_options": [
+    8
+   ],
+   "material": null,
+   "material_type_id": null,
+   "finishes": [
+    "PSS"
+   ],
+   "furniture_type_ids": [
+    "chrome"
+   ],
+   "max_door_weight_kg": 35,
+   "rod_shape": null,
+   "rod_size": null,
+   "lengths_mm": [],
+   "sizes": [],
+   "size_table": [],
+   "gap_mm": null,
+   "seal_colors": null,
+   "hole_in_glass_mm": null,
+   "cutout_holes_mm": [],
+   "cutout_radii_mm": [],
+   "features": [
+    "с подъёмом"
+   ],
+   "kit": {
+    "form": "swing",
+    "limits": {
+     "height_max_mm": 2200,
+     "width_max_mm": null,
+     "sides": null,
+     "door_width_max_mm": 700,
+     "door_height_max_mm": 2170
+    },
+    "configurations": [
+     {
+      "form": "door",
+      "components": [
+       {
+        "name": "Поворотное основание, с подъёмом и фиксацией на 90°",
+        "sku": null,
+        "qty": 1,
+        "item_id": null
+       },
+       {
+        "name": "Профиль для крепления на стену",
+        "sku": null,
+        "qty": 1,
+        "item_id": null
+       },
+       {
+        "name": "Профиль для крепления промежуточного стекла",
+        "sku": null,
+        "qty": 1,
+        "item_id": null
+       },
+       {
+        "name": "Сверло HSS 5мм",
+        "sku": null,
+        "qty": 1,
+        "item_id": null
+       },
+       {
+        "name": "Дюбель в стену 5x26 для основания",
+        "sku": null,
+        "qty": 4,
+        "item_id": null
+       },
+       {
+        "name": "Саморез 11,5x4",
+        "sku": null,
+        "qty": 4,
+        "item_id": null
+       },
+       {
+        "name": "Саморез 40x4",
+        "sku": null,
+        "qty": 4,
+        "item_id": null
+       },
+       {
+        "name": "Стальные основы под саморезы для декоративных крышек",
+        "sku": null,
+        "qty": 4,
+        "item_id": null
+       },
+       {
+        "name": "Декоративные крышки на стальные основы",
+        "sku": null,
+        "qty": 4,
+        "item_id": null
+       },
+       {
+        "name": "Шестигранный ключ 4",
+        "sku": null,
+        "qty": 1,
+        "item_id": null
+       },
+       {
+        "name": "Шестигранный ключ 2.5",
+        "sku": null,
+        "qty": 1,
+        "item_id": null
+       }
+      ]
+     }
+    ],
+    "formula_notes": [
+     "При необходимости уменьшения высоты душевой, высота стекла"
+    ],
+    "kind": "shower",
+    "forms": [
+     "door"
+    ],
+    "types": [
+     {
+      "id": 19,
+      "match": "similar"
+     },
+     {
+      "id": 21,
+      "match": "similar"
+     }
+    ]
+   },
+   "description": [
+    "Комплект душевой состоит из:",
+    "- Поворотное основание, с подъёмом и фиксацией на 90°, 1шт",
+    "- Профиль для крепления на стену, 1 шт.",
+    "- Профиль для крепления промежуточного стекла, 1 шт.",
+    "- Сверло HSS 5мм, 1шт.",
+    "- Дюбель в стену 5x26 для основания, 4шт.",
+    "- Саморез 11,5x4, 4шт.",
+    "- Саморез 40x4, 4шт.",
+    "- Заклёпки 3,7x6, 4шт. Являются альтернативой саморезам.",
+    "- Стальные основы под саморезы для декоративных крышек, 4шт.",
+    "- Декоративные крышки на стальные основы, 4шт.",
+    "- Шестигранный ключ 4, 1шт.",
+    "- Шестигранный ключ 2.5, 1шт.",
+    "Технические характеристики:",
+    "Цвет: PSS",
+    "Максимальные размеры душевой кабины:",
+    "Максимальная ширина двери: 700mm",
+    "Максимальная высота двери: 2170mm.",
+    "Максимальная вес двери: 35кг.",
+    "Высота: 2200мм.",
+    "Толщина стекла 8мм.",
+    "При необходимости уменьшения высоты душевой, высота стекла",
+    "уменьшается на ту же величину, что и сама душевая."
+   ],
+   "notes": [],
+   "section": "Фурнитура для распашных душевых кабин",
+   "pdf_page": 163,
+   "catalog_page": 165,
+   "is_new": true,
+   "price": null,
+   "images": {
+    "photo": "images/photo/A-S012S-G2G-p163.jpg",
+    "extra": [
+     {
+      "file": "images/photo/A-S012S-G2G-p163-2.jpg",
+      "label": null
+     }
+    ],
+    "drawing": {
+     "png": "images/drawing/A-S012S-G2G-p163.png"
+    },
+    "cutout": null,
+    "profiles": null
+   },
+   "name_note": null
+  },
+  {
+   "id": "A-B-S-1",
+   "sku": "A-B-S-1",
+   "side": null,
+   "name": "Раздвижная душевая, угловая и прямая",
+   "shower": true,
+   "group": "shower_kit",
+   "type": "sliding",
+   "mount": null,
+   "angle": null,
+   "glass_mm": [
+    8,
+    10
+   ],
+   "glass_options": [
+    8,
+    10
+   ],
+   "material": "нержавеющая сталь",
+   "material_type_id": "stainless",
+   "finishes": [
+    "PSS"
+   ],
+   "furniture_type_ids": [
+    "chrome"
+   ],
+   "max_door_weight_kg": 60,
+   "rod_shape": null,
+   "rod_size": null,
+   "lengths_mm": [],
+   "sizes": [],
+   "size_table": [],
+   "gap_mm": null,
+   "seal_colors": null,
+   "hole_in_glass_mm": null,
+   "cutout_holes_mm": [],
+   "cutout_radii_mm": [],
+   "features": [],
+   "kit": {
+    "form": "both",
+    "limits": {
+     "height_max_mm": 2200,
+     "width_max_mm": 2000,
+     "sides": "1100x1100"
+    },
+    "configurations": [
+     {
+      "form": "corner",
+      "components": [
+       {
+        "name": "Ролик",
+        "sku": "A-B-S-002-1",
+        "qty": 4,
+        "item_id": "A-B-S-002-1"
+       },
+       {
+        "name": "Крепёж к трубе",
+        "sku": "A-B-S-002-2",
+        "qty": 4,
+        "item_id": "A-B-S-002-2"
+       },
+       {
+        "name": "Уголок",
+        "sku": "A-B-ST-4204",
+        "qty": 1,
+        "item_id": "A-B-ST-4204"
+       },
+       {
+        "name": "Крепёж к стене",
+        "sku": "A-B-ST-4206",
+        "qty": 2,
+        "item_id": "A-B-ST-4206"
+       },
+       {
+        "name": "Стопор",
+        "sku": "A-B-LS-216",
+        "qty": 4,
+        "item_id": "A-B-LS-216"
+       },
+       {
+        "name": "Направляющая",
+        "sku": "A-B-LS-220",
+        "qty": 2,
+        "item_id": "A-B-LS-220"
+       },
+       {
+        "name": "Кноб",
+        "sku": "A-SF-04S",
+        "qty": 2,
+        "item_id": "A-SF-04S"
+       },
+       {
+        "name": "Труба",
+        "sku": "A-B-ST-4200-1",
+        "qty": 1,
+        "item_id": "A-B-ST-4200-1"
+       },
+       {
+        "name": "Пруток",
+        "sku": "A-B-LS-233(1,2)",
+        "qty": 2,
+        "item_id": "A-B-LS-233"
+       },
+       {
+        "name": "Уплотнитель",
+        "sku": "A-PS-13G",
+        "qty": 2,
+        "item_id": "A-PS-13G"
+       },
+       {
+        "name": "Уплотнитель",
+        "sku": "A-PS-10M",
+        "qty": 1,
+        "item_id": "A-PS-10M"
+       }
+      ]
+     },
+     {
+      "form": "line",
+      "components": [
+       {
+        "name": "Ролик",
+        "sku": "A-B-S-002-1",
+        "qty": 2,
+        "item_id": "A-B-S-002-1"
+       },
+       {
+        "name": "Крепёж к трубе",
+        "sku": "A-B-S-002-2",
+        "qty": 2,
+        "item_id": "A-B-S-002-2"
+       },
+       {
+        "name": "Крепёж к стене",
+        "sku": "A-B-ST-4206",
+        "qty": 2,
+        "item_id": "A-B-ST-4206"
+       },
+       {
+        "name": "Стопор",
+        "sku": "A-B-LS-216",
+        "qty": 2,
+        "item_id": "A-B-LS-216"
+       },
+       {
+        "name": "Направляющая",
+        "sku": "A-B-LS-220",
+        "qty": 1,
+        "item_id": "A-B-LS-220"
+       },
+       {
+        "name": "Кноб",
+        "sku": "A-SF-04S",
+        "qty": 1,
+        "item_id": "A-SF-04S"
+       },
+       {
+        "name": "Труба",
+        "sku": "A-B-ST-4200-1",
+        "qty": 1,
+        "item_id": "A-B-ST-4200-1"
+       },
+       {
+        "name": "Пруток",
+        "sku": "A-B-LS-233(2,2)",
+        "qty": 1,
+        "item_id": "A-B-LS-233"
+       },
+       {
+        "name": "Уплотнитель",
+        "sku": "A-PS-13G",
+        "qty": 1,
+        "item_id": "A-PS-13G"
+       },
+       {
+        "name": "Уплотнитель",
+        "sku": "A-PS-40M",
+        "qty": 1,
+        "item_id": "A-PS-40M"
+       },
+       {
+        "name": "Профиль",
+        "sku": "A-6915",
+        "qty": 1,
+        "item_id": "A-6915"
+       }
+      ]
+     }
+    ],
+    "formula_notes": [
+     "* - 8мм - при установке профиля A-M-100",
+     "- 5мм - при установке крепёжных элементов",
+     "** - 8мм - при установке уплотнителя A-PS-8",
+     "- 32мм - при установке уплотнителя A-PS-40M+A-6915",
+     "При использовании крепежей типа A-H 722 высота",
+     "двери со стороны пола уменьшается на 5мм"
+    ],
+    "kind": "shower",
+    "forms": [
+     "corner",
+     "line"
+    ],
+    "types": [
+     {
+      "id": 6,
+      "match": "similar"
+     },
+     {
+      "id": 10,
+      "match": "similar"
+     },
+     {
+      "id": 17,
+      "match": "similar"
+     },
+     {
+      "id": 22,
+      "match": "similar"
+     }
+    ]
+   },
+   "description": [
+    "Душевая:",
+    "Угловая: Прямая:",
+    "Ролик - A-B-S-002-1, 4шт. - A-B-S-002-1, 2шт.",
+    "Крепёж к трубе - A-B-S-002-2, 4шт. - A-B-S-002-2, 2шт.",
+    "Уголок - A-B-ST-4204, 1шт.",
+    "Крепёж к стене - A-B-ST-4206, 2шт. - A-B-ST-4206, 2шт.",
+    "Стопор - A-B-LS-216, 4шт. - A-B-LS-216, 2шт.",
+    "Направляющая - A-B-LS-220, 2шт. - A-B-LS-220, 1шт.",
+    "Кноб - A-SF-04S, 2шт. - A-SF-04S, 1шт.",
+    "Труба - A-B-ST-4200-1, 1шт. - A-B-ST-4200-1, 1шт.",
+    "Пруток - A-B-LS-233(1,2), 2шт. - A-B-LS-233(2,2), 1шт.",
+    "Уплотнитель - A-PS-13G, 2шт. - A-PS-13G, 1шт.",
+    "Уплотнитель - A-PS-10M, 1шт. - A-PS-40M, 1шт.",
+    "Профиль - A-6915, 1шт.",
+    "Материал: нержавеющая сталь",
+    "Цвет: PSS",
+    "Толщина стекла: 8...10мм",
+    "Вес двери: до 60кг",
+    "Профиль стена-стекло, напольный профиль с",
+    "профилем-заглушкой или коннекторы приобретаются",
+    "отдельно.",
+    "Размеры даны с учётом напольного профиля A-S-120.",
+    "Максимальные размеры душевой:",
+    "Высота - 2200мм",
+    "Ширина:",
+    "Угловая - 1100 x 1100мм",
+    "Прямая - 2000мм",
+    "A-B-S-002-1 A-B-S-002-2 A-B-ST-4204 A-B-ST-4206",
+    "A-B-LS-216 A-B-LS-220 A-SF-04S A-B-ST-4200-1 A-B-LS-233",
+    "Расчёты даны для душевой 180°",
+    "* - 8мм - при установке профиля A-M-100",
+    "- 5мм - при установке крепёжных элементов",
+    "** - 8мм - при установке уплотнителя A-PS-8",
+    "- 32мм - при установке уплотнителя A-PS-40M+A-6915",
+    "При использовании крепежей типа A-H 722 высота",
+    "двери со стороны пола уменьшается на 5мм"
+   ],
+   "notes": [],
+   "section": "Фурнитура для раздвижных душевых кабин",
+   "pdf_page": 164,
+   "catalog_page": 166,
+   "is_new": false,
+   "price": null,
+   "images": {
+    "photo": "images/photo/A-B-S-1-p164.jpg",
+    "extra": [
+     {
+      "file": "images/photo/A-B-S-1-p164-2.jpg",
+      "label": "A-B-LS-233"
+     },
+     {
+      "file": "images/photo/A-B-S-1-p164-3.jpg",
+      "label": "A-B-ST-4200-1"
+     },
+     {
+      "file": "images/photo/A-B-S-1-p164-4.jpg",
+      "label": "A-B-ST-4204"
+     },
+     {
+      "file": "images/photo/A-B-S-1-p164-5.jpg",
+      "label": "A-B-LS-220"
+     },
+     {
+      "file": "images/photo/A-B-S-1-p164-6.jpg",
+      "label": "A-SF-04S"
+     },
+     {
+      "file": "images/photo/A-B-S-1-p164-7.jpg",
+      "label": "A-B-S-002-1"
+     },
+     {
+      "file": "images/photo/A-B-S-1-p164-8.jpg",
+      "label": "A-B-ST-4206"
+     },
+     {
+      "file": "images/photo/A-B-S-1-p164-9.jpg",
+      "label": "A-B-LS-216"
+     },
+     {
+      "file": "images/photo/A-B-S-1-p164-10.jpg",
+      "label": "A-B-S-002-2"
+     }
+    ],
+    "drawing": {
+     "svg": "images/drawing/A-B-S-1-p164.svg",
+     "png": "images/drawing/A-B-S-1-p164.png"
+    },
+    "cutout": null,
+    "profiles": null
+   },
+   "name_note": null
+  },
+  {
+   "id": "A-B-S-2-p165",
+   "sku": "A-B-S-2",
+   "side": null,
+   "name": "Раздвижная душевая, угловая и прямая",
+   "shower": true,
+   "group": "shower_kit",
+   "type": "sliding",
+   "mount": null,
+   "angle": null,
+   "glass_mm": [
+    8,
+    10
+   ],
+   "glass_options": [
+    8,
+    10
+   ],
+   "material": "нержавеющая сталь",
+   "material_type_id": "stainless",
+   "finishes": [
+    "PSS"
+   ],
+   "furniture_type_ids": [
+    "chrome"
+   ],
+   "max_door_weight_kg": 60,
+   "rod_shape": null,
+   "rod_size": null,
+   "lengths_mm": [],
+   "sizes": [],
+   "size_table": [],
+   "gap_mm": null,
+   "seal_colors": null,
+   "hole_in_glass_mm": null,
+   "cutout_holes_mm": [],
+   "cutout_radii_mm": [],
+   "features": [],
+   "kit": {
+    "form": "both",
+    "limits": {
+     "height_max_mm": 2200,
+     "width_max_mm": 2000,
+     "sides": "1100x1100"
+    },
+    "configurations": [
+     {
+      "form": "corner",
+      "components": [
+       {
+        "name": "Ролик",
+        "sku": "A-B-S-002-1",
+        "qty": 4,
+        "item_id": "A-B-S-002-1"
+       },
+       {
+        "name": "Крепёж к трубе",
+        "sku": "A-B-S-002-2",
+        "qty": 4,
+        "item_id": "A-B-S-002-2"
+       },
+       {
+        "name": "Ролик под трубу",
+        "sku": "A-B-S-002-3",
+        "qty": 4,
+        "item_id": "A-B-S-002-3"
+       },
+       {
+        "name": "Уголок",
+        "sku": "A-B-ST-4204",
+        "qty": 1,
+        "item_id": "A-B-ST-4204"
+       },
+       {
+        "name": "Крепёж к стене",
+        "sku": "A-B-ST-4206",
+        "qty": 2,
+        "item_id": "A-B-ST-4206"
+       },
+       {
+        "name": "Стопор",
+        "sku": "A-B-LS-217",
+        "qty": 4,
+        "item_id": "A-B-LS-217"
+       },
+       {
+        "name": "Направляющая",
+        "sku": "A-B-LS-220",
+        "qty": 2,
+        "item_id": "A-B-LS-220"
+       },
+       {
+        "name": "Кноб",
+        "sku": "A-SF-04S",
+        "qty": 2,
+        "item_id": "A-SF-04S"
+       },
+       {
+        "name": "Труба",
+        "sku": "A-B-ST-4200-1",
+        "qty": 1,
+        "item_id": "A-B-ST-4200-1"
+       },
+       {
+        "name": "Уплотнитель",
+        "sku": "A-PS-13G",
+        "qty": 2,
+        "item_id": "A-PS-13G"
+       },
+       {
+        "name": "Уплотнитель",
+        "sku": "A-PS-10M",
+        "qty": 1,
+        "item_id": "A-PS-10M"
+       }
+      ]
+     },
+     {
+      "form": "line",
+      "components": [
+       {
+        "name": "Ролик",
+        "sku": "A-B-S-002-1",
+        "qty": 2,
+        "item_id": "A-B-S-002-1"
+       },
+       {
+        "name": "Крепёж к трубе",
+        "sku": "A-B-S-002-2",
+        "qty": 2,
+        "item_id": "A-B-S-002-2"
+       },
+       {
+        "name": "Ролик под трубу",
+        "sku": "A-B-S-002-3",
+        "qty": 2,
+        "item_id": "A-B-S-002-3"
+       },
+       {
+        "name": "Крепёж к стене",
+        "sku": "A-B-ST-4206",
+        "qty": 2,
+        "item_id": "A-B-ST-4206"
+       },
+       {
+        "name": "Стопор",
+        "sku": "A-B-LS-217",
+        "qty": 2,
+        "item_id": "A-B-LS-217"
+       },
+       {
+        "name": "Направляющая",
+        "sku": "A-B-LS-220",
+        "qty": 1,
+        "item_id": "A-B-LS-220"
+       },
+       {
+        "name": "Кноб",
+        "sku": "A-SF-04S",
+        "qty": 1,
+        "item_id": "A-SF-04S"
+       },
+       {
+        "name": "Труба",
+        "sku": "A-B-ST-4200-1",
+        "qty": 1,
+        "item_id": "A-B-ST-4200-1"
+       },
+       {
+        "name": "Уплотнитель",
+        "sku": "A-PS-13G",
+        "qty": 1,
+        "item_id": "A-PS-13G"
+       },
+       {
+        "name": "Уплотнитель",
+        "sku": "A-PS-40M",
+        "qty": 1,
+        "item_id": "A-PS-40M"
+       },
+       {
+        "name": "Профиль",
+        "sku": "A-6915",
+        "qty": 1,
+        "item_id": "A-6915"
+       }
+      ]
+     }
+    ],
+    "formula_notes": [
+     "* - 8мм - при установке профиля A-M-100",
+     "- 5мм - при установке крепёжных элементов",
+     "** - 8мм - при установке уплотнителя A-PS-8",
+     "- 34мм - при установке уплотнителя A-PS-40M+A-6915",
+     "При использовании крепежей типа A-H 722 высота",
+     "двери со стороны пола уменьшается на 5мм"
+    ],
+    "kind": "shower",
+    "forms": [
+     "corner",
+     "line"
+    ],
+    "types": [
+     {
+      "id": 6,
+      "match": "similar"
+     },
+     {
+      "id": 10,
+      "match": "similar"
+     },
+     {
+      "id": 17,
+      "match": "similar"
+     },
+     {
+      "id": 22,
+      "match": "similar"
+     }
+    ]
+   },
+   "description": [
+    "Душевая:",
+    "Угловая: Прямая:",
+    "Ролик - A-B-S-002-1, 4шт. - A-B-S-002-1, 2шт.",
+    "Крепёж к трубе - A-B-S-002-2, 4шт. - A-B-S-002-2, 2шт.",
+    "Ролик под трубу - A-B-S-002-3, 4шт. - A-B-S-002-3, 2шт.",
+    "Уголок - A-B-ST-4204, 1шт.",
+    "Крепёж к стене - A-B-ST-4206, 2шт. - A-B-ST-4206, 2шт.",
+    "Стопор - A-B-LS-217, 4шт. - A-B-LS-217, 2шт.",
+    "Направляющая - A-B-LS-220, 2шт. - A-B-LS-220, 1шт.",
+    "Кноб - A-SF-04S, 2шт. - A-SF-04S, 1шт.",
+    "Труба - A-B-ST-4200-1, 1шт. - A-B-ST-4200-1, 1шт.",
+    "Уплотнитель - A-PS-13G, 2шт. - A-PS-13G, 1шт.",
+    "Уплотнитель - A-PS-10M, 1шт. - A-PS-40M, 1шт.",
+    "Профиль - A-6915, 1шт.",
+    "Материал: нержавеющая сталь",
+    "Цвет: PSS",
+    "Толщина стекла: 8...10мм",
+    "Вес двери: до 60кг",
+    "Профиль стена-стекло, напольный профиль с",
+    "профилем-заглушкой или коннекторы приобретаются",
+    "отдельно.",
+    "Размеры даны с учётом напольного профиля A-S-120.",
+    "Максимальные размеры душевой:",
+    "Высота - 2200мм",
+    "Ширина:",
+    "Угловая - 1100 x 1100мм",
+    "Прямая - 2000мм",
+    "A-B-S-002-1 A-B-S-002-2 A-B-S-002-3 A-B-ST-4204",
+    "A-B-ST-4206 A-B-LS-217 A-B-LS-220 A-SF-04S A-B-ST-4200-1",
+    "Расчёты даны для душевой 180°",
+    "* - 8мм - при установке профиля A-M-100",
+    "- 5мм - при установке крепёжных элементов",
+    "** - 8мм - при установке уплотнителя A-PS-8",
+    "- 34мм - при установке уплотнителя A-PS-40M+A-6915",
+    "При использовании крепежей типа A-H 722 высота",
+    "двери со стороны пола уменьшается на 5мм"
+   ],
+   "notes": [],
+   "section": "Фурнитура для раздвижных душевых кабин",
+   "pdf_page": 165,
+   "catalog_page": 167,
+   "is_new": false,
+   "price": null,
+   "images": {
+    "photo": "images/photo/A-B-S-2-p165.jpg",
+    "extra": [
+     {
+      "file": "images/photo/A-B-S-2-p165-2.jpg",
+      "label": "A-B-ST-4200-1"
+     },
+     {
+      "file": "images/photo/A-B-S-2-p165-3.jpg",
+      "label": "A-B-ST-4204"
+     },
+     {
+      "file": "images/photo/A-B-S-2-p165-4.jpg",
+      "label": "A-B-LS-220"
+     },
+     {
+      "file": "images/photo/A-B-S-2-p165-5.jpg",
+      "label": "A-SF-04S"
+     },
+     {
+      "file": "images/photo/A-B-S-2-p165-6.jpg",
+      "label": "A-B-S-002-1"
+     },
+     {
+      "file": "images/photo/A-B-S-2-p165-7.jpg",
+      "label": "A-B-ST-4206"
+     },
+     {
+      "file": "images/photo/A-B-S-2-p165-8.jpg",
+      "label": "A-B-LS-217"
+     },
+     {
+      "file": "images/photo/A-B-S-2-p165-9.jpg",
+      "label": "A-B-S-002-2"
+     },
+     {
+      "file": "images/photo/A-B-S-2-p165-10.jpg",
+      "label": "A-B-S-002-3"
+     }
+    ],
+    "drawing": {
+     "svg": "images/drawing/A-B-S-2-p165.svg",
+     "png": "images/drawing/A-B-S-2-p165.png"
+    },
+    "cutout": null,
+    "profiles": null
+   },
+   "name_note": null
+  },
+  {
+   "id": "A-B-S-2-866A-p166",
+   "sku": "A-B-S-2/866A",
+   "side": null,
+   "name": "Раздвижная душевая, прямая",
+   "shower": true,
+   "group": "shower_kit",
+   "type": "sliding",
+   "mount": null,
+   "angle": null,
+   "glass_mm": [
+    8,
+    10
+   ],
+   "glass_options": [
+    8,
+    10
+   ],
+   "material": "нержавеющая сталь",
+   "material_type_id": "stainless",
+   "finishes": [
+    "PSS"
+   ],
+   "furniture_type_ids": [
+    "chrome"
+   ],
+   "max_door_weight_kg": 60,
+   "rod_shape": null,
+   "rod_size": null,
+   "lengths_mm": [],
+   "sizes": [],
+   "size_table": [],
+   "gap_mm": null,
+   "seal_colors": null,
+   "hole_in_glass_mm": null,
+   "cutout_holes_mm": [],
+   "cutout_radii_mm": [],
+   "features": [
+    "самозакрывание / доводчик"
+   ],
+   "kit": {
+    "form": "straight",
+    "limits": {
+     "height_max_mm": 2200,
+     "width_max_mm": 2000,
+     "sides": null
+    },
+    "configurations": [
+     {
+      "form": "line",
+      "components": [
+       {
+        "name": "Ролик двери",
+        "sku": "A-866A-1",
+        "qty": 2,
+        "item_id": null
+       },
+       {
+        "name": "Крепёж стекла к трубе",
+        "sku": "A-866A-2",
+        "qty": 2,
+        "item_id": null
+       },
+       {
+        "name": "Тяга доводчика",
+        "sku": "A-866A-3",
+        "qty": 2,
+        "item_id": null
+       },
+       {
+        "name": "Доводчик",
+        "sku": "A-866A-4",
+        "qty": 2,
+        "item_id": null
+       },
+       {
+        "name": "Крепёж трубы к стене",
+        "sku": "A-866A-4206",
+        "qty": 2,
+        "item_id": null
+       },
+       {
+        "name": "Стопор",
+        "sku": "A-866A-217",
+        "qty": 2,
+        "item_id": null
+       },
+       {
+        "name": "Направляющая",
+        "sku": "A-866A-220",
+        "qty": 2,
+        "item_id": null
+       },
+       {
+        "name": "Кноб",
+        "sku": "A-866A-04S",
+        "qty": 1,
+        "item_id": null
+       }
+      ]
+     }
+    ],
+    "formula_notes": [],
+    "kind": "shower",
+    "forms": [
+     "line"
+    ],
+    "types": [
+     {
+      "id": 6,
+      "match": "similar"
+     },
+     {
+      "id": 10,
+      "match": "similar"
+     },
+     {
+      "id": 22,
+      "match": "similar"
+     }
+    ]
+   },
+   "description": [
+    "Комплект:",
+    "Ролик двери - A-866A-1, 2шт.",
+    "Крепёж стекла к трубе - A-866A-2, 2шт.",
+    "Тяга доводчика - A-866A-3, 2шт.",
+    "Доводчик - A-866A-4, 2шт.",
+    "Крепёж трубы к стене - A-866A-4206, 2шт.",
+    "Стопор - A-866A-217, 2шт.",
+    "Направляющая - A-866A-220, 2шт.",
+    "Кноб - A-866A-04S, 1шт.",
+    "Материал: нержавеющая сталь",
+    "Цвет: PSS",
+    "Толщина стекла: 8...10мм",
+    "Вес двери: до 60кг",
+    "Профиль стена-стекло, напольный профиль с",
+    "профилем-заглушкой или коннекторы приобретаются",
+    "отдельно.",
+    "Максимальные размеры душевой:",
+    "Высота - 2200мм",
+    "Ширина - 2000мм",
+    "A-866A-1 A-866A-2 A-866A-3 A-866A-4",
+    "A-866A-4206 A-866A-217 A-866A-220 A-866A-04S"
+   ],
+   "notes": [],
+   "section": "Фурнитура для раздвижных душевых кабин",
+   "pdf_page": 166,
+   "catalog_page": 168,
+   "is_new": false,
+   "price": null,
+   "images": {
+    "photo": "images/photo/A-B-S-2-866A-p166.jpg",
+    "extra": [
+     {
+      "file": "images/photo/A-B-S-2-866A-p166-2.jpg",
+      "label": "A-866A-220"
+     },
+     {
+      "file": "images/photo/A-B-S-2-866A-p166-3.jpg",
+      "label": "A-866A-3"
+     },
+     {
+      "file": "images/photo/A-B-S-2-866A-p166-4.jpg",
+      "label": "A-866A-04S"
+     },
+     {
+      "file": "images/photo/A-B-S-2-866A-p166-5.jpg",
+      "label": "A-866A-2"
+     },
+     {
+      "file": "images/photo/A-B-S-2-866A-p166-6.jpg",
+      "label": "A-866A-1"
+     },
+     {
+      "file": "images/photo/A-B-S-2-866A-p166-7.jpg",
+      "label": "A-866A-4206"
+     },
+     {
+      "file": "images/photo/A-B-S-2-866A-p166-8.jpg",
+      "label": "A-866A-4"
+     },
+     {
+      "file": "images/photo/A-B-S-2-866A-p166-9.jpg",
+      "label": "A-866A-217"
+     }
+    ],
+    "drawing": {
+     "svg": "images/drawing/A-B-S-2-866A-p166.svg",
+     "png": "images/drawing/A-B-S-2-866A-p166.png"
+    },
+    "cutout": null,
+    "profiles": null
+   },
+   "name_note": null
+  },
+  {
+   "id": "A-B-S-4",
+   "sku": "A-B-S-4",
+   "side": null,
+   "name": "Раздвижная душевая, угловая и прямая",
+   "shower": true,
+   "group": "shower_kit",
+   "type": "sliding",
+   "mount": null,
+   "angle": null,
+   "glass_mm": [
+    8,
+    10
+   ],
+   "glass_options": [
+    8,
+    10
+   ],
+   "material": "нержавеющая сталь",
+   "material_type_id": "stainless",
+   "finishes": [
+    "PSS"
+   ],
+   "furniture_type_ids": [
+    "chrome"
+   ],
+   "max_door_weight_kg": 60,
+   "rod_shape": null,
+   "rod_size": null,
+   "lengths_mm": [],
+   "sizes": [],
+   "size_table": [],
+   "gap_mm": null,
+   "seal_colors": null,
+   "hole_in_glass_mm": null,
+   "cutout_holes_mm": [],
+   "cutout_radii_mm": [],
+   "features": [],
+   "kit": {
+    "form": "both",
+    "limits": {
+     "height_max_mm": 2200,
+     "width_max_mm": 2000,
+     "sides": "1100x1100"
+    },
+    "configurations": [
+     {
+      "form": "corner",
+      "components": [
+       {
+        "name": "Ролик",
+        "sku": "A-B-S-004-1",
+        "qty": 4,
+        "item_id": "A-B-S-004-1"
+       },
+       {
+        "name": "Крепёж к трубе",
+        "sku": "A-B-S-002-2",
+        "qty": 4,
+        "item_id": "A-B-S-002-2"
+       },
+       {
+        "name": "Уголок",
+        "sku": "A-B-ST-4204",
+        "qty": 1,
+        "item_id": "A-B-ST-4204"
+       },
+       {
+        "name": "Крепёж к стене",
+        "sku": "A-B-ST-4206",
+        "qty": 2,
+        "item_id": "A-B-ST-4206"
+       },
+       {
+        "name": "Стопор",
+        "sku": "A-B-LS-217",
+        "qty": 4,
+        "item_id": "A-B-LS-217"
+       },
+       {
+        "name": "Направляющая",
+        "sku": "A-B-LS-220",
+        "qty": 2,
+        "item_id": "A-B-LS-220"
+       },
+       {
+        "name": "Кноб",
+        "sku": "A-SF-04S",
+        "qty": 2,
+        "item_id": "A-SF-04S"
+       },
+       {
+        "name": "Труба",
+        "sku": "A-B-ST-4200-1",
+        "qty": 1,
+        "item_id": "A-B-ST-4200-1"
+       },
+       {
+        "name": "Уплотнитель",
+        "sku": "A-PS-13",
+        "qty": 2,
+        "item_id": null
+       },
+       {
+        "name": "Уплотнитель",
+        "sku": "A-PS-10M",
+        "qty": 1,
+        "item_id": "A-PS-10M"
+       }
+      ]
+     },
+     {
+      "form": "line",
+      "components": [
+       {
+        "name": "Ролик",
+        "sku": "A-B-S-004-1",
+        "qty": 2,
+        "item_id": "A-B-S-004-1"
+       },
+       {
+        "name": "Крепёж к трубе",
+        "sku": "A-B-S-002-2",
+        "qty": 2,
+        "item_id": "A-B-S-002-2"
+       },
+       {
+        "name": "Крепёж к стене",
+        "sku": "A-B-ST-4206",
+        "qty": 2,
+        "item_id": "A-B-ST-4206"
+       },
+       {
+        "name": "Стопор",
+        "sku": "A-B-LS-217",
+        "qty": 2,
+        "item_id": "A-B-LS-217"
+       },
+       {
+        "name": "Направляющая",
+        "sku": "A-B-LS-220",
+        "qty": 1,
+        "item_id": "A-B-LS-220"
+       },
+       {
+        "name": "Кноб",
+        "sku": "A-SF-04S",
+        "qty": 1,
+        "item_id": "A-SF-04S"
+       },
+       {
+        "name": "Труба",
+        "sku": "A-B-ST-4200-1",
+        "qty": 1,
+        "item_id": "A-B-ST-4200-1"
+       },
+       {
+        "name": "Уплотнитель",
+        "sku": "A-PS-13",
+        "qty": 1,
+        "item_id": null
+       },
+       {
+        "name": "Уплотнитель",
+        "sku": "A-PS-40M",
+        "qty": 1,
+        "item_id": "A-PS-40M"
+       },
+       {
+        "name": "Профиль",
+        "sku": "A-6915",
+        "qty": 1,
+        "item_id": "A-6915"
+       }
+      ]
+     }
+    ],
+    "formula_notes": [
+     "* - 8мм - при установке профиля A-M-100",
+     "- 5мм - при установке крепёжных элементов",
+     "** - 8мм - при установке уплотнителя A-PS-8",
+     "- 32мм - при установке уплотнителя A-PS-40M+A-6915",
+     "При использовании крепежей типа A-H 722 высота",
+     "двери со стороны пола уменьшается на 5мм"
+    ],
+    "kind": "shower",
+    "forms": [
+     "corner",
+     "line"
+    ],
+    "types": [
+     {
+      "id": 6,
+      "match": "similar"
+     },
+     {
+      "id": 10,
+      "match": "similar"
+     },
+     {
+      "id": 17,
+      "match": "similar"
+     },
+     {
+      "id": 22,
+      "match": "similar"
+     }
+    ]
+   },
+   "description": [
+    "Душевая:",
+    "Угловая: Прямая:",
+    "Ролик - A-B-S-004-1, 4шт. - A-B-S-004-1, 2шт.",
+    "Крепёж к трубе - A-B-S-002-2, 4шт. - A-B-S-002-2, 2шт.",
+    "Уголок - A-B-ST-4204, 1шт.",
+    "Крепёж к стене - A-B-ST-4206, 2шт. - A-B-ST-4206, 2шт.",
+    "Стопор - A-B-LS-217, 4шт. - A-B-LS-217, 2шт.",
+    "Направляющая - A-B-LS-220, 2шт. - A-B-LS-220, 1шт.",
+    "Кноб - A-SF-04S, 2шт. - A-SF-04S, 1шт.",
+    "Труба - A-B-ST-4200-1, 1шт. - A-B-ST-4200-1,",
+    "Уплотнитель - A-PS-13, 2шт. 1шт.",
+    "Уплотнитель - A-PS-10M, 1шт. - A-PS-13, 1шт.",
+    "Профиль - A-PS-40M, 1шт.",
+    "- A-6915, 1шт.",
+    "Материал: нержавеющая сталь",
+    "Цвет: PSS",
+    "Толщина стекла: 8...10мм",
+    "Вес двери: до 60кг",
+    "Профиль стена-стекло, напольный профиль",
+    "с профилем-заглушкой или коннекторы",
+    "приобретаются отдельно.",
+    "Размеры даны с учётом напольного профиля A-S-120.",
+    "Максимальные размеры душевой:",
+    "Высота - 2200мм",
+    "Ширина:",
+    "Угловая - 1100 x 1100мм",
+    "Прямая - 2000мм",
+    "A-B-S-004-1 A-B-S-002-2 A-B-ST-4204 A-B-ST-4206",
+    "A-B-LS-217 A-B-LS-220 A-SF-04S A-B-ST-4200-1",
+    "Расчёты даны для душевой 180°",
+    "* - 8мм - при установке профиля A-M-100",
+    "- 5мм - при установке крепёжных элементов",
+    "** - 8мм - при установке уплотнителя A-PS-8",
+    "- 32мм - при установке уплотнителя A-PS-40M+A-6915",
+    "При использовании крепежей типа A-H 722 высота",
+    "двери со стороны пола уменьшается на 5мм"
+   ],
+   "notes": [],
+   "section": "Фурнитура для раздвижных душевых кабин",
+   "pdf_page": 167,
+   "catalog_page": 169,
+   "is_new": false,
+   "price": null,
+   "images": {
+    "photo": "images/photo/A-B-S-4-p167.jpg",
+    "extra": [
+     {
+      "file": "images/photo/A-B-S-4-p167-2.jpg",
+      "label": "A-B-ST-4200-1"
+     },
+     {
+      "file": "images/photo/A-B-S-4-p167-3.jpg",
+      "label": "A-B-ST-4204"
+     },
+     {
+      "file": "images/photo/A-B-S-4-p167-4.jpg",
+      "label": "A-B-ST-4206"
+     },
+     {
+      "file": "images/photo/A-B-S-4-p167-5.jpg",
+      "label": "A-B-LS-220"
+     },
+     {
+      "file": "images/photo/A-B-S-4-p167-6.jpg",
+      "label": "A-SF-04S"
+     },
+     {
+      "file": "images/photo/A-B-S-4-p167-7.jpg",
+      "label": "A-B-LS-217"
+     },
+     {
+      "file": "images/photo/A-B-S-4-p167-8.jpg",
+      "label": "A-B-S-004-1"
+     },
+     {
+      "file": "images/photo/A-B-S-4-p167-9.jpg",
+      "label": "A-B-S-002-2"
+     }
+    ],
+    "drawing": {
+     "svg": "images/drawing/A-B-S-4-p167.svg",
+     "png": "images/drawing/A-B-S-4-p167.png"
+    },
+    "cutout": null,
+    "profiles": null
+   },
+   "name_note": null
+  },
+  {
+   "id": "A-B-S-5",
+   "sku": "A-B-S-5",
+   "side": null,
+   "name": "Раздвижная душевая, угловая и прямая",
+   "shower": true,
+   "group": "shower_kit",
+   "type": "sliding",
+   "mount": null,
+   "angle": null,
+   "glass_mm": [
+    8,
+    10
+   ],
+   "glass_options": [
+    8,
+    10
+   ],
+   "material": "нержавеющая сталь",
+   "material_type_id": "stainless",
+   "finishes": [
+    "PSS"
+   ],
+   "furniture_type_ids": [
+    "chrome"
+   ],
+   "max_door_weight_kg": 60,
+   "rod_shape": null,
+   "rod_size": null,
+   "lengths_mm": [],
+   "sizes": [],
+   "size_table": [],
+   "gap_mm": null,
+   "seal_colors": null,
+   "hole_in_glass_mm": null,
+   "cutout_holes_mm": [],
+   "cutout_radii_mm": [],
+   "features": [],
+   "kit": {
+    "form": "both",
+    "limits": {
+     "height_max_mm": 2200,
+     "width_max_mm": 2000,
+     "sides": "1100x1100"
+    },
+    "configurations": [
+     {
+      "form": "corner",
+      "components": [
+       {
+        "name": "Ролик",
+        "sku": "A-B-S-005-1",
+        "qty": 4,
+        "item_id": "A-B-S-005-1"
+       },
+       {
+        "name": "Стопор",
+        "sku": "A-B-LS-217",
+        "qty": 4,
+        "item_id": "A-B-LS-217"
+       },
+       {
+        "name": "Крепёж к трубе",
+        "sku": "A-B-S-005-3",
+        "qty": 4,
+        "item_id": "A-B-S-005-3"
+       },
+       {
+        "name": "Крепёж к стене",
+        "sku": "A-B-ST-4206",
+        "qty": 2,
+        "item_id": "A-B-ST-4206"
+       },
+       {
+        "name": "Уголок",
+        "sku": "A-B-ST-4204",
+        "qty": 1,
+        "item_id": "A-B-ST-4204"
+       },
+       {
+        "name": "Направляющая",
+        "sku": "A-B-LS-220",
+        "qty": 2,
+        "item_id": "A-B-LS-220"
+       },
+       {
+        "name": "Кноб",
+        "sku": "A-SF-04S",
+        "qty": 2,
+        "item_id": "A-SF-04S"
+       },
+       {
+        "name": "Труба",
+        "sku": "A-B-ST-4200-1",
+        "qty": 1,
+        "item_id": "A-B-ST-4200-1"
+       },
+       {
+        "name": "Уплотнитель",
+        "sku": "A-PS-13",
+        "qty": 2,
+        "item_id": null
+       },
+       {
+        "name": "Уплотнитель",
+        "sku": "A-PS-10M",
+        "qty": 1,
+        "item_id": "A-PS-10M"
+       }
+      ]
+     },
+     {
+      "form": "line",
+      "components": [
+       {
+        "name": "Ролик",
+        "sku": "A-B-S-005-1",
+        "qty": 2,
+        "item_id": "A-B-S-005-1"
+       },
+       {
+        "name": "Стопор",
+        "sku": "A-B-LS-217",
+        "qty": 2,
+        "item_id": "A-B-LS-217"
+       },
+       {
+        "name": "Крепёж к трубе",
+        "sku": "A-B-S-005-3",
+        "qty": 2,
+        "item_id": "A-B-S-005-3"
+       },
+       {
+        "name": "Крепёж к стене",
+        "sku": "A-B-ST-4206",
+        "qty": 2,
+        "item_id": "A-B-ST-4206"
+       },
+       {
+        "name": "Направляющая",
+        "sku": "A-B-LS-220",
+        "qty": 1,
+        "item_id": "A-B-LS-220"
+       },
+       {
+        "name": "Кноб",
+        "sku": "A-SF-04S",
+        "qty": 1,
+        "item_id": "A-SF-04S"
+       },
+       {
+        "name": "Труба",
+        "sku": "A-B-ST-4200-1",
+        "qty": 1,
+        "item_id": "A-B-ST-4200-1"
+       },
+       {
+        "name": "Уплотнитель",
+        "sku": "A-PS-13",
+        "qty": 1,
+        "item_id": null
+       },
+       {
+        "name": "Уплотнитель",
+        "sku": "A-PS-40M",
+        "qty": 1,
+        "item_id": "A-PS-40M"
+       },
+       {
+        "name": "Профиль",
+        "sku": "A-6915",
+        "qty": 1,
+        "item_id": "A-6915"
+       }
+      ]
+     }
+    ],
+    "formula_notes": [
+     "* - 8мм - при установке профиля A-M-100",
+     "- 5мм - при установке крепёжных элементов",
+     "** - 8мм - при установке уплотнителя A-PS-8",
+     "- 32мм - при установке уплотнителя A-PS-40M+A-6915",
+     "При использовании крепежей типа A-H 722 высота",
+     "двери со стороны пола уменьшается на 5мм"
+    ],
+    "kind": "shower",
+    "forms": [
+     "corner",
+     "line"
+    ],
+    "types": [
+     {
+      "id": 6,
+      "match": "similar"
+     },
+     {
+      "id": 10,
+      "match": "similar"
+     },
+     {
+      "id": 17,
+      "match": "similar"
+     },
+     {
+      "id": 22,
+      "match": "similar"
+     }
+    ]
+   },
+   "description": [
+    "Душевая:",
+    "Угловая: Прямая:",
+    "Ролик - A-B-S-005-1, 4шт. - A-B-S-005-1, 2шт.",
+    "Стопор - A-B-LS-217, 4шт. - A-B-LS-217, 2шт.",
+    "Крепёж к трубе - A-B-S-005-3, 4шт. - A-B-S-005-3, 2шт.",
+    "Крепёж к стене - A-B-ST-4206, 2шт. - A-B-ST-4206, 2шт.",
+    "Уголок - A-B-ST-4204, 1шт.",
+    "Направляющая - A-B-LS-220, 2шт. - A-B-LS-220, 1шт.",
+    "Кноб - A-SF-04S, 2шт. - A-SF-04S, 1шт.",
+    "Труба - A-B-ST-4200-1, 1шт. - A-B-ST-4200-1, 1шт.",
+    "Уплотнитель - A-PS-13, 2шт. - A-PS-13, 1шт.",
+    "Уплотнитель - A-PS-10M, 1шт. - A-PS-40M, 1шт.",
+    "Профиль - A-6915, 1шт.",
+    "Материал: нержавеющая сталь",
+    "Цвет: PSS",
+    "Толщина стекла: 8...10мм",
+    "Вес двери: до 60кг",
+    "Профиль стена-стекло, напольный профиль с",
+    "профилем-заглушкой или коннекторы приобретаются",
+    "отдельно.",
+    "Размеры даны с учётом напольного профиля A-S-120.",
+    "Максимальные размеры душевой:",
+    "Высота - 2200мм",
+    "Ширина:",
+    "Угловая - 1100 x 1100мм",
+    "Прямая - 2000мм",
+    "A-B-S-005-1 A-B-LS-217 A-B-S-005-3 A-B-ST-4206",
+    "A-B-ST-4204 A-B-LS-220 A-SF-04S A-B-ST-4200-1",
+    "Расчёты даны для душевой 180°",
+    "* - 8мм - при установке профиля A-M-100",
+    "- 5мм - при установке крепёжных элементов",
+    "** - 8мм - при установке уплотнителя A-PS-8",
+    "- 32мм - при установке уплотнителя A-PS-40M+A-6915",
+    "При использовании крепежей типа A-H 722 высота",
+    "двери со стороны пола уменьшается на 5мм"
+   ],
+   "notes": [],
+   "section": "Фурнитура для раздвижных душевых кабин",
+   "pdf_page": 168,
+   "catalog_page": 170,
+   "is_new": false,
+   "price": null,
+   "images": {
+    "photo": "images/photo/A-B-S-5-p168.jpg",
+    "extra": [
+     {
+      "file": "images/photo/A-B-S-5-p168-2.jpg",
+      "label": "A-B-ST-4200-1"
+     },
+     {
+      "file": "images/photo/A-B-S-5-p168-3.jpg",
+      "label": "A-B-ST-4204"
+     },
+     {
+      "file": "images/photo/A-B-S-5-p168-4.jpg",
+      "label": "A-B-LS-220"
+     },
+     {
+      "file": "images/photo/A-B-S-5-p168-5.jpg",
+      "label": "A-SF-04S"
+     },
+     {
+      "file": "images/photo/A-B-S-5-p168-6.jpg",
+      "label": "A-B-S-005-1"
+     },
+     {
+      "file": "images/photo/A-B-S-5-p168-7.jpg",
+      "label": "A-B-LS-217"
+     },
+     {
+      "file": "images/photo/A-B-S-5-p168-8.jpg",
+      "label": "A-B-ST-4206"
+     },
+     {
+      "file": "images/photo/A-B-S-5-p168-9.jpg",
+      "label": "A-B-S-005-3"
+     }
+    ],
+    "drawing": {
+     "svg": "images/drawing/A-B-S-5-p168.svg",
+     "png": "images/drawing/A-B-S-5-p168.png"
+    },
+    "cutout": null,
+    "profiles": null
+   },
+   "name_note": null
+  },
+  {
+   "id": "A-S001-90",
+   "sku": "A-S001-90",
+   "side": null,
+   "name": "Раздвижная душевая, угловая",
+   "shower": true,
+   "group": "shower_kit",
+   "type": "sliding",
+   "mount": null,
+   "angle": null,
+   "glass_mm": [
+    8,
+    10
+   ],
+   "glass_options": [
+    8,
+    10
+   ],
+   "material": "алюминий",
+   "material_type_id": "aluminium",
+   "finishes": [
+    "CP"
+   ],
+   "furniture_type_ids": [
+    "chrome"
+   ],
+   "max_door_weight_kg": 60,
+   "rod_shape": null,
+   "rod_size": null,
+   "lengths_mm": [],
+   "sizes": [],
+   "size_table": [],
+   "gap_mm": null,
+   "seal_colors": null,
+   "hole_in_glass_mm": null,
+   "cutout_holes_mm": [],
+   "cutout_radii_mm": [],
+   "features": [],
+   "kit": {
+    "form": "corner",
+    "limits": {
+     "height_max_mm": null,
+     "width_max_mm": null,
+     "sides": "1100x1100"
+    },
+    "configurations": [
+     {
+      "form": "corner",
+      "components": [
+       {
+        "name": "Трек",
+        "sku": "S001-00",
+        "qty": 1,
+        "item_id": null
+       },
+       {
+        "name": "Монтажная пластина",
+        "sku": "S001-01",
+        "qty": 2,
+        "item_id": null
+       },
+       {
+        "name": "Пластиковый уголок",
+        "sku": "S001-02",
+        "qty": 1,
+        "item_id": null
+       },
+       {
+        "name": "Направляющая",
+        "sku": "S001-03",
+        "qty": 1,
+        "item_id": null
+       },
+       {
+        "name": "Ролик",
+        "sku": "S001-04",
+        "qty": 2,
+        "item_id": null
+       },
+       {
+        "name": "Стопор",
+        "sku": "S001-05A",
+        "qty": 2,
+        "item_id": null
+       },
+       {
+        "name": "Кноб",
+        "sku": "S001-07",
+        "qty": 1,
+        "item_id": null
+       },
+       {
+        "name": "Монтажный инструмент",
+        "sku": "S001S-08",
+        "qty": 1,
+        "item_id": null
+       }
+      ]
+     }
+    ],
+    "formula_notes": [],
+    "kind": "shower",
+    "forms": [
+     "corner"
+    ],
+    "types": [
+     {
+      "id": 2,
+      "match": "similar"
+     },
+     {
+      "id": 3,
+      "match": "similar"
+     },
+     {
+      "id": 12,
+      "match": "similar"
+     }
+    ]
+   },
+   "description": [
+    "Трек - S001-00, 1шт.",
+    "Монтажная пластина - S001-01, 2шт.",
+    "Пластиковый уголок - S001-02, 1шт.",
+    "Направляющая - S001-03, 1шт.",
+    "Ролик - S001-04, 2шт.",
+    "Стопор - S001-05A, 2шт.",
+    "Кноб - S001-07, 1шт.",
+    "Монтажный инструмент - S001S-08, 1шт.",
+    "Уплотнители, боковой и напольный",
+    "профиль приобретаются отдельно.",
+    "Материал: алюминий",
+    "Цвет: CP",
+    "Толщина стекла: 8, 10мм",
+    "Вес двери: до 60кг",
+    "Уплотнители приобретаются отдельно. PS-15 приобретается",
+    "как альтернатива силиконовой герметизации.",
+    "Максимальные размеры душевой:",
+    "Ширина - 1100мм x1100мм",
+    "Высота: не регламентирована",
+    "S-001-00 S-001-01 S-001-02 S-001-03",
+    "S-001-04 S-001-05A S-001-07 S-001-08",
+    "Размеры стёкол даны без учёта уплотнителей и дополнительных профилей"
+   ],
+   "notes": [],
+   "section": "Фурнитура для раздвижных душевых кабин",
+   "pdf_page": 169,
+   "catalog_page": 171,
+   "is_new": false,
+   "price": null,
+   "images": {
+    "photo": "images/photo/A-S001-90-p169.jpg",
+    "extra": [
+     {
+      "file": "images/photo/A-S001-90-p169-2.jpg",
+      "label": "S-001-04"
+     },
+     {
+      "file": "images/photo/A-S001-90-p169-3.jpg",
+      "label": "S-001-01"
+     },
+     {
+      "file": "images/photo/A-S001-90-p169-4.jpg",
+      "label": "S-001-02"
+     },
+     {
+      "file": "images/photo/A-S001-90-p169-5.jpg",
+      "label": "S-001-07"
+     },
+     {
+      "file": "images/photo/A-S001-90-p169-6.jpg",
+      "label": "S-001-03"
+     },
+     {
+      "file": "images/photo/A-S001-90-p169-7.jpg",
+      "label": "S-001-05A"
+     },
+     {
+      "file": "images/photo/A-S001-90-p169-8.jpg",
+      "label": "S-001-08"
+     }
+    ],
+    "drawing": {
+     "svg": "images/drawing/A-S001-90-p169.svg",
+     "png": "images/drawing/A-S001-90-p169.png"
+    },
+    "cutout": null,
+    "profiles": null
+   },
+   "name_note": null
+  },
+  {
+   "id": "A-AL8620A-M01.1",
+   "sku": "A-AL8620A-M01.1",
+   "side": null,
+   "name": "Раздвижная душевая, прямая",
+   "shower": true,
+   "group": "shower_kit",
+   "type": "sliding",
+   "mount": null,
+   "angle": null,
+   "glass_mm": [
+    8,
+    12
+   ],
+   "glass_options": [
+    8,
+    10
+   ],
+   "material": "AISI316",
+   "material_type_id": "stainless",
+   "finishes": [
+    "PSS",
+    "BM",
+    "Ti"
+   ],
+   "furniture_type_ids": [
+    "black",
+    "chrome",
+    "gold"
+   ],
+   "max_door_weight_kg": 65,
+   "rod_shape": null,
+   "rod_size": null,
+   "lengths_mm": [],
+   "sizes": [],
+   "size_table": [],
+   "gap_mm": null,
+   "seal_colors": null,
+   "hole_in_glass_mm": null,
+   "cutout_holes_mm": [],
+   "cutout_radii_mm": [],
+   "features": [
+    "самозакрывание / доводчик"
+   ],
+   "kit": {
+    "form": "straight",
+    "limits": {
+     "height_max_mm": 2500,
+     "width_max_mm": 2200,
+     "sides": null
+    },
+    "configurations": [
+     {
+      "form": "line",
+      "components": [
+       {
+        "name": "ролик",
+        "sku": "SA8620A-1M-L1",
+        "qty": 1,
+        "item_id": null
+       },
+       {
+        "name": "ролик",
+        "sku": "SA8620A-1M-R1",
+        "qty": 1,
+        "item_id": null
+       },
+       {
+        "name": "доводчик",
+        "sku": "SA8620A-2M-S2",
+        "qty": 2,
+        "item_id": null
+       },
+       {
+        "name": "стопор",
+        "sku": "SA8620A-3M",
+        "qty": 1,
+        "item_id": null
+       },
+       {
+        "name": "заглушка",
+        "sku": "SA8620A-4M-L",
+        "qty": 1,
+        "item_id": null
+       },
+       {
+        "name": "заглушка",
+        "sku": "SA8620A-4M-R",
+        "qty": 1,
+        "item_id": null
+       },
+       {
+        "name": "зажим",
+        "sku": "SA8620A-5M",
+        "qty": 6,
+        "item_id": null
+       },
+       {
+        "name": "направляющая",
+        "sku": "SA8600E-4",
+        "qty": 1,
+        "item_id": null
+       },
+       {
+        "name": "ручка",
+        "sku": "AL8600A-25C-180",
+        "qty": 2,
+        "item_id": null
+       },
+       {
+        "name": "трек 2,2м",
+        "sku": "SA8600B-20M-A",
+        "qty": 1,
+        "item_id": null
+       }
+      ]
+     }
+    ],
+    "formula_notes": [],
+    "kind": "shower",
+    "forms": [
+     "line"
+    ],
+    "types": [
+     {
+      "id": 6,
+      "match": "similar"
+     },
+     {
+      "id": 10,
+      "match": "similar"
+     },
+     {
+      "id": 22,
+      "match": "similar"
+     }
+    ]
+   },
+   "description": [
+    "Комплект душевой состоит из :",
+    "- SA8620A-1M-L1, ролик, 1шт.",
+    "- SA8620A-1M-R1, ролик, 1шт.",
+    "- SA8620A-2M-S2, доводчик, 2шт.",
+    "- SA8620A-3M, стопор, 1шт.",
+    "- SA8620A-4M-L, заглушка, 1шт.",
+    "- SA8620A-4M-R, заглушка, 1шт.",
+    "- SA8620A-5M, зажим, 6шт.",
+    "- SA8600E-4, направляющая, 1шт.",
+    "- AL8600A-25C-180, ручка, 2шт.",
+    "- SA8600B-20M-A, трек 2,2м, 1шт.",
+    "Дополнительно возможно приобрести:",
+    "- декоративные накладные крышки (PSS, Ti). Материал: AISI316.",
+    "- технологические заглушки для компенсации неровностей стены",
+    "Материал: алюминий",
+    "Толщина стекла: 8...12мм",
+    "Вес двери: до 65кг",
+    "Важно: Профиль стена-стекло, напольный профиль с",
+    "профилем-заглушкой или коннекторы приобретаются",
+    "отдельно.",
+    "Максимальные размеры душевой:",
+    "Высота: до 2500мм",
+    "Ширина: до 2200мм",
+    "SA8600B-20M-A SA8620A-4M-L SA8620A-4M-R SA8600E-4 SA8620A-2M-S2",
+    "SA8620A-1M-R SA8620A-1M-L SA8620A-3M AL8600A-25C-180"
+   ],
+   "notes": [],
+   "section": "Раздвижная душевая кабина с доводчиком",
+   "pdf_page": 170,
+   "catalog_page": 172,
+   "is_new": false,
+   "price": null,
+   "images": {
+    "photo": "images/photo/A-AL8620A-M01.1-p170.jpg",
+    "extra": [
+     {
+      "file": "images/photo/A-AL8620A-M01.1-p170-2.jpg",
+      "label": "SA8600E-4"
+     },
+     {
+      "file": "images/photo/A-AL8620A-M01.1-p170-3.jpg",
+      "label": "SA8620A-4M-L"
+     },
+     {
+      "file": "images/photo/A-AL8620A-M01.1-p170-4.jpg",
+      "label": "SA8620A-4M-R"
+     },
+     {
+      "file": "images/photo/A-AL8620A-M01.1-p170-5.jpg",
+      "label": "SA8620A-2M-S2"
+     },
+     {
+      "file": "images/photo/A-AL8620A-M01.1-p170-6.jpg",
+      "label": "SA8600B-20M-A"
+     },
+     {
+      "file": "images/photo/A-AL8620A-M01.1-p170-7.jpg",
+      "label": "AL8600A-25C-180"
+     },
+     {
+      "file": "images/photo/A-AL8620A-M01.1-p170-8.jpg",
+      "label": "SA8620A-1M-R"
+     },
+     {
+      "file": "images/photo/A-AL8620A-M01.1-p170-9.jpg",
+      "label": "SA8620A-3M"
+     },
+     {
+      "file": "images/photo/A-AL8620A-M01.1-p170-10.jpg",
+      "label": "SA8620A-1M-L"
+     }
+    ],
+    "drawing": {
+     "svg": "images/drawing/A-AL8620A-M01.1-p170.svg",
+     "png": "images/drawing/A-AL8620A-M01.1-p170.png"
+    },
+    "cutout": null,
+    "profiles": null
+   },
+   "name_note": null
+  },
+  {
+   "id": "A-AL8620A-M01.2",
+   "sku": "A-AL8620A-M01.2",
+   "side": null,
+   "name": "Раздвижная душевая, угловая",
+   "shower": true,
+   "group": "shower_kit",
+   "type": "sliding",
+   "mount": null,
+   "angle": null,
+   "glass_mm": [
+    8,
+    12
+   ],
+   "glass_options": [
+    8,
+    10
+   ],
+   "material": "AISI316",
+   "material_type_id": "stainless",
+   "finishes": [
+    "PSS",
+    "BM",
+    "Ti"
+   ],
+   "furniture_type_ids": [
+    "black",
+    "chrome",
+    "gold"
+   ],
+   "max_door_weight_kg": 65,
+   "rod_shape": null,
+   "rod_size": null,
+   "lengths_mm": [],
+   "sizes": [],
+   "size_table": [],
+   "gap_mm": null,
+   "seal_colors": null,
+   "hole_in_glass_mm": null,
+   "cutout_holes_mm": [],
+   "cutout_radii_mm": [],
+   "features": [
+    "самозакрывание / доводчик"
+   ],
+   "kit": {
+    "form": "corner",
+    "limits": {
+     "height_max_mm": 2500,
+     "width_max_mm": 2200,
+     "sides": null
+    },
+    "configurations": [
+     {
+      "form": "corner",
+      "components": [
+       {
+        "name": "ролик",
+        "sku": "SA8620A-1M-L1",
+        "qty": 1,
+        "item_id": null
+       },
+       {
+        "name": "ролик",
+        "sku": "SA8620A-1M-R1",
+        "qty": 1,
+        "item_id": null
+       },
+       {
+        "name": "доводчик",
+        "sku": "SA8620A-2M-S2",
+        "qty": 2,
+        "item_id": null
+       },
+       {
+        "name": "стопор",
+        "sku": "SA8620A-3M",
+        "qty": 1,
+        "item_id": null
+       },
+       {
+        "name": "заглушка",
+        "sku": "SA8620A-4M-L",
+        "qty": 1,
+        "item_id": null
+       },
+       {
+        "name": "заглушка",
+        "sku": "SA8620A-4M-R",
+        "qty": 1,
+        "item_id": null
+       },
+       {
+        "name": "зажим",
+        "sku": "SA8620A-5M",
+        "qty": 6,
+        "item_id": null
+       },
+       {
+        "name": "направляющая",
+        "sku": "SA8600E-4",
+        "qty": 1,
+        "item_id": null
+       },
+       {
+        "name": "ручка",
+        "sku": "AL8600A-25C-180",
+        "qty": 2,
+        "item_id": null
+       },
+       {
+        "name": "трек 2,2м",
+        "sku": "SA8600B-20M-A",
+        "qty": 1,
+        "item_id": null
+       }
+      ]
+     }
+    ],
+    "formula_notes": [],
+    "kind": "shower",
+    "forms": [
+     "corner"
+    ],
+    "types": [
+     {
+      "id": 2,
+      "match": "similar"
+     },
+     {
+      "id": 3,
+      "match": "similar"
+     },
+     {
+      "id": 12,
+      "match": "similar"
+     }
+    ]
+   },
+   "description": [
+    "Комплект душевой состоит из :",
+    "- SA8620A-1M-L1, ролик, 1шт.",
+    "- SA8620A-1M-R1, ролик, 1шт.",
+    "- SA8620A-2M-S2, доводчик, 2шт.",
+    "- SA8620A-3M, стопор, 1шт.",
+    "- SA8620A-4M-L, заглушка, 1шт.",
+    "- SA8620A-4M-R, заглушка, 1шт.",
+    "- SA8620A-5M, зажим, 6шт.",
+    "- SA8600E-4, направляющая, 1шт.",
+    "- AL8600A-25C-180, ручка, 2шт.",
+    "- SA8600B-20M-A, трек 2,2м, 1шт.",
+    "Дополнительно возможно приобрести:",
+    "- декоративные накладные крышки (PSS, Ti). Материал: AISI316.",
+    "- технологические заглушки для компенсации неровностей стены",
+    "- комплект заглушек для системы с углом 90° (для глухого стекла)",
+    "Положение сторон определяется изнутри душевой кабины",
+    "Материал: алюминий",
+    "Толщина стекла: 8...12мм",
+    "Вес двери: до 65кг",
+    "Профиль стена-стекло, напольный профиль с",
+    "профилем-заглушкой или коннекторы приобретаются",
+    "отдельно.",
+    "Максимальные размеры душевой:",
+    "Высота: до 2500мм",
+    "Ширина: до 2200мм",
+    "SA8600B-20M-A SA8620A-4M-L SA8620A-4M-R SA8600E-4 SA8620A-2M-S2",
+    "SA8620A-1M-R SA8620A-1M-L SA8620A-3M AL8600A-25C-180 SA8620A-8M"
+   ],
+   "notes": [],
+   "section": "Раздвижная душевая кабина с доводчиком",
+   "pdf_page": 171,
+   "catalog_page": 173,
+   "is_new": false,
+   "price": null,
+   "images": {
+    "photo": "images/photo/A-AL8620A-M01.2-p171.jpg",
+    "extra": [
+     {
+      "file": "images/photo/A-AL8620A-M01.2-p171-2.jpg",
+      "label": null
+     },
+     {
+      "file": "images/photo/A-AL8620A-M01.2-p171-3.jpg",
+      "label": "SA8600E-4"
+     },
+     {
+      "file": "images/photo/A-AL8620A-M01.2-p171-4.jpg",
+      "label": "SA8620A-4M-L"
+     },
+     {
+      "file": "images/photo/A-AL8620A-M01.2-p171-5.jpg",
+      "label": "SA8620A-4M-R"
+     },
+     {
+      "file": "images/photo/A-AL8620A-M01.2-p171-6.jpg",
+      "label": "SA8620A-2M-S2"
+     },
+     {
+      "file": "images/photo/A-AL8620A-M01.2-p171-7.jpg",
+      "label": "SA8600B-20M-A"
+     },
+     {
+      "file": "images/photo/A-AL8620A-M01.2-p171-8.jpg",
+      "label": "AL8600A-25C-180"
+     },
+     {
+      "file": "images/photo/A-AL8620A-M01.2-p171-9.jpg",
+      "label": "SA8620A-8M"
+     },
+     {
+      "file": "images/photo/A-AL8620A-M01.2-p171-10.jpg",
+      "label": "SA8620A-1M-R"
+     },
+     {
+      "file": "images/photo/A-AL8620A-M01.2-p171-11.jpg",
+      "label": "SA8620A-3M"
+     },
+     {
+      "file": "images/photo/A-AL8620A-M01.2-p171-12.jpg",
+      "label": "SA8620A-1M-L"
+     }
+    ],
+    "drawing": {
+     "svg": "images/drawing/A-AL8620A-M01.2-p171.svg",
+     "png": "images/drawing/A-AL8620A-M01.2-p171.png"
+    },
+    "cutout": null,
+    "profiles": null
+   },
+   "name_note": null
+  },
+  {
+   "id": "A-AL8620A-M01.3",
+   "sku": "A-AL8620A-M01.3",
+   "side": null,
+   "name": "Раздвижная душевая, угловая",
+   "shower": true,
+   "group": "shower_kit",
+   "type": "sliding",
+   "mount": null,
+   "angle": null,
+   "glass_mm": [
+    8,
+    12
+   ],
+   "glass_options": [
+    8,
+    10
+   ],
+   "material": "AISI316",
+   "material_type_id": "stainless",
+   "finishes": [
+    "PSS",
+    "BM",
+    "Ti"
+   ],
+   "furniture_type_ids": [
+    "black",
+    "chrome",
+    "gold"
+   ],
+   "max_door_weight_kg": 65,
+   "rod_shape": null,
+   "rod_size": null,
+   "lengths_mm": [],
+   "sizes": [],
+   "size_table": [],
+   "gap_mm": null,
+   "seal_colors": null,
+   "hole_in_glass_mm": null,
+   "cutout_holes_mm": [],
+   "cutout_radii_mm": [],
+   "features": [
+    "самозакрывание / доводчик"
+   ],
+   "kit": {
+    "form": "corner",
+    "limits": {
+     "height_max_mm": 2500,
+     "width_max_mm": 2200,
+     "sides": null
+    },
+    "configurations": [
+     {
+      "form": "corner",
+      "components": [
+       {
+        "name": "ролик",
+        "sku": "SA8620A-1M-L1",
+        "qty": 1,
+        "item_id": null
+       },
+       {
+        "name": "ролик",
+        "sku": "SA8620A-1M-R1",
+        "qty": 1,
+        "item_id": null
+       },
+       {
+        "name": "доводчик",
+        "sku": "SA8620A-2M-S2",
+        "qty": 2,
+        "item_id": null
+       },
+       {
+        "name": "стопор",
+        "sku": "SA8620A-3M",
+        "qty": 1,
+        "item_id": null
+       },
+       {
+        "name": "заглушка",
+        "sku": "SA8620A-4M-L",
+        "qty": 1,
+        "item_id": null
+       },
+       {
+        "name": "заглушка",
+        "sku": "SA8620A-4M-R",
+        "qty": 1,
+        "item_id": null
+       },
+       {
+        "name": "зажим",
+        "sku": "SA8620A-5M",
+        "qty": 6,
+        "item_id": null
+       },
+       {
+        "name": "направляющая",
+        "sku": "SA8600E-4",
+        "qty": 1,
+        "item_id": null
+       },
+       {
+        "name": "ручка",
+        "sku": "AL8600A-25C-180",
+        "qty": 2,
+        "item_id": null
+       },
+       {
+        "name": "трек 2,2м",
+        "sku": "SA8600B-20M-A",
+        "qty": 1,
+        "item_id": null
+       }
+      ]
+     }
+    ],
+    "formula_notes": [],
+    "kind": "shower",
+    "forms": [
+     "corner"
+    ],
+    "types": [
+     {
+      "id": 17,
+      "match": "similar"
+     }
+    ]
+   },
+   "description": [
+    "Комплект душевой состоит из :",
+    "- SA8620A-1M-L1, ролик, 1шт.",
+    "- SA8620A-1M-R1, ролик, 1шт.",
+    "- SA8620A-2M-S2, доводчик, 2шт.",
+    "- SA8620A-3M, стопор, 1шт.",
+    "- SA8620A-4M-L, заглушка, 1шт.",
+    "- SA8620A-4M-R, заглушка, 1шт.",
+    "- SA8620A-5M, зажим, 6шт.",
+    "- SA8600E-4, направляющая, 1шт.",
+    "- AL8600A-25C-180, ручка, 2шт.",
+    "- SA8600B-20M-A, трек 2,2м, 1шт.",
+    "Дополнительно возможно приобрести:",
+    "- декоративные накладные крышки (PSS, Ti). Материал: AISI316.",
+    "- технологические заглушки для компенсации неровностей стены",
+    "- уголок для монтажа системы с углом 90° (для двери)",
+    "Положение сторон определяется изнутри душевой кабины",
+    "Материал: алюминий",
+    "Толщина стекла: 8...12мм",
+    "Вес двери: до 65кг",
+    "Важно: Профиль стена-стекло, напольный профиль с",
+    "профилем-заглушкой или коннекторы приобретаются",
+    "отдельно.",
+    "Максимальные размеры душевой:",
+    "Высота: до 2500мм",
+    "Ширина: до 2200мм",
+    "SA8600B-20M-A SA8620A-4M-L SA8620A-4M-R SA8600E-4 SA8620A-2M-S2",
+    "SA8620A-1M-R SA8620A-1M-L SA8620A-3M AL8600A-25C-180 SA8620A-7M",
+    "Для обеих равных сторон комплекты одинаковы"
+   ],
+   "notes": [],
+   "section": "Раздвижная душевая кабина с доводчиком",
+   "pdf_page": 172,
+   "catalog_page": 174,
+   "is_new": false,
+   "price": null,
+   "images": {
+    "photo": "images/photo/A-AL8620A-M01.3-p172.jpg",
+    "extra": [
+     {
+      "file": "images/photo/A-AL8620A-M01.3-p172-2.jpg",
+      "label": null
+     },
+     {
+      "file": "images/photo/A-AL8620A-M01.3-p172-3.jpg",
+      "label": "SA8600E-4"
+     },
+     {
+      "file": "images/photo/A-AL8620A-M01.3-p172-4.jpg",
+      "label": "SA8620A-4M-L"
+     },
+     {
+      "file": "images/photo/A-AL8620A-M01.3-p172-5.jpg",
+      "label": "SA8620A-4M-R"
+     },
+     {
+      "file": "images/photo/A-AL8620A-M01.3-p172-6.jpg",
+      "label": "SA8620A-2M-S2"
+     },
+     {
+      "file": "images/photo/A-AL8620A-M01.3-p172-7.jpg",
+      "label": "SA8600B-20M-A"
+     },
+     {
+      "file": "images/photo/A-AL8620A-M01.3-p172-8.jpg",
+      "label": "AL8600A-25C-180"
+     },
+     {
+      "file": "images/photo/A-AL8620A-M01.3-p172-9.jpg",
+      "label": "SA8620A-1M-R"
+     },
+     {
+      "file": "images/photo/A-AL8620A-M01.3-p172-10.jpg",
+      "label": "SA8620A-3M"
+     },
+     {
+      "file": "images/photo/A-AL8620A-M01.3-p172-11.jpg",
+      "label": "SA8620A-7M"
+     },
+     {
+      "file": "images/photo/A-AL8620A-M01.3-p172-12.jpg",
+      "label": "SA8620A-1M-L"
+     }
+    ],
+    "drawing": {
+     "svg": "images/drawing/A-AL8620A-M01.3-p172.svg",
+     "png": "images/drawing/A-AL8620A-M01.3-p172.png"
+    },
+    "cutout": null,
+    "profiles": null
+   },
+   "name_note": null
+  },
+  {
+   "id": "A-BX-3100",
+   "sku": "A-BX-3100",
+   "side": null,
+   "name": "Раздвижная душевая, угловая и прямая",
+   "shower": true,
+   "group": "shower_kit",
+   "type": "sliding",
+   "mount": null,
+   "angle": null,
+   "glass_mm": [
+    8,
+    8
+   ],
+   "glass_options": [
+    8
+   ],
+   "material": "алюминий",
+   "material_type_id": "aluminium",
+   "finishes": [
+    "PSS",
+    "BM"
+   ],
+   "furniture_type_ids": [
+    "black",
+    "chrome"
+   ],
+   "max_door_weight_kg": 90,
+   "rod_shape": null,
+   "rod_size": null,
+   "lengths_mm": [],
+   "sizes": [],
+   "size_table": [],
+   "gap_mm": null,
+   "seal_colors": null,
+   "hole_in_glass_mm": null,
+   "cutout_holes_mm": [],
+   "cutout_radii_mm": [],
+   "features": [],
+   "kit": {
+    "form": "both",
+    "limits": {
+     "height_max_mm": 2500,
+     "width_max_mm": 3000,
+     "sides": "1000x1000 / 1200x1200"
+    },
+    "configurations": [],
+    "formula_notes": [],
+    "kind": "series",
+    "variants": [
+     "A-BX-3100.Set-1",
+     "A-BX-3100.Set-2",
+     "A-BX-3100.Set-3",
+     "A-BX-3100.Set-4"
+    ],
+    "forms": [
+     "corner",
+     "line",
+     "ushaped"
+    ],
+    "types": []
+   },
+   "description": [
+    "Материал: алюминий",
+    "Цвет: PSS, BM",
+    "Толщина стекла: 8мм",
+    "Ширина двери: 650мм",
+    "Вес двери: до 90кг",
+    "Важно: Профиль стена-стекло, напольный профиль с",
+    "профилем-заглушкой или коннекторы приобретаются",
+    "отдельно.",
+    "Максимальные размеры душевой:",
+    "Set-1:",
+    "Высота - До 2500мм",
+    "Ширина: 1000x1000мм, 1200x1200мм",
+    "Set-2:",
+    "Высота - До м2500мм",
+    "Ширина: 1500мм, 2000мм, 2200мм, 3000мм",
+    "Set-3:",
+    "Высота - До 2500мм",
+    "Ширина: 1500мм",
+    "Set-4:",
+    "Высота - До 2500мм",
+    "Ширина: 1500мм",
+    "Шмп - ширина межстенного проёма",
+    "Швс - ширина по внутренней стороне стёкол",
+    "Шсп - ширина свободного прохода",
+    "Шгс - ширина глухого стекла",
+    "Шд - ширина двери",
+    "Вд - высота двери",
+    "Вгс - высота глухого стекла",
+    "Вдш - высота душевой",
+    "Вбс - высота бокового стекла",
+    "Set-1 Set-2",
+    "Set-3 Set-4"
+   ],
+   "notes": [],
+   "section": "Раздвижная душевая кабина с доводчиком / Metalglas. Италия",
+   "pdf_page": 173,
+   "catalog_page": 175,
+   "is_new": false,
+   "price": null,
+   "images": {
+    "photo": "images/photo/A-BX-3100-p173.jpg",
+    "extra": [],
+    "drawing": {
+     "svg": "images/drawing/A-BX-3100-p173.svg",
+     "png": "images/drawing/A-BX-3100-p173.png"
+    },
+    "cutout": null,
+    "profiles": null
+   },
+   "name_note": null
+  },
+  {
+   "id": "A-BX-3100.Set-1",
+   "sku": "A-BX-3100.Set-1",
+   "side": null,
+   "name": "Раздвижная душевая, угловая",
+   "shower": true,
+   "group": "shower_kit",
+   "type": "sliding",
+   "mount": null,
+   "angle": null,
+   "glass_mm": [
+    8,
+    8
+   ],
+   "glass_options": [
+    8
+   ],
+   "material": "алюминий",
+   "material_type_id": "aluminium",
+   "finishes": [
+    "PSS",
+    "BM"
+   ],
+   "furniture_type_ids": [
+    "black",
+    "chrome"
+   ],
+   "max_door_weight_kg": 90,
+   "rod_shape": null,
+   "rod_size": null,
+   "lengths_mm": [],
+   "sizes": [],
+   "size_table": [],
+   "gap_mm": null,
+   "seal_colors": null,
+   "hole_in_glass_mm": null,
+   "cutout_holes_mm": [],
+   "cutout_radii_mm": [],
+   "features": [],
+   "kit": {
+    "form": "corner",
+    "limits": {
+     "height_max_mm": 2500,
+     "width_max_mm": null,
+     "sides": "1000x1000 / 1200x1200"
+    },
+    "configurations": [
+     {
+      "form": "corner",
+      "components": [
+       {
+        "name": null,
+        "sku": "A-BX-3100-C40/C43",
+        "qty": 1,
+        "item_id": null
+       },
+       {
+        "name": null,
+        "sku": "A-BX-3100-C90 DX",
+        "qty": 1,
+        "item_id": null
+       },
+       {
+        "name": null,
+        "sku": "A-BX-3100-C90 SX",
+        "qty": 1,
+        "item_id": null
+       },
+       {
+        "name": null,
+        "sku": "A-BX-3100-C10",
+        "qty": 4,
+        "item_id": null
+       },
+       {
+        "name": null,
+        "sku": "A-BX-3100-C20",
+        "qty": 1,
+        "item_id": null
+       },
+       {
+        "name": null,
+        "sku": "A-BX-3106",
+        "qty": 2,
+        "item_id": null
+       },
+       {
+        "name": null,
+        "sku": "A-BX-3150",
+        "qty": 2,
+        "item_id": null
+       }
+      ]
+     }
+    ],
+    "formula_notes": [],
+    "kind": "shower",
+    "forms": [
+     "corner"
+    ],
+    "types": [
+     {
+      "id": 17,
+      "match": "similar"
+     }
+    ]
+   },
+   "description": [
+    "Ширина двери: 650мм",
+    "Профиль стена-стекло и напольный профиль с заглушкой приобретаются отдельно"
+   ],
+   "notes": [
+    "Для деталей этого комплекта в каталоге указаны только артикулы и количество, без названий"
+   ],
+   "section": "Metalglas. Италия",
+   "pdf_page": 174,
+   "catalog_page": 176,
+   "is_new": false,
+   "price": null,
+   "images": {
+    "photo": "images/photo/A-BX-3100.Set-1-p174.jpg",
+    "extra": [
+     {
+      "file": "images/photo/A-BX-3100.Set-1-p174-2.jpg",
+      "label": "Комплектующие"
+     },
+     {
+      "file": "images/photo/A-BX-3100.Set-1-p174-s1.jpg",
+      "label": "A-BX-3100-C40/C43"
+     },
+     {
+      "file": "images/photo/A-BX-3100.Set-1-p174-s2.jpg",
+      "label": "A-BX-3100-C90 DX"
+     },
+     {
+      "file": "images/photo/A-BX-3100.Set-1-p174-s3.jpg",
+      "label": "A-BX-3100-C90 SX"
+     },
+     {
+      "file": "images/photo/A-BX-3100.Set-1-p174-s4.jpg",
+      "label": "A-BX-3100-C10"
+     },
+     {
+      "file": "images/photo/A-BX-3100.Set-1-p174-s5.jpg",
+      "label": "A-BX-3100-C20"
+     },
+     {
+      "file": "images/photo/A-BX-3100.Set-1-p174-s6.jpg",
+      "label": "A-BX-3106"
+     },
+     {
+      "file": "images/photo/A-BX-3100.Set-1-p174-s7.jpg",
+      "label": "A-BX-3150"
+     }
+    ],
+    "drawing": {
+     "png": "images/drawing/A-BX-3100.Set-1-p174.png"
+    },
+    "cutout": null,
+    "profiles": {
+     "png": "images/cutout/A-BX-3100.Set-1-p174.png"
+    }
+   },
+   "name_note": null
+  },
+  {
+   "id": "A-BX-3100.Set-2",
+   "sku": "A-BX-3100.Set-2",
+   "side": null,
+   "name": "Раздвижная душевая, прямая",
+   "shower": true,
+   "group": "shower_kit",
+   "type": "sliding",
+   "mount": null,
+   "angle": null,
+   "glass_mm": [
+    8,
+    8
+   ],
+   "glass_options": [
+    8
+   ],
+   "material": "алюминий",
+   "material_type_id": "aluminium",
+   "finishes": [
+    "PSS",
+    "BM"
+   ],
+   "furniture_type_ids": [
+    "black",
+    "chrome"
+   ],
+   "max_door_weight_kg": 90,
+   "rod_shape": null,
+   "rod_size": null,
+   "lengths_mm": [],
+   "sizes": [],
+   "size_table": [],
+   "gap_mm": null,
+   "seal_colors": null,
+   "hole_in_glass_mm": null,
+   "cutout_holes_mm": [],
+   "cutout_radii_mm": [],
+   "features": [],
+   "kit": {
+    "form": "straight",
+    "limits": {
+     "height_max_mm": 2500,
+     "width_max_mm": 3000,
+     "sides": null,
+     "width_options_mm": [
+      1500,
+      2000,
+      2200,
+      3000
+     ]
+    },
+    "configurations": [
+     {
+      "form": "line",
+      "components": [
+       {
+        "name": null,
+        "sku": "A-BX-3100-C40/C43",
+        "qty": 1,
+        "item_id": null
+       },
+       {
+        "name": null,
+        "sku": "A-BX-3100-C90 DX",
+        "qty": 1,
+        "item_id": null
+       },
+       {
+        "name": null,
+        "sku": "A-BX-3100-C90 SX",
+        "qty": 1,
+        "item_id": null
+       },
+       {
+        "name": null,
+        "sku": "A-BX-3100-C10",
+        "qty": 2,
+        "item_id": null
+       },
+       {
+        "name": null,
+        "sku": "A-BX-3106",
+        "qty": 1,
+        "item_id": null
+       },
+       {
+        "name": null,
+        "sku": "A-BX-3150",
+        "qty": 1,
+        "item_id": null
+       }
+      ]
+     }
+    ],
+    "formula_notes": [],
+    "kind": "shower",
+    "forms": [
+     "line"
+    ],
+    "types": [
+     {
+      "id": 6,
+      "match": "similar"
+     },
+     {
+      "id": 10,
+      "match": "similar"
+     },
+     {
+      "id": 22,
+      "match": "similar"
+     }
+    ]
+   },
+   "description": [
+    "Ширина двери: 650мм",
+    "Профиль стена-стекло и напольный профиль с заглушкой приобретаются отдельно"
+   ],
+   "notes": [
+    "Для деталей этого комплекта в каталоге указаны только артикулы и количество, без названий"
+   ],
+   "section": "Metalglas. Италия",
+   "pdf_page": 174,
+   "catalog_page": 176,
+   "is_new": false,
+   "price": null,
+   "images": {
+    "photo": "images/photo/A-BX-3100.Set-2-p174.jpg",
+    "extra": [
+     {
+      "file": "images/photo/A-BX-3100.Set-2-p174-2.jpg",
+      "label": "Комплектующие"
+     },
+     {
+      "file": "images/photo/A-BX-3100.Set-2-p174-s1.jpg",
+      "label": "A-BX-3100-C40/C43"
+     },
+     {
+      "file": "images/photo/A-BX-3100.Set-2-p174-s2.jpg",
+      "label": "A-BX-3100-C90 DX"
+     },
+     {
+      "file": "images/photo/A-BX-3100.Set-2-p174-s3.jpg",
+      "label": "A-BX-3100-C90 SX"
+     },
+     {
+      "file": "images/photo/A-BX-3100.Set-2-p174-s4.jpg",
+      "label": "A-BX-3100-C10"
+     },
+     {
+      "file": "images/photo/A-BX-3100.Set-2-p174-s5.jpg",
+      "label": "A-BX-3106"
+     },
+     {
+      "file": "images/photo/A-BX-3100.Set-2-p174-s6.jpg",
+      "label": "A-BX-3150"
+     }
+    ],
+    "drawing": {
+     "png": "images/drawing/A-BX-3100.Set-2-p174.png"
+    },
+    "cutout": null,
+    "profiles": {
+     "png": "images/cutout/A-BX-3100.Set-2-p174.png"
+    }
+   },
+   "name_note": null
+  },
+  {
+   "id": "A-BX-3100.Set-3",
+   "sku": "A-BX-3100.Set-3",
+   "side": null,
+   "name": "Раздвижная душевая, П-образная",
+   "shower": true,
+   "group": "shower_kit",
+   "type": "sliding",
+   "mount": null,
+   "angle": null,
+   "glass_mm": [
+    8,
+    8
+   ],
+   "glass_options": [
+    8
+   ],
+   "material": "алюминий",
+   "material_type_id": "aluminium",
+   "finishes": [
+    "PSS",
+    "BM"
+   ],
+   "furniture_type_ids": [
+    "black",
+    "chrome"
+   ],
+   "max_door_weight_kg": 90,
+   "rod_shape": null,
+   "rod_size": null,
+   "lengths_mm": [],
+   "sizes": [],
+   "size_table": [],
+   "gap_mm": null,
+   "seal_colors": null,
+   "hole_in_glass_mm": null,
+   "cutout_holes_mm": [],
+   "cutout_radii_mm": [],
+   "features": [],
+   "kit": {
+    "form": "ushaped",
+    "limits": {
+     "height_max_mm": 2500,
+     "width_max_mm": 1500,
+     "sides": null
+    },
+    "configurations": [
+     {
+      "form": "ushaped",
+      "components": [
+       {
+        "name": null,
+        "sku": "A-BX-3100-C40/C43",
+        "qty": 1,
+        "item_id": null
+       },
+       {
+        "name": null,
+        "sku": "A-BX-3100-C90 DX",
+        "qty": 1,
+        "item_id": null
+       },
+       {
+        "name": null,
+        "sku": "A-BX-3100-C90 SX",
+        "qty": 1,
+        "item_id": null
+       },
+       {
+        "name": null,
+        "sku": "A-BX-3100-C81 DX",
+        "qty": 1,
+        "item_id": null
+       },
+       {
+        "name": null,
+        "sku": "A-BX-3100-C81 SX",
+        "qty": 1,
+        "item_id": null
+       },
+       {
+        "name": null,
+        "sku": "A-BX-3100-C10",
+        "qty": 2,
+        "item_id": null
+       },
+       {
+        "name": null,
+        "sku": "A-BX-3106",
+        "qty": 1,
+        "item_id": null
+       },
+       {
+        "name": null,
+        "sku": "A-BX-3150",
+        "qty": 1,
+        "item_id": null
+       }
+      ]
+     }
+    ],
+    "formula_notes": [],
+    "kind": "shower",
+    "forms": [
+     "ushaped"
+    ],
+    "types": [
+     {
+      "id": 1,
+      "match": "similar"
+     },
+     {
+      "id": 4,
+      "match": "similar"
+     },
+     {
+      "id": 16,
+      "match": "similar"
+     }
+    ]
+   },
+   "description": [
+    "Ширина двери: 650мм",
+    "Профиль стена-стекло и напольный профиль с заглушкой приобретаются отдельно"
+   ],
+   "notes": [
+    "Для деталей этого комплекта в каталоге указаны только артикулы и количество, без названий"
+   ],
+   "section": "Metalglas. Италия",
+   "pdf_page": 175,
+   "catalog_page": 177,
+   "is_new": false,
+   "price": null,
+   "images": {
+    "photo": "images/photo/A-BX-3100.Set-3-p175.jpg",
+    "extra": [
+     {
+      "file": "images/photo/A-BX-3100.Set-3-p175-2.jpg",
+      "label": "Комплектующие"
+     },
+     {
+      "file": "images/photo/A-BX-3100.Set-3-p175-s1.jpg",
+      "label": "A-BX-3100-C40/C43"
+     },
+     {
+      "file": "images/photo/A-BX-3100.Set-3-p175-s2.jpg",
+      "label": "A-BX-3100-C90 DX"
+     },
+     {
+      "file": "images/photo/A-BX-3100.Set-3-p175-s3.jpg",
+      "label": "A-BX-3100-C90 SX"
+     },
+     {
+      "file": "images/photo/A-BX-3100.Set-3-p175-s4.jpg",
+      "label": "A-BX-3100-C81 DX"
+     },
+     {
+      "file": "images/photo/A-BX-3100.Set-3-p175-s5.jpg",
+      "label": "A-BX-3100-C81 SX"
+     },
+     {
+      "file": "images/photo/A-BX-3100.Set-3-p175-s6.jpg",
+      "label": "A-BX-3100-C10"
+     },
+     {
+      "file": "images/photo/A-BX-3100.Set-3-p175-s7.jpg",
+      "label": "A-BX-3106"
+     },
+     {
+      "file": "images/photo/A-BX-3100.Set-3-p175-s8.jpg",
+      "label": "A-BX-3150"
+     }
+    ],
+    "drawing": {
+     "png": "images/drawing/A-BX-3100.Set-3-p175.png"
+    },
+    "cutout": null,
+    "profiles": {
+     "png": "images/cutout/A-BX-3100.Set-3-p175.png"
+    }
+   },
+   "name_note": null
+  },
+  {
+   "id": "A-BX-3100.Set-4",
+   "sku": "A-BX-3100.Set-4",
+   "side": null,
+   "name": "Раздвижная душевая, угловая",
+   "shower": true,
+   "group": "shower_kit",
+   "type": "sliding",
+   "mount": null,
+   "angle": null,
+   "glass_mm": [
+    8,
+    8
+   ],
+   "glass_options": [
+    8
+   ],
+   "material": "алюминий",
+   "material_type_id": "aluminium",
+   "finishes": [
+    "PSS",
+    "BM"
+   ],
+   "furniture_type_ids": [
+    "black",
+    "chrome"
+   ],
+   "max_door_weight_kg": 90,
+   "rod_shape": null,
+   "rod_size": null,
+   "lengths_mm": [],
+   "sizes": [],
+   "size_table": [],
+   "gap_mm": null,
+   "seal_colors": null,
+   "hole_in_glass_mm": null,
+   "cutout_holes_mm": [],
+   "cutout_radii_mm": [],
+   "features": [],
+   "kit": {
+    "form": "corner",
+    "limits": {
+     "height_max_mm": 2500,
+     "width_max_mm": 1500,
+     "sides": null
+    },
+    "configurations": [
+     {
+      "form": "corner",
+      "components": [
+       {
+        "name": null,
+        "sku": "A-BX-3100-C40/C43",
+        "qty": 1,
+        "item_id": null
+       },
+       {
+        "name": null,
+        "sku": "A-BX-3100-C90 DX",
+        "qty": 1,
+        "item_id": null
+       },
+       {
+        "name": null,
+        "sku": "A-BX-3100-C90 SX",
+        "qty": 1,
+        "item_id": null
+       },
+       {
+        "name": null,
+        "sku": "A-BX-3100-C81 DX",
+        "qty": 1,
+        "item_id": null
+       },
+       {
+        "name": null,
+        "sku": "A-BX-3100-C81 SX",
+        "qty": 1,
+        "item_id": null
+       },
+       {
+        "name": null,
+        "sku": "A-BX-3100-C10",
+        "qty": 2,
+        "item_id": null
+       },
+       {
+        "name": null,
+        "sku": "A-BX-3106",
+        "qty": 1,
+        "item_id": null
+       },
+       {
+        "name": null,
+        "sku": "A-BX-3150",
+        "qty": 1,
+        "item_id": null
+       }
+      ]
+     }
+    ],
+    "formula_notes": [],
+    "kind": "shower",
+    "forms": [
+     "corner"
+    ],
+    "types": [
+     {
+      "id": 2,
+      "match": "similar"
+     },
+     {
+      "id": 3,
+      "match": "similar"
+     },
+     {
+      "id": 12,
+      "match": "similar"
+     }
+    ]
+   },
+   "description": [
+    "Ширина двери: 650мм",
+    "Профиль стена-стекло и напольный профиль с заглушкой приобретаются отдельно"
+   ],
+   "notes": [
+    "Для деталей этого комплекта в каталоге указаны только артикулы и количество, без названий"
+   ],
+   "section": "Metalglas. Италия",
+   "pdf_page": 175,
+   "catalog_page": 177,
+   "is_new": false,
+   "price": null,
+   "images": {
+    "photo": "images/photo/A-BX-3100.Set-4-p175.jpg",
+    "extra": [
+     {
+      "file": "images/photo/A-BX-3100.Set-4-p175-2.jpg",
+      "label": "Комплектующие"
+     },
+     {
+      "file": "images/photo/A-BX-3100.Set-4-p175-s1.jpg",
+      "label": "A-BX-3100-C40/C43"
+     },
+     {
+      "file": "images/photo/A-BX-3100.Set-4-p175-s2.jpg",
+      "label": "A-BX-3100-C90 DX"
+     },
+     {
+      "file": "images/photo/A-BX-3100.Set-4-p175-s3.jpg",
+      "label": "A-BX-3100-C90 SX"
+     },
+     {
+      "file": "images/photo/A-BX-3100.Set-4-p175-s4.jpg",
+      "label": "A-BX-3100-C81 DX"
+     },
+     {
+      "file": "images/photo/A-BX-3100.Set-4-p175-s5.jpg",
+      "label": "A-BX-3100-C81 SX"
+     },
+     {
+      "file": "images/photo/A-BX-3100.Set-4-p175-s6.jpg",
+      "label": "A-BX-3100-C10"
+     },
+     {
+      "file": "images/photo/A-BX-3100.Set-4-p175-s7.jpg",
+      "label": "A-BX-3106"
+     },
+     {
+      "file": "images/photo/A-BX-3100.Set-4-p175-s8.jpg",
+      "label": "A-BX-3150"
+     }
+    ],
+    "drawing": {
+     "png": "images/drawing/A-BX-3100.Set-4-p175.png"
+    },
+    "cutout": null,
+    "profiles": {
+     "png": "images/cutout/A-BX-3100.Set-4-p175.png"
+    }
+   },
+   "name_note": null
+  }
+ ]
+}

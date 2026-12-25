@@ -23,8 +23,10 @@ for (const item of items) {
   }
 }
 for (const type of ui.types) {
+  if (!sheets.has(`n${type.id}`)) errors.push(`тип ${type.id}: нет схемы img/n${type.id}.webp`);
   if (!sheets.has(type.sp[0])) errors.push(`тип ${type.id}: нет файла img/${type.sp[0]}.webp`);
   for (const slot of type.slots) {
+    if (!slot.points?.length) errors.push(`тип ${type.id}, ${slot.slot}: нет точек на схеме`);
     for (const id of slot.items) {
       if (!ids.has(id)) errors.push(`тип ${type.id}, ${slot.slot}: нет товара ${id}`);
     }

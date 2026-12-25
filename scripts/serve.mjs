@@ -6,7 +6,7 @@ import path from 'node:path';
 
 const root = path.resolve(path.dirname(fileURLToPath(import.meta.url)), '..', process.argv[2] ?? 'dist');
 const port = Number(process.argv[3] ?? 4173);
-const types = { '.html': 'text/html; charset=utf-8', '.json': 'application/json', '.webp': 'image/webp' };
+const types = { '.html': 'text/html; charset=utf-8', '.json': 'application/json', '.webp': 'image/webp', '.js': 'text/javascript' };
 
 createServer(async (req, res) => {
   try {

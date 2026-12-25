@@ -1,0 +1,6 @@
+pdfplumber
+pypdfium2
+lxml
+resvg-py
+Pillow
+openpyxl

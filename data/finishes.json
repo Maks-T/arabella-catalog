@@ -1,0 +1,194 @@
+{
+ "finishes": [
+  {
+   "code": "CP",
+   "name": "Хром полированный",
+   "furniture_type_id": "chrome",
+   "in_catalog_legend": true
+  },
+  {
+   "code": "PSS",
+   "name": "Нержавеющая сталь полированная",
+   "furniture_type_id": "chrome",
+   "in_catalog_legend": false
+  },
+  {
+   "code": "30",
+   "name": "Хром (код 30)",
+   "furniture_type_id": "chrome",
+   "in_catalog_legend": false
+  },
+  {
+   "code": "416",
+   "name": "Хром (код 416)",
+   "furniture_type_id": "chrome",
+   "in_catalog_legend": false
+  },
+  {
+   "code": "SC",
+   "name": "Хром матовый",
+   "furniture_type_id": "chrome_matte",
+   "in_catalog_legend": true
+  },
+  {
+   "code": "SC(And)",
+   "name": "Матовый хром / анодированный",
+   "furniture_type_id": "chrome_matte",
+   "in_catalog_legend": false
+  },
+  {
+   "code": "SNP",
+   "name": "Сатинированный никель",
+   "furniture_type_id": "chrome_matte",
+   "in_catalog_legend": false
+  },
+  {
+   "code": "SSS",
+   "name": "Нержавеющая сталь сатинированная",
+   "furniture_type_id": "chrome_matte",
+   "in_catalog_legend": false
+  },
+  {
+   "code": "And",
+   "name": "Анодированный",
+   "furniture_type_id": "chrome_matte",
+   "in_catalog_legend": false
+  },
+  {
+   "code": "AL(And)",
+   "name": "Алюминий анодированный",
+   "furniture_type_id": "chrome_matte",
+   "in_catalog_legend": false
+  },
+  {
+   "code": "198",
+   "name": "Код 198",
+   "furniture_type_id": "chrome_matte",
+   "in_catalog_legend": false
+  },
+  {
+   "code": "112",
+   "name": "Код 112",
+   "furniture_type_id": "chrome_matte",
+   "in_catalog_legend": false
+  },
+  {
+   "code": "BM",
+   "name": "Чёрный матовый",
+   "furniture_type_id": "black",
+   "in_catalog_legend": true
+  },
+  {
+   "code": "Br",
+   "name": "Бронза",
+   "furniture_type_id": "bronze",
+   "in_catalog_legend": true
+  },
+  {
+   "code": "Ti",
+   "name": "Титан (золото)",
+   "furniture_type_id": "gold",
+   "in_catalog_legend": true
+  },
+  {
+   "code": "PVD",
+   "name": "PVD (золото)",
+   "furniture_type_id": "gold",
+   "in_catalog_legend": false
+  },
+  {
+   "code": "Gld",
+   "name": "Золото",
+   "furniture_type_id": "gold",
+   "in_catalog_legend": false
+  },
+  {
+   "code": "BG",
+   "name": "Матовое золото",
+   "furniture_type_id": "gold_matte",
+   "in_catalog_legend": true
+  },
+  {
+   "code": "GB",
+   "name": "Матовое золото (код GB)",
+   "furniture_type_id": "gold_matte",
+   "in_catalog_legend": false
+  },
+  {
+   "code": "GG",
+   "name": "Оружейная сталь",
+   "furniture_type_id": "gunmetal_grey",
+   "in_catalog_legend": true
+  },
+  {
+   "code": "WM",
+   "name": "Белый матовый",
+   "furniture_type_id": "white",
+   "in_catalog_legend": true
+  },
+  {
+   "code": "RG",
+   "name": "Розовое золото",
+   "furniture_type_id": null,
+   "in_catalog_legend": true
+  },
+  {
+   "code": "AL",
+   "name": "Алюминий",
+   "furniture_type_id": null,
+   "in_catalog_legend": false
+  },
+  {
+   "code": "SB",
+   "name": "Код SB, в памятке нет",
+   "furniture_type_id": null,
+   "in_catalog_legend": false
+  },
+  {
+   "code": "PVB",
+   "name": "Код PVB, в памятке нет",
+   "furniture_type_id": null,
+   "in_catalog_legend": false
+  },
+  {
+   "code": "RAL",
+   "name": "Покраска по RAL",
+   "furniture_type_id": null,
+   "in_catalog_legend": false
+  }
+ ],
+ "furniture_types": {
+  "chrome": {
+   "label": "Хром",
+   "hex": "#E4E4E4"
+  },
+  "chrome_matte": {
+   "label": "Хром матовый",
+   "hex": "#B9BDC1"
+  },
+  "black": {
+   "label": "Чёрный",
+   "hex": "#1E1F21"
+  },
+  "bronze": {
+   "label": "Бронза",
+   "hex": "#7A5636"
+  },
+  "gold": {
+   "label": "Золото",
+   "hex": "#D9B048"
+  },
+  "gold_matte": {
+   "label": "Золото матовое",
+   "hex": "#BFA267"
+  },
+  "gunmetal_grey": {
+   "label": "Оружейная сталь",
+   "hex": "#55585E"
+  },
+  "white": {
+   "label": "Белый",
+   "hex": "#FFFFFF"
+  }
+ }
+}

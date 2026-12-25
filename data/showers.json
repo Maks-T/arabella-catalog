@@ -1,0 +1,436 @@
+{
+ "meta": {
+  "note": "Все душевые одним списком. source=parts: тип под сборку, узлы в shower-types.json по type_id. source=kit: готовый комплект, состав и пределы в shower-kits.json по kit_id и form. scheme: line прямая, corner угловая, ushaped П-образная, door в проём, bath у ванны, round радиус и трапеция, free перегородка. opening: swing, sliding, fold, none.",
+  "count": 50
+ },
+ "items": [
+  {
+   "id": "shower-1",
+   "source": "parts",
+   "type_id": 1,
+   "title": "П-образная, одна дверь",
+   "scheme": "ushaped",
+   "opening": "swing"
+  },
+  {
+   "id": "shower-2",
+   "source": "parts",
+   "type_id": 2,
+   "title": "Угловая, дверь на неподвижном стекле",
+   "scheme": "corner",
+   "opening": "swing"
+  },
+  {
+   "id": "shower-3",
+   "source": "parts",
+   "type_id": 3,
+   "title": "Угловая, дверь от стены",
+   "scheme": "corner",
+   "opening": "swing"
+  },
+  {
+   "id": "shower-4",
+   "source": "parts",
+   "type_id": 4,
+   "title": "П-образная, две двери",
+   "scheme": "ushaped",
+   "opening": "swing"
+  },
+  {
+   "id": "shower-5",
+   "source": "parts",
+   "type_id": 5,
+   "title": "Две двери-гармошки в проём",
+   "scheme": "door",
+   "opening": "fold"
+  },
+  {
+   "id": "shower-6",
+   "source": "parts",
+   "type_id": 6,
+   "title": "Прямая: дверь от стены и неподвижное стекло",
+   "scheme": "line",
+   "opening": "swing"
+  },
+  {
+   "id": "shower-7",
+   "source": "parts",
+   "type_id": 7,
+   "title": "Две распашные двери в проём",
+   "scheme": "door",
+   "opening": "swing"
+  },
+  {
+   "id": "shower-8",
+   "source": "parts",
+   "type_id": 8,
+   "title": "Радиусная, одна дверь",
+   "scheme": "round",
+   "opening": "swing"
+  },
+  {
+   "id": "shower-9",
+   "source": "parts",
+   "type_id": 9,
+   "title": "Трапеция, две двери",
+   "scheme": "round",
+   "opening": "swing"
+  },
+  {
+   "id": "shower-10",
+   "source": "parts",
+   "type_id": 10,
+   "title": "Прямая: дверь между двумя неподвижными стёклами",
+   "scheme": "line",
+   "opening": "swing"
+  },
+  {
+   "id": "shower-11",
+   "source": "parts",
+   "type_id": 11,
+   "title": "Трапеция, одна дверь",
+   "scheme": "round",
+   "opening": "swing"
+  },
+  {
+   "id": "shower-12",
+   "source": "parts",
+   "type_id": 12,
+   "title": "Угловая: дверь от стены и боковое стекло",
+   "scheme": "corner",
+   "opening": "swing"
+  },
+  {
+   "id": "shower-13",
+   "source": "parts",
+   "type_id": 13,
+   "title": "Неподвижная перегородка у стены",
+   "scheme": "free",
+   "opening": "none"
+  },
+  {
+   "id": "shower-14",
+   "source": "parts",
+   "type_id": 14,
+   "title": "Отдельно стоящая перегородка",
+   "scheme": "free",
+   "opening": "none"
+  },
+  {
+   "id": "shower-15",
+   "source": "parts",
+   "type_id": 15,
+   "title": "Одна распашная дверь в проём",
+   "scheme": "door",
+   "opening": "swing"
+  },
+  {
+   "id": "shower-16",
+   "source": "parts",
+   "type_id": 16,
+   "title": "П-образная, дверь на боковом стекле",
+   "scheme": "ushaped",
+   "opening": "swing"
+  },
+  {
+   "id": "shower-17",
+   "source": "parts",
+   "type_id": 17,
+   "title": "Угловая, две двери",
+   "scheme": "corner",
+   "opening": "swing"
+  },
+  {
+   "id": "shower-18",
+   "source": "parts",
+   "type_id": 18,
+   "title": "Дверь-гармошка в проём",
+   "scheme": "door",
+   "opening": "fold"
+  },
+  {
+   "id": "shower-19",
+   "source": "parts",
+   "type_id": 19,
+   "title": "Угловая рядом с ванной",
+   "scheme": "bath",
+   "opening": "swing"
+  },
+  {
+   "id": "shower-20",
+   "source": "parts",
+   "type_id": 20,
+   "title": "Радиусная, две двери",
+   "scheme": "round",
+   "opening": "swing"
+  },
+  {
+   "id": "shower-21",
+   "source": "parts",
+   "type_id": 21,
+   "title": "Дверь и стекло рядом с ванной",
+   "scheme": "bath",
+   "opening": "swing"
+  },
+  {
+   "id": "shower-22",
+   "source": "parts",
+   "type_id": 22,
+   "title": "Прямая, две двери",
+   "scheme": "line",
+   "opening": "swing"
+  },
+  {
+   "id": "kit-A-SF90-H-corner",
+   "source": "kit",
+   "kit_id": "A-SF90-H",
+   "form": "corner",
+   "title": "Раздвижная, угловая",
+   "scheme": "corner",
+   "opening": "sliding"
+  },
+  {
+   "id": "kit-A-SF90-S-corner",
+   "source": "kit",
+   "kit_id": "A-SF90-S",
+   "form": "corner",
+   "title": "Раздвижная, угловая",
+   "scheme": "corner",
+   "opening": "sliding"
+  },
+  {
+   "id": "kit-A-SF180-P1-line",
+   "source": "kit",
+   "kit_id": "A-SF180-P1",
+   "form": "line",
+   "title": "Раздвижная, прямая",
+   "scheme": "line",
+   "opening": "sliding"
+  },
+  {
+   "id": "kit-A-S001-180-line",
+   "source": "kit",
+   "kit_id": "A-S001-180",
+   "form": "line",
+   "title": "Раздвижная, прямая",
+   "scheme": "line",
+   "opening": "sliding"
+  },
+  {
+   "id": "kit-A-B-EN-180-line",
+   "source": "kit",
+   "kit_id": "A-B-EN-180",
+   "form": "line",
+   "title": "Раздвижная, прямая",
+   "scheme": "line",
+   "opening": "sliding"
+  },
+  {
+   "id": "kit-A-B-EN-90-corner",
+   "source": "kit",
+   "kit_id": "A-B-EN-90",
+   "form": "corner",
+   "title": "Раздвижная, угловая",
+   "scheme": "corner",
+   "opening": "sliding"
+  },
+  {
+   "id": "kit-A-S001S-180-line",
+   "source": "kit",
+   "kit_id": "A-S001S-180",
+   "form": "line",
+   "title": "Раздвижная, прямая",
+   "scheme": "line",
+   "opening": "sliding"
+  },
+  {
+   "id": "kit-A-S001S-90-corner",
+   "source": "kit",
+   "kit_id": "A-S001S-90",
+   "form": "corner",
+   "title": "Раздвижная, угловая",
+   "scheme": "corner",
+   "opening": "sliding"
+  },
+  {
+   "id": "kit-A-SF180-A1-door",
+   "source": "kit",
+   "kit_id": "A-SF180-A1",
+   "form": "door",
+   "title": "Распашная дверь с подъёмом, в проём",
+   "scheme": "door",
+   "opening": "swing"
+  },
+  {
+   "id": "kit-A-S012S-W2G-door",
+   "source": "kit",
+   "kit_id": "A-S012S-W2G",
+   "form": "door",
+   "title": "Распашная дверь с подъёмом, в проём",
+   "scheme": "door",
+   "opening": "swing"
+  },
+  {
+   "id": "kit-A-S012S-G2G-door",
+   "source": "kit",
+   "kit_id": "A-S012S-G2G",
+   "form": "door",
+   "title": "Распашной экран на ванну",
+   "scheme": "bath",
+   "opening": "swing"
+  },
+  {
+   "id": "kit-A-B-S-1-corner",
+   "source": "kit",
+   "kit_id": "A-B-S-1",
+   "form": "corner",
+   "title": "Раздвижная, угловая",
+   "scheme": "corner",
+   "opening": "sliding"
+  },
+  {
+   "id": "kit-A-B-S-1-line",
+   "source": "kit",
+   "kit_id": "A-B-S-1",
+   "form": "line",
+   "title": "Раздвижная, прямая",
+   "scheme": "line",
+   "opening": "sliding"
+  },
+  {
+   "id": "kit-A-B-S-2-p165-corner",
+   "source": "kit",
+   "kit_id": "A-B-S-2-p165",
+   "form": "corner",
+   "title": "Раздвижная, угловая",
+   "scheme": "corner",
+   "opening": "sliding"
+  },
+  {
+   "id": "kit-A-B-S-2-p165-line",
+   "source": "kit",
+   "kit_id": "A-B-S-2-p165",
+   "form": "line",
+   "title": "Раздвижная, прямая",
+   "scheme": "line",
+   "opening": "sliding"
+  },
+  {
+   "id": "kit-A-B-S-2-866A-p166-line",
+   "source": "kit",
+   "kit_id": "A-B-S-2-866A-p166",
+   "form": "line",
+   "title": "Раздвижная, прямая",
+   "scheme": "line",
+   "opening": "sliding"
+  },
+  {
+   "id": "kit-A-B-S-4-corner",
+   "source": "kit",
+   "kit_id": "A-B-S-4",
+   "form": "corner",
+   "title": "Раздвижная, угловая",
+   "scheme": "corner",
+   "opening": "sliding"
+  },
+  {
+   "id": "kit-A-B-S-4-line",
+   "source": "kit",
+   "kit_id": "A-B-S-4",
+   "form": "line",
+   "title": "Раздвижная, прямая",
+   "scheme": "line",
+   "opening": "sliding"
+  },
+  {
+   "id": "kit-A-B-S-5-corner",
+   "source": "kit",
+   "kit_id": "A-B-S-5",
+   "form": "corner",
+   "title": "Раздвижная, угловая",
+   "scheme": "corner",
+   "opening": "sliding"
+  },
+  {
+   "id": "kit-A-B-S-5-line",
+   "source": "kit",
+   "kit_id": "A-B-S-5",
+   "form": "line",
+   "title": "Раздвижная, прямая",
+   "scheme": "line",
+   "opening": "sliding"
+  },
+  {
+   "id": "kit-A-S001-90-corner",
+   "source": "kit",
+   "kit_id": "A-S001-90",
+   "form": "corner",
+   "title": "Раздвижная, угловая",
+   "scheme": "corner",
+   "opening": "sliding"
+  },
+  {
+   "id": "kit-A-AL8620A-M01-1-line",
+   "source": "kit",
+   "kit_id": "A-AL8620A-M01.1",
+   "form": "line",
+   "title": "Раздвижная, прямая",
+   "scheme": "line",
+   "opening": "sliding"
+  },
+  {
+   "id": "kit-A-AL8620A-M01-2-corner",
+   "source": "kit",
+   "kit_id": "A-AL8620A-M01.2",
+   "form": "corner",
+   "title": "Раздвижная, угловая",
+   "scheme": "corner",
+   "opening": "sliding"
+  },
+  {
+   "id": "kit-A-AL8620A-M01-3-corner",
+   "source": "kit",
+   "kit_id": "A-AL8620A-M01.3",
+   "form": "corner",
+   "title": "Раздвижная, угловая",
+   "scheme": "corner",
+   "opening": "sliding"
+  },
+  {
+   "id": "kit-A-BX-3100-Set-1-corner",
+   "source": "kit",
+   "kit_id": "A-BX-3100.Set-1",
+   "form": "corner",
+   "title": "Раздвижная, угловая",
+   "scheme": "corner",
+   "opening": "sliding"
+  },
+  {
+   "id": "kit-A-BX-3100-Set-2-line",
+   "source": "kit",
+   "kit_id": "A-BX-3100.Set-2",
+   "form": "line",
+   "title": "Раздвижная, прямая",
+   "scheme": "line",
+   "opening": "sliding"
+  },
+  {
+   "id": "kit-A-BX-3100-Set-3-ushaped",
+   "source": "kit",
+   "kit_id": "A-BX-3100.Set-3",
+   "form": "ushaped",
+   "title": "Раздвижная, П-образная",
+   "scheme": "ushaped",
+   "opening": "sliding"
+  },
+  {
+   "id": "kit-A-BX-3100-Set-4-corner",
+   "source": "kit",
+   "kit_id": "A-BX-3100.Set-4",
+   "form": "corner",
+   "title": "Раздвижная, угловая",
+   "scheme": "corner",
+   "opening": "sliding"
+  }
+ ]
+}
