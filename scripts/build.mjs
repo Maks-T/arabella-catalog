@@ -32,6 +32,14 @@ for (const type of ui.types) {
     }
   }
 }
+const models = await readJson('m3d/models.json');
+const profiles = await readJson('m3d/profiles.json');
+const files = new Set(await readdir(path.join(site, 'm3d')));
+for (const [id, model] of Object.entries(models)) {
+  if (!ids.has(id)) errors.push(`3D-модель ${id}: нет такого товара`);
+  if (!files.has(`${model.file}.json`)) errors.push(`3D-модель ${id}: нет файла m3d/${model.file}.json`);
+  if (model.profile && !profiles[model.file]) errors.push(`3D-модель ${id}: нет разреза в m3d/profiles.json`);
+}
 if (errors.length) {
   console.error(`Сборка остановлена, ошибок: ${errors.length}\n${errors.slice(0, 20).join('\n')}`);
   process.exit(1);
@@ -46,4 +54,4 @@ await writeFile(
   path.join(dist, 'catalog-build.json'),
   `${JSON.stringify({ app: 'arabella-catalog', items: items.length, types: ui.types.length }, null, 2)}\n`,
 );
-console.log(`Готово: ${items.length} артикулов, ${ui.types.length} типов душевых, папка dist/`);
+console.log(`Готово: ${items.length} артикулов, ${ui.types.length} типов душевых, ${Object.keys(models).length} 3D-моделей, папка dist/`);

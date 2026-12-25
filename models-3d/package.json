@@ -1,0 +1,13 @@
+{
+  "name": "hardware-models",
+  "private": true,
+  "type": "module",
+  "dependencies": {
+    "three": "0.180.0",
+    "@gltf-transform/core": "4.5.1",
+    "@gltf-transform/extensions": "4.5.1",
+    "@gltf-transform/functions": "4.5.1",
+    "meshoptimizer": "0.25.0",
+    "manifold-3d": "4.0.0"
+  }
+}
