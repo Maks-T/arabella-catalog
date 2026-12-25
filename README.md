@@ -41,6 +41,10 @@ npm run deploy      # собрать и выложить в ветку deploy/ca
 Модели строит `models-3d/build.mjs` из чертежей PDF: `cd models-3d && npm install && node build.mjs drawings out`. В `out/view` GLB без сжатия для сайта, в `out/glb` сжатые для showers-3d.
 `site/lib/three-viewer.min.js` собран из three 0.180 (лицензия MIT): `models-3d/three-viewer.entry.js`, `npx esbuild three-viewer.entry.js --bundle --minify --format=esm`.
 
+Студийные картинки в `site/m3d/pic/` рендерит `models-3d/studio.py` из тех же моделей. У товаров с картинкой в `models.json` стоит `"pic": true`.
+
+Вкладка «Стекло» показывает чертёж выреза из PDF (`im.cutout` в `items.json`).
+
 Кнопка «Датасет для 3D-модели» (`site/dataset.js`) собирает по любой детали zip: фото, чертежи SVG и PNG, размеры, задание для ИИ и готовую модель, если она есть.
 
 Векторные чертежи для просмотра лежат в `site/vec/` и загружаются по одному файлу при открытии чертежа.

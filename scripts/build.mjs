@@ -35,9 +35,11 @@ for (const type of ui.types) {
 const models = await readJson('m3d/models.json');
 const profiles = await readJson('m3d/profiles.json');
 const files = new Set(await readdir(path.join(site, 'm3d')));
+const pics = new Set(await readdir(path.join(site, 'm3d/pic')).catch(() => []));
 for (const [id, model] of Object.entries(models)) {
   if (!ids.has(id)) errors.push(`3D-модель ${id}: нет такого товара`);
   if (!files.has(`${model.file}.json`)) errors.push(`3D-модель ${id}: нет файла m3d/${model.file}.json`);
+  if (model.pic && !pics.has(`${id}.webp`)) errors.push(`3D-модель ${id}: нет картинки m3d/pic/${id}.webp`);
   if (model.profile && !profiles[model.file]) errors.push(`3D-модель ${id}: нет разреза в m3d/profiles.json`);
 }
 if (errors.length) {
