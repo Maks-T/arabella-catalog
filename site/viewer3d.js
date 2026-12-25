@@ -3,7 +3,12 @@ import * as T from './lib/three-viewer.min.js';
 
 const get = (u) => fetch(u).then((r) => { if (!r.ok) throw new Error(u); return r.json(); });
 export const unpack = (b64) => Uint8Array.from(atob(b64), (c) => c.charCodeAt(0));
-export const modelFile = async (file) => unpack((await get(`m3d/${file}.json`)).glb);
+const packs = {}; // модели лежат по 6 штук в m3d/k<номер>.json
+export const modelFile = async ({ k, file }) => {
+  const pack = (packs[k] ??= get(`m3d/k${k}.json`));
+  pack.catch(() => delete packs[k]);
+  return unpack((await pack)[file]);
+};
 let profiles;
 export const profile = async (file) => (await (profiles ??= get('m3d/profiles.json')))[file];
 
@@ -26,7 +31,7 @@ function setup() {
     renderer, scene, cam, orbit, need: 0,
     metal: mat({ metalness: 1 }),
     glass: mat({ color: '#8fd0cf', roughness: 0.05, transparent: true, opacity: 0.32, depthWrite: false }),
-    own: { magnet: mat({ color: '#4b4c4e', roughness: 0.6 }), pvc_grey: mat({ color: '#9aa0a6', roughness: 0.6 }), pvc: mat({ color: '#8c9df0', roughness: 0.25, transparent: true, opacity: 0.6, side: T.DoubleSide, depthWrite: false }) },
+    own: { crystal: mat({ color: '#a9ddd0', roughness: 0.03, transparent: true, opacity: 0.45, side: T.DoubleSide, depthWrite: false }), magnet: mat({ color: '#4b4c4e', roughness: 0.6 }), pvc_grey: mat({ color: '#9aa0a6', roughness: 0.6 }), pvc: mat({ color: '#8c9df0', roughness: 0.25, transparent: true, opacity: 0.6, side: T.DoubleSide, depthWrite: false }) },
   };
   orbit.addEventListener('change', draw);
 }
@@ -34,9 +39,10 @@ function setup() {
 const draw = () => { if (!v.need) v.need = requestAnimationFrame(() => { v.need = 0; if (v.orbit.update()) draw(); v.renderer.render(v.scene, v.cam); }); };
 
 const cache = new Map();
-async function load(file) {
+async function load(spec) {
+  const { file } = spec;
   if (!cache.has(file)) {
-    const p = modelFile(file).then((bin) => new T.GLTFLoader().parseAsync(bin.buffer, ''));
+    const p = modelFile(spec).then((bin) => new T.GLTFLoader().parseAsync(bin.buffer, ''));
     cache.set(file, p);
     p.catch(() => cache.delete(file));
   }
@@ -61,16 +67,17 @@ function extrude(parts, length) {
 function makePane(spec, length) {
   const [x0, x1, y0, y1] = length ? [...spec.pane, -length, 0] : spec.pane;
   const pts = [[x0, y0], [x1, y0], [x1, y1], [x0, y1]];
-  if (spec.cut) { const [x, a, b] = spec.cut; pts.splice(2, 0, [x1, a], [x, a], [x, b], [x1, b]); }
+  if (spec.cutp) pts.splice(2, 0, ...spec.cutp);
+  else if (spec.cut) { const [x, a, b] = spec.cut; pts.splice(2, 0, [x1, a], [x, a], [x, b], [x1, b]); }
   const s = new T.Shape(pts.map((p) => new T.Vector2(...p)));
-  if (spec.hole) s.holes.push(new T.Path().absarc(...spec.hole, 0, Math.PI * 2, true));
-  const m = new T.Mesh(new T.ExtrudeGeometry(s, { depth: 8, bevelEnabled: false, curveSegments: 40 }).translate(0, 0, -4).scale(0.001, 0.001, 0.001), v.glass);
+  for (const [x, y, r, len = 0] of spec.holes ?? (spec.hole ? [spec.hole] : [])) s.holes.push(new T.Path().absarc(x, y - len / 2, r, 0, Math.PI, true).absarc(x, y + len / 2, r, Math.PI, 0, true).closePath()); // len: вертикальная прорезь
+  const m = new T.Mesh(new T.ExtrudeGeometry(s, { depth: spec.pt ?? 8, bevelEnabled: false, curveSegments: 40 }).translate(0, 0, -(spec.pt ?? 8) / 2).scale(0.001, 0.001, 0.001), v.glass);
   if (spec.at) m.position.set(spec.at[0] / 1000, 0, spec.at[1] / 1000);
   m.rotation.y = ((spec.turn ?? 0) * Math.PI) / 180;
   return m;
 }
-// Первое стекло и, если есть, второе (pane2), неподвижное
-const makePanes = (spec, length) => [spec, spec.pane2].filter((s) => s?.pane).map((s) => makePane(s, length));
+// Первое стекло и, если есть, неподвижные pane2 и pane3
+const makePanes = (spec, length) => [spec, spec.pane2, spec.pane3].filter((s) => s?.pane).map((s) => makePane(s, length));
 // Виды для архива. Первые четыре идут в порядке, который ждут генераторы по нескольким видам
 const VIEWS = [['1-front', [0, 0, 1]], ['2-left', [-1, 0, 0]], ['3-back', [0, 0, -1]], ['4-right', [1, 0, 0]], ['5-top', [0, 1, 0.001]], ['6-bottom', [0, -1, 0.001]]];
 
@@ -139,7 +146,7 @@ export async function mount(host, spec) {
         if (spec.swing) turn(0);
         for (const [n, d] of VIEWS) await snap(n, d, true);
         await snap('7-three-quarter', spec.photo);
-        if (spec.swing) for (const a of [45, 90, -90]) { turn(a); await snap(`door-${a < 0 ? 'minus-' : ''}${Math.abs(a)}`, spec.photo); }
+        if (spec.swing) for (const a of [45, 90, -90].filter((x) => x >= (spec.range?.[0] ?? -90) && x <= (spec.range?.[1] ?? 90))) { turn(a); await snap(`door-${a < 0 ? 'minus-' : ''}${Math.abs(a)}`, spec.photo); }
       } finally {
         scene.background = null; metal.roughness = old.rough; metal.color.copy(old.color);
         if (spec.profile) await api.length(wasLen);
@@ -155,7 +162,7 @@ export async function mount(host, spec) {
 
   if (spec.profile) await api.length(300);
   else {
-    const m = await load(spec.file);
+    const m = await load(spec);
     root = m; panes = makePanes(spec);
     show(false);
   }

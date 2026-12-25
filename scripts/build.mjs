@@ -35,11 +35,15 @@ for (const type of ui.types) {
 const models = await readJson('m3d/models.json');
 const profiles = await readJson('m3d/profiles.json');
 const files = new Set(await readdir(path.join(site, 'm3d')));
-const pics = new Set(await readdir(path.join(site, 'm3d/pic')).catch(() => []));
+const packs = {};
+for (const name of files) if (/^[kp]\d+\.json$/.test(name)) packs[name] = await readJson(`m3d/${name}`);
 for (const [id, model] of Object.entries(models)) {
   if (!ids.has(id)) errors.push(`3D-модель ${id}: нет такого товара`);
-  if (!files.has(`${model.file}.json`)) errors.push(`3D-модель ${id}: нет файла m3d/${model.file}.json`);
-  if (model.pic && !pics.has(`${id}.webp`)) errors.push(`3D-модель ${id}: нет картинки m3d/pic/${id}.webp`);
+  if (!packs[`k${model.k}.json`]?.[model.file]) errors.push(`3D-модель ${id}: нет модели в m3d/k${model.k}.json`);
+  for (const kind of model.pic ?? '') {
+    const pic = id + { a: '', r: '-r', s: '-s' }[kind];
+    if (!packs[`p${model.k}.json`]?.[pic]) errors.push(`3D-модель ${id}: нет картинки ${pic} в m3d/p${model.k}.json`);
+  }
   if (model.profile && !profiles[model.file]) errors.push(`3D-модель ${id}: нет разреза в m3d/profiles.json`);
 }
 if (errors.length) {

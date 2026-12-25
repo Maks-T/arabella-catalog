@@ -34,6 +34,7 @@ const M = {
   plastic: mat('plastic', '#18191b', 0, 0.45),
   pvc: mat('pvc', '#9fb0f5', 0, 0.25, { transparent: true, opacity: 0.55, side: THREE.DoubleSide }),
   magnet: mat('magnet', '#4b4c4e', 0.2, 0.6),
+  crystal: mat('crystal', '#a9ddd0', 0, 0.02, { transparent: true, opacity: 0.45 }),
   pvcGrey: mat('pvc_grey', '#9aa0a6', 0, 0.6),
 };
 
@@ -110,7 +111,9 @@ function geometry(m) {
 const mesh = (m, material) => new THREE.Mesh(geometry(m), material);
 function group(name, ...c) { const g = new THREE.Group(); g.name = name; c.forEach((x) => g.add(x)); return g; }
 
+const only = process.env.ONLY && new RegExp(process.env.ONLY);
 async function save(sku, ...nodes) {
+  if (only && !only.test(sku)) return;
   const scene = group(sku, ...nodes);
   // У петли в файле есть клип open: дверь из закрытого положения на 90°
   const door = nodes.find((n) => n.name === 'door');
@@ -184,32 +187,14 @@ async function wallHinge(sku, screwSide, wall, { size = LEAF, notch = [HL - 30, 
   sweep(sku, [...halves.flatMap((q) => q.solids), doorPane], [wall, block]);
   await save(sku, group('door', ...halves.map((q) => q.node)), group('wall', mesh(wall, M.metal), mesh(block, M.metal)));
 }
-/* A-301, стекло-стена. Пластина 90 × 50, четыре отверстия */
-await wallHinge('A-301', -1, wallPlate(-25, 25, 45, [[-17, -35], [-17, 35], [17, -35], [17, 35]]));
-/* A-305, стекло-стена, пластина 89 × 49 смещена в сторону винтов: край вровень с корпусом петли */
-await wallHinge('A-305', 1, wallPlate(-10, 39, 44.5, [[33.5, -35], [33.5, 35], [18, 0]]));
-/* AX-301, цинковая: накладка 53 × 87, пластина 49 × 88, стена на 1 мм ближе */
-await wallHinge('AX-301', -1, wallPlate(-24.5, 24.5, 44, [[-17.5, -35], [-17.5, 35], [17.5, -35], [17.5, 35]], 16), { size: [53, 43.5, 28], notch: [HL - 28.5, 21.5], gap: 1 });
-/* A-303, стекло-стекло 180°. Между стёклами 4 мм, между накладками 6 мм; язык на неподвижной половине */
-{
-  const fixed = HL + 4, edge = HL - 1;
-  const door = [1, -1].map((side) => leaf({ edge, notch: [edge - 30.6, 23], sx: HL - 37, side, screws: side < 0 }));
-  const wall = [1, -1].map((side) => leaf({ edge: -fixed - 1, sx: -fixed - 37, side, screws: side < 0, flip: true }));
-  const x0 = fixed + 1 - 31.5;
-  // Язык и сердечник в вырезе неподвижного стекла
-  const tongue = box(x0, -22, -10, fixed + 1 + 5, 22, 10, 0.5).subtract(boxAt(fixed + 1, -30, G + 1, 40, 30, 20)).subtract(boxAt(fixed + 1, -30, -20, 40, 30, -G - 1))
-    .add(boxAt(fixed + 1, -22, -G - 1, fixed + 38, 22, G + 1));
-  sweep('A-303', [...door.flatMap((h) => h.solids), doorPane],
-    [...wall.flatMap((h) => h.solids), tongue, boxAt(fixed, -70, -G, fixed + 100, 70, G).subtract(boxAt(fixed - 1, -31, -9, fixed + 41, 31, 9))]);
-  await save('A-303', group('door', ...door.map((h) => h.node)), group('wall', ...wall.map((h) => h.node), mesh(tongue, M.metal)));
-}
+
 
 /* A-721, крепёж стекло-стена. Стена при x = 0, кромка стекла в 5 мм от неё, накладка 45 × 45 */
 {
   const Y = 22.5, z0 = G + 1, out = rrect(-45, -Y, 0, Y, [6, 0, 0, 6]);
   let body = plate(out, -z0 - 4, -z0, 0.4).add(box(-4, -Y, -z0 - 4, 0, Y, z0 - 0.3, 0.4));
-  // Отверстия Ø5 под стену в 5 мм от верха корпуса (по масштабу чертежа)
-  for (const y of [-15, 15]) body = body.subtract(lathe([[0, -1], [2.5, -1], [2.5, 2.4], [4.4, 4.1], [4.4, 5], [0, 5]], 32).rotate([0, -90, 0]).translate([0, y, 0]));
+  // Отверстия Ø5 под стену: ось в 7 мм от наружной стороны корпуса (подпись 3 мм от накладки 4 мм)
+  for (const y of [-15, 15]) body = body.subtract(lathe([[0, -1], [2.5, -1], [2.5, 2.4], [4.4, 4.1], [4.4, 5], [0, 5]], 32).rotate([0, -90, 0]).translate([0, y, 2]));
   const pad = ext(poly(rrect(-44.4, -Y + 0.6, -4.6, Y - 0.6, [5.4, 0, 0, 5.4])), 1);
   await save('A-721',
     group('front', mesh(pad.translate([0, 0, G]), M.rubber), mesh(plate(out, z0, z0 + 4, 0.5), M.metal)),
@@ -254,8 +239,8 @@ await wallHinge('AX-301', -1, wallPlate(-24.5, 24.5, 44, [[-17.5, -35], [-17.5, 
 
 /* A-907, упор штанги Ø19 в стену. Стена при x = 0, штанга уходит в −X */
 {
-  const RB = 14.75, P = [[0, 0], [17.2, 0], [17.5, 0.3], [17.5, 2]];
-  for (let k = 1; k <= 12; k++) { const t = (k * Math.PI) / 24; P.push([17.5 - 2.75 * Math.sin(t), 2 + 5.7 * (1 - Math.cos(t))]); }
+  const RB = 13.45, P = [[0, 0], [17.2, 0], [17.5, 0.3], [17.5, 2]];
+  for (let k = 1; k <= 12; k++) { const t = (k * Math.PI) / 24; P.push([17.5 - 4.05 * Math.sin(t), 2 + 5.7 * (1 - Math.cos(t))]); }
   for (let k = 0; k <= 6; k++) { const t = (k * Math.PI) / 12; P.push([RB - 2 + 2 * Math.cos(t), 38 + 2 * Math.sin(t)]); }
   P.push([0, 40]);
   const off = (m) => m.rotate([0, -90, 0]);
@@ -264,8 +249,8 @@ await wallHinge('AX-301', -1, wallPlate(-24.5, 24.5, 44, [[-17.5, -35], [-17.5, 
   const parts = [];
   for (const a of [45, 135]) {
     const at = (m) => m.rotate([0, 90, 0]).rotate([0, 0, a]).translate([0, 0, 29.5]);
-    b = b.subtract(at(rod(2.5, 8, 16, 32)));
-    parts.push(mesh(off(at(disc(2.45, 9.7, 13.9, 0.3, 32).subtract(hexCut(2.5, 11.5, 15)))), M.face));
+    b = b.subtract(at(rod(1.6, 8, 16, 32)));
+    parts.push(mesh(off(at(disc(1.55, 9.7, 12.8, 0.2, 32).subtract(hexCut(1.5, 11.5, 15)))), M.face));
   }
   await save('A-907', mesh(off(b), M.metal), mesh(off(insert), M.metal), ...parts);
 }
@@ -633,7 +618,7 @@ await seal('A-798', [1100, 2000, 3000], [[CrossSection.circle(9.5, 72).subtract(
 
 /* Штанги: 30 × 10 со стенкой 2 и 19 × 19 со стенкой 1,5, толщина из описания в каталоге */
 const tube = (w, h, t, r) => poly(rrect(-w / 2, -h / 2, w / 2, h / 2, [r, r, r, r])).subtract(poly(rrect(-w / 2 + t, -h / 2 + t, w / 2 - t, h / 2 - t, Array(4).fill(Math.max(0.3, r - t)))));
-await seal('A-B-ST-4200-1', [2200, 3000], [[tube(10, 30, 2, 2), M.metal, 'metal']]);
+await seal('A-B-ST-4200-1', [2200, 3000], [[tube(10, 30, 2, 0.4), M.metal, 'metal']]);
 await seal('A-S-19x19', [2000, 2200, 3000], [[tube(19, 19, 1.5, 1), M.metal, 'metal']]);
 
 /* A-M-15 под стекло 8 мм: дно у стены при x = 0, полки со скруглёнными краями */
@@ -900,4 +885,33 @@ const crest = (w, y0, h, t, z0, z1) => {
   await save('A-B-LS-216', mesh(b, M.metal), mesh(lathe(p, 40).translate([0, 9.9, 0]), M.rubber), ...k);
 }
 
+/* Семейства деталей: размеры в списках, описания для каталога уходят в specs.json */
+const specs = {};
+const spec = (sku, view, dims, est) => { specs[sku] = { ...view, dims, est }; };
+/** Вырез в стекле по чертежу: глубина d, половина высоты h; c = [от кромки, от оси, R] отверстия в углах; lip = [половина высоты, глубина] расширения у кромки; trap = [d1, h2, r] сужение; wide = половина высоты у кромки, если паз сужается к дуге c.
+    Точки в координатах [от кромки, y], снизу вверх */
+function cutOutline(d, h, { c, lip, trap, wide } = {}) {
+  const up = lip ? [[0, lip[0]], [lip[1], h]] : [[0, h]];
+  if (trap) {
+    const [d1, h2, r] = trap; up.push([d1, h], [d - r, h2 + r * 0.24]);
+    for (let i = 1; i <= 6; i++) { const t = (i * Math.PI) / 12; up.push([d - r + r * Math.sin(t), h2 - r + r * Math.cos(t)]); }
+  } else if (wide) {
+    // Касательная от точки у кромки к дуге
+    const [cx, , r] = c, L = Math.hypot(cx, wide), t0 = Math.atan2(wide, -cx) - Math.acos(r / L); up.length = 0; up.push([0, wide]);
+    for (let i = 0; i <= 16; i++) { const a = t0 * (1 - i / 16); up.push([cx + r * Math.cos(a), r * Math.sin(a)]); }
+  } else if (c) {
+    const [cx, cy, r] = c, a0 = Math.atan2(h - cy, -Math.sqrt(Math.max(0, r * r - (h - cy) ** 2)));
+    const a1 = cy === 0 ? 0 : Math.atan2(-Math.sqrt(Math.max(0, r * r - (d - cx) ** 2)), d - cx);
+    for (let i = 0; i <= 20; i++) { const a = a0 + ((a1 - a0) * i) / 20; up.push([cx + r * Math.cos(a), cy + r * Math.sin(a)]); }
+  } else up.push([d, h]);
+  return [...up.map(([x, y]) => [x, -y]), ...up.reverse()].filter(([x, y], i, l) => !i || Math.hypot(x - l[i - 1][0], y - l[i - 1][1]) > 0.02);
+}
+/** То же в осях стекла с кромкой x1: для поля cutp */
+const cutPath = (x1, ...a) => cutOutline(...a).map(([x, y]) => [+(x1 - x).toFixed(2), +y.toFixed(2)]);
+const K = { cutOutline, cutPath, M, G, Manifold, CrossSection, poly, ext, rod, disc, box, boxAt, rrect, plate, lathe, hexCut, mesh, group, save, spec, sweep, drill, onTop, onFront, seal, seal3, magnets, ribbon, middle, tube, along, profiles, contours, svgDir, biggest, SEAL, saddle, faceMount };
+for (const name of ['hinges', 'clamps', 'sections', 'bars', 'butt']) {
+  const make = await (await import(`./${name}.mjs`)).default(K);
+  if (make) await (await import(`./${name}-list.mjs`)).default(make);
+}
+await writeFile(`${outDir}/specs.json`, JSON.stringify(specs, null, 1));
 await writeFile(`${outDir}/profiles.json`, JSON.stringify(profiles));

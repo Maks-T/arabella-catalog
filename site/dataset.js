@@ -96,7 +96,7 @@ export async function dataset(q, by, spec, view) {
   }
   if (spec) {
     const { modelFile, profile } = await import('./viewer3d.js');
-    files.push([`example/${spec.file}.glb`, await modelFile(spec.file)]);
+    files.push([`example/${spec.file}.glb`, await modelFile(spec)]);
     if (spec.profile) files.push(['example/section.json', json(await profile(spec.file))]);
     if (view) files.push(...(await view.snapshots()).map(([n, d]) => [`example/views/${n}`, d]));
   }
