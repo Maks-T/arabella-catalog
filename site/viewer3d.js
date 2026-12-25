@@ -26,7 +26,7 @@ function setup() {
     renderer, scene, cam, orbit, need: 0,
     metal: mat({ metalness: 1 }),
     glass: mat({ color: '#8fd0cf', roughness: 0.05, transparent: true, opacity: 0.32, depthWrite: false }),
-    own: { pvc_grey: mat({ color: '#9aa0a6', roughness: 0.6 }), pvc: mat({ color: '#8c9df0', roughness: 0.25, transparent: true, opacity: 0.6, side: T.DoubleSide, depthWrite: false }) },
+    own: { magnet: mat({ color: '#4b4c4e', roughness: 0.6 }), pvc_grey: mat({ color: '#9aa0a6', roughness: 0.6 }), pvc: mat({ color: '#8c9df0', roughness: 0.25, transparent: true, opacity: 0.6, side: T.DoubleSide, depthWrite: false }) },
   };
   orbit.addEventListener('change', draw);
 }
@@ -47,33 +47,41 @@ async function load(file) {
 // Погонная деталь: разрез вытягивается на length мм, верхний срез в нуле
 function extrude(parts, length) {
   const g = new T.Group();
-  for (const { material, outline } of parts) {
-    const raw = new T.ExtrudeGeometry(new T.Shape(outline.map(([x, z]) => new T.Vector2(x / 1000, -z / 1000))), { depth: length / 1000, bevelEnabled: false });
+  const flat = (c) => c.map(([x, z]) => new T.Vector2(x / 1000, -z / 1000));
+  for (const { material, outline, holes = [] } of parts) {
+    const shape = new T.Shape(flat(outline));
+    shape.holes = holes.map((h) => new T.Path(flat(h)));
+    const raw = new T.ExtrudeGeometry(shape, { depth: length / 1000, bevelEnabled: false });
     raw.rotateX(-Math.PI / 2).translate(0, -length / 1000, 0);
     g.add(new T.Mesh(T.toCreasedNormals(raw, 0.25), v.own[material] ?? v.metal));
   }
   return g;
 }
-// Стекло 8 мм в плоскости Z = 0, размеры в мм
+// Стекло 8 мм в плоскости Z = 0, размеры в мм. at и turn ставят второе стекло на место: [x, z] и угол вокруг Y
 function makePane(spec, length) {
-  if (!spec.pane) return null;
-  const [x0, x1, y0, y1] = spec.profile ? [...spec.pane, -length, 0] : spec.pane;
+  const [x0, x1, y0, y1] = length ? [...spec.pane, -length, 0] : spec.pane;
   const pts = [[x0, y0], [x1, y0], [x1, y1], [x0, y1]];
   if (spec.cut) { const [x, a, b] = spec.cut; pts.splice(2, 0, [x1, a], [x, a], [x, b], [x1, b]); }
   const s = new T.Shape(pts.map((p) => new T.Vector2(...p)));
   if (spec.hole) s.holes.push(new T.Path().absarc(...spec.hole, 0, Math.PI * 2, true));
-  return new T.Mesh(new T.ExtrudeGeometry(s, { depth: 8, bevelEnabled: false, curveSegments: 40 }).translate(0, 0, -4).scale(0.001, 0.001, 0.001), v.glass);
+  const m = new T.Mesh(new T.ExtrudeGeometry(s, { depth: 8, bevelEnabled: false, curveSegments: 40 }).translate(0, 0, -4).scale(0.001, 0.001, 0.001), v.glass);
+  if (spec.at) m.position.set(spec.at[0] / 1000, 0, spec.at[1] / 1000);
+  m.rotation.y = ((spec.turn ?? 0) * Math.PI) / 180;
+  return m;
 }
+// Первое стекло и, если есть, второе (pane2), неподвижное
+const makePanes = (spec, length) => [spec, spec.pane2].filter((s) => s?.pane).map((s) => makePane(s, length));
 // Виды для архива. Первые четыре идут в порядке, который ждут генераторы по нескольким видам
 const VIEWS = [['1-front', [0, 0, 1]], ['2-left', [-1, 0, 0]], ['3-back', [0, 0, -1]], ['4-right', [1, 0, 0]], ['5-top', [0, 1, 0.001]], ['6-bottom', [0, -1, 0.001]]];
 
 /** Показать деталь в host. Возвращает управление: finish, glass, length, angle, swing, home, snapshots, close */
 export async function mount(host, spec) {
   if (!v) setup();
-  let root = null, pane = null, len = 300, angle = 0, anim = 0, dead = false;
+  let root = null, panes = [], glass = false, len = 300, angle = 0, anim = 0, dead = false;
   const size = () => { const { clientWidth: w, clientHeight: h } = host; if (!w || !h) return; v.renderer.setSize(w, h); v.cam.aspect = w / h; v.cam.updateProjectionMatrix(); draw(); };
   const watch = new ResizeObserver(size);
-  const free = (o) => { if (!o) return; o.removeFromParent(); if (spec.profile || o === pane) o.traverse((m) => m.geometry?.dispose()); };
+  const show = (on) => panes.forEach((p) => { p.visible = on; });
+  const free = (o) => { if (!o) return; o.removeFromParent(); if (spec.profile || panes.includes(o)) o.traverse((m) => m.geometry?.dispose()); };
   const stop = () => { cancelAnimationFrame(anim); anim = 0; };
 
   function look(dir, flat) {
@@ -81,7 +89,7 @@ export async function mount(host, spec) {
     cam.fov = flat ? 5 : 28;
     root.updateWorldMatrix(true, true);
     // Стекло в расчёт кадра не входит, чтобы деталь оставалась крупной
-    root.traverse((o) => { if (o.isMesh && o !== pane) box.union(one.setFromObject(o)); });
+    root.traverse((o) => { if (o.isMesh && !panes.includes(o)) box.union(one.setFromObject(o)); });
     // У длинной детали смотрим на верхний срез, а вдоль оси нужен только ближний торец
     if (spec.profile) { if (dir[1] === -1) box.max.y = box.min.y + 0.001; else box.min.y = Math.max(box.min.y, dir[1] === 1 ? -0.001 : -0.1); }
     const c = box.getCenter(new T.Vector3()), r = box.getSize(new T.Vector3()).length() / 2;
@@ -93,14 +101,14 @@ export async function mount(host, spec) {
   }
   const api = {
     finish(id) { const [c, r] = FIN[id] ?? FIN.chrome; v.metal.color.set(c); v.metal.roughness = r; v.metal.metalness = id === 'white' ? 0 : 1; draw(); },
-    glass(on) { if (pane) pane.visible = on; draw(); },
+    glass(on) { glass = on; show(on); draw(); },
     async length(mm) {
       len = mm;
-      const { parts } = await profile(spec.file), on = pane?.visible ?? false;
+      const { parts } = await profile(spec.file);
       if (dead || mm !== len) return;
-      free(root); free(pane);
+      free(root); panes.forEach(free);
       root = extrude(parts, mm); v.scene.add(root);
-      pane = makePane(spec, mm); if (pane) { pane.visible = on; v.scene.add(pane); }
+      panes = makePanes(spec, mm); show(glass); panes.forEach((p) => v.scene.add(p));
       draw();
     },
     // Дверь петли: узел door вращается вокруг своей оси Y
@@ -112,11 +120,11 @@ export async function mount(host, spec) {
       anim = requestAnimationFrame(step);
     },
     home: () => look(spec.photo),
-    close() { if (dead) return; dead = true; stop(); watch.disconnect(); free(root); free(pane); v.renderer.domElement.remove(); },
+    close() { if (dead) return; dead = true; stop(); watch.disconnect(); free(root); panes.forEach(free); v.renderer.domElement.remove(); },
     /** Виды детали [[имя, Uint8Array]]: матовый металл без бликов, ровный фон */
     async snapshots() {
       stop();
-      const { renderer, scene, cam, orbit, metal } = v, out = [], was = angle, wasLen = len, on = pane?.visible;
+      const { renderer, scene, cam, orbit, metal } = v, out = [], was = angle, wasLen = len;
       const old = { pos: cam.position.clone(), tgt: orbit.target.clone(), rough: metal.roughness, color: metal.color.clone(), ratio: renderer.getPixelRatio() };
       const snap = async (name, dir, flat) => {
         look(dir, flat); renderer.render(scene, cam);
@@ -127,7 +135,7 @@ export async function mount(host, spec) {
         renderer.setPixelRatio(1); renderer.setSize(1024, 1024, false); cam.aspect = 1;
         scene.background = new T.Color('#eef0f2'); metal.roughness = 0.6; metal.color.set('#9ea3a9');
         if (spec.profile) await api.length(100);
-        if (pane) pane.visible = false;
+        show(false);
         if (spec.swing) turn(0);
         for (const [n, d] of VIEWS) await snap(n, d, true);
         await snap('7-three-quarter', spec.photo);
@@ -135,7 +143,7 @@ export async function mount(host, spec) {
       } finally {
         scene.background = null; metal.roughness = old.rough; metal.color.copy(old.color);
         if (spec.profile) await api.length(wasLen);
-        if (pane) pane.visible = on;
+        show(glass);
         if (spec.swing) turn(was);
         renderer.setPixelRatio(old.ratio); size(); look(spec.photo);
         cam.position.copy(old.pos); orbit.target.copy(old.tgt); orbit.update(); draw();
@@ -148,12 +156,12 @@ export async function mount(host, spec) {
   if (spec.profile) await api.length(300);
   else {
     const m = await load(spec.file);
-    root = m; pane = makePane(spec);
-    if (pane) pane.visible = false;
+    root = m; panes = makePanes(spec);
+    show(false);
   }
   // Пока модель грузилась, карточку могли закрыть
-  if (!host.isConnected) { dead = true; if (spec.profile) { free(root); free(pane); } return null; }
-  if (!spec.profile) { v.scene.add(root); if (pane) ((spec.swing && root.getObjectByName('door')) || v.scene).add(pane); turn(0); }
+  if (!host.isConnected) { dead = true; if (spec.profile) { free(root); panes.forEach(free); } return null; }
+  if (!spec.profile) { v.scene.add(root); panes.forEach((p, i) => ((spec.swing && !i && root.getObjectByName('door')) || v.scene).add(p)); turn(0); }
   host.append(v.renderer.domElement); size(); watch.observe(host); look(spec.photo);
   return api;
 }

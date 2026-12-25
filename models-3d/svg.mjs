@@ -1,6 +1,6 @@
 // Контуры из векторных чертежей PDF: путь SVG -> точки в единицах чертежа
 import { readFileSync } from 'node:fs';
-export function contours(file, steps = 8) {
+export function contours(file, steps = 8, min = 2) {
   const t = readFileSync(file, 'utf8').replace(/<defs>[\s\S]*?<\/defs>/g, '');
   return [...t.matchAll(/<path ([^>]*?)\/>/g)].map((m) => {
     const d = m[1].match(/ d="([^"]*)"/)[1];
@@ -22,6 +22,6 @@ export function contours(file, steps = 8) {
         p = [v[4], v[5]];
       }
     }
-    return subs.filter((c) => c.length > 2).map((c) => c.map((q) => at(...q)));
+    return subs.filter((c) => c.length > min).map((c) => c.map((q) => at(...q)));
   });
 }

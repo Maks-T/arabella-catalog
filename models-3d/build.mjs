@@ -33,6 +33,7 @@ const M = {
   rubber: mat('rubber', '#202224', 0, 0.85),
   plastic: mat('plastic', '#18191b', 0, 0.45),
   pvc: mat('pvc', '#9fb0f5', 0, 0.25, { transparent: true, opacity: 0.55, side: THREE.DoubleSide }),
+  magnet: mat('magnet', '#4b4c4e', 0.2, 0.6),
   pvcGrey: mat('pvc_grey', '#9aa0a6', 0, 0.6),
 };
 
@@ -129,53 +130,139 @@ async function save(sku, ...nodes) {
   console.log(sku, bb.toArray().map((x) => x.toFixed(1)).join(' x '), 'mm', sizes.map((s) => `${(s / 1024).toFixed(1)} KB`).join(' / '));
 }
 
-/* A-301, петля стекло-стена. Ось вращения в нуле, кромка стекла при x = +10, стена при x = +20.
-   Места оси на чертеже нет: 10 мм — середина диапазона, где корпус не задевает пластину и сухарь */
-{
-  const L = 10, W = 56, H = 45, FACE = 16;
-  const doorSolids = [], wallSolids = [];
-  const xs = L - 37;
-  const half = (s) => {
-    const outline = rrect(L - W, -H, L, H, [4.5, 0, 0, 4.5]);
-    const inner = rrect(L - W + 4.6, -H + 4.6, L - 4.6, H - 4.6, [0, 0, 0, 0]);
-    let b = Manifold.hull([ext(poly(outline), 3), ext(poly(inner), 5)]);
-    b = b.subtract(boxAt(L - 30, -22.7, -1, L + 1, 22.7, 9));
-    let pad = ext(poly(rrect(L - W + 1, -H + 1, L - 1, H - 1, [4, 0, 0, 4])), 1).subtract(boxAt(L - 31, -23.7, -1, L + 1, 23.7, 9));
-    const items = [];
-    if (s < 0) {
-      for (const y of [-28.5, 28.5]) {
-        b = b.subtract(rod(5.75, 3.4, 9, 48).translate([xs, y, 0]));
-        const screw = disc(5.4, 3, 4.7, 0.4, 48).subtract(hexCut(5, 3.6, 9)).translate([xs, y, 0]);
-        items.push(screw);
-      }
-    }
-    const put = (m) => (s > 0 ? m : m.mirror([0, 0, 1]));
-    doorSolids.push(put(b.translate([0, 0, G + 1])), put(pad.translate([0, 0, G])));
-    return group(s > 0 ? 'front' : 'back',
-      mesh(put(pad.translate([0, 0, G])), M.rubber),
-      mesh(put(b.translate([0, 0, G + 1])), M.metal),
-      ...items.map((i) => mesh(put(i.translate([0, 0, G + 1])), M.face)));
-  };
-  // Монтажная пластина: контур в (z, y), толщина 4 вдоль X
-  let wall = plate(rrect(-25, -45, 25, 45, [5, 5, 5, 5]), 0, 4, 0.4);
-  for (const z of [-17, 17]) for (const y of [-35, 35])
-    wall = wall.subtract(lathe([[0, -1], [5, -1], [5, 0], [2.6, 2.4], [2.6, 5], [0, 5]], 32).translate([z, y, 0]));
+/* Петли серии 300: одна дверная половина на всех, ось вращения в нуле, стекло двери уходит в −X.
+   Места оси на чертеже нет: 10 мм от кромки стекла — середина диапазона, где корпус не задевает ответную часть */
+const HL = 10, HW = 56, HH = 45;
+/** Накладка петли. edge: край корпуса, notch: вырез под язык [край x, полувысота], sx: винты, side: +1 перед, −1 зад */
+function leaf({ edge, notch, sx, side, screws, flip = false }) {
+  const outline = rrect(edge - HW, -HH, edge, HH, [4.5, 0, 0, 4.5]);
+  const inner = rrect(edge - HW + 4.6, -HH + 4.6, edge - 4.6, HH - 4.6, [0, 0, 0, 0]);
+  let b = Manifold.hull([ext(poly(outline), 3), ext(poly(inner), 5)]);
+  let pad = ext(poly(rrect(edge - HW + 1, -HH + 1, edge - 1, HH - 1, [4, 0, 0, 4])), 1);
+  if (notch) {
+    const [x, h] = notch;
+    b = b.subtract(boxAt(x, -h, -1, edge + 1, h, 9));
+    pad = pad.subtract(boxAt(x - 1, -h - 1, -1, edge + 1, h + 1, 9));
+  }
+  const items = [];
+  if (screws) for (const y of [-28.5, 28.5]) {
+    b = b.subtract(rod(5.75, 3.4, 9, 48).translate([sx, y, 0]));
+    items.push(disc(5.4, 3, 4.7, 0.4, 48).subtract(hexCut(5, 3.6, 9)).translate([sx, y, 0]));
+  }
+  // flip: ответная половина, стекло уходит в +X
+  const put = (m, z) => { const k = m.translate([0, 0, z]), f = side > 0 ? k : k.mirror([0, 0, 1]); return flip ? f.mirror([1, 0, 0]) : f; };
+  const [P, B, I] = [put(pad, G), put(b, G + 1), items.map((i) => put(i, G + 1))];
+  return { solids: [P, B], node: group(side > 0 ? 'front' : 'back', mesh(P, M.rubber), mesh(B, M.metal), ...I.map((i) => mesh(i, M.face))) };
+}
+/** Стекло двери с вырезом 41 × 62 */
+const doorPane = boxAt(HL - 100, -70, -G, HL, 70, G).subtract(boxAt(HL - 41, -31, -9, HL + 1, 31, 9));
+/** Дверь от −90° до 90°: пересечения корпуса и стекла с неподвижной частью быть не должно */
+function sweep(sku, door, wall) {
+  let worst = 0;
+  for (let a = -90; a <= 90; a += 5) for (const d of door) for (const w of wall)
+    worst = Math.max(worst, d.rotate([0, a, 0]).intersect(w).volume());
+  console.log(`${sku}: наибольшее пересечение при повороте двери`, worst.toFixed(3), 'мм³');
+}
+/** Стенная пластина толщиной 4: контур в (z, y), лицевая сторона смотрит на стекло; стена при x = 20 */
+const FACE = 16;
+const toWall = (m) => m.rotate([0, 90, 0]).translate([FACE, 0, 0]);
+const sink = (z, y) => lathe([[0, -1], [5, -1], [5, 0], [2.6, 2.4], [2.6, 5], [0, 5]], 32).translate([z, y, 0]);
+function wallPlate(z0, z1, h, holes) {
+  // После поворота z пластины становится −Z сцены
+  let wall = plate(rrect(-z1, -h, -z0, h, [5, 5, 5, 5]), 0, 4, 0.4);
+  for (const [z, y] of holes) wall = wall.subtract(sink(-z, y));
   for (const y of [-16.5, 16.5])
     wall = wall.subtract(rod(5, 2, 5, 32).translate([0, y, 0])).add(disc(4.6, 1.5, 3.6, 0.3, 32).subtract(hexCut(5, 2.4, 5)).translate([0, y, 0]));
-  // z-пластины -> x; лицевая сторона (z=0) смотрит на стекло
-  const toX = (m) => m.rotate([0, 90, 0]).translate([FACE, 0, 0]);
+  return toWall(wall);
+}
+async function wallHinge(sku, screwSide, wall) {
   const block = box(FACE - 32.3, -21.75, -10, FACE + 0.5, 21.75, 10, 0.6);
-  wallSolids.push(toX(wall), block);
-  const doorParts = [half(1), half(-1)];
-  // Дверь от -90° до 90°: пересечения корпуса и стекла с деталями на стене быть не должно
-  const pane = boxAt(L - 100, -70, -G, L, 70, G).subtract(boxAt(L - 41, -31, -9, L + 1, 31, 9));
-  let worst = 0;
-  for (let a = -90; a <= 90; a += 5) for (const d of [...doorSolids, pane]) for (const w of wallSolids)
-    worst = Math.max(worst, d.rotate([0, a, 0]).intersect(w).volume());
-  console.log('A-301: наибольшее пересечение при повороте двери', worst.toFixed(3), 'мм³');
-  await save('A-301',
-    group('door', ...doorParts),
-    group('wall', mesh(toX(wall), M.metal), mesh(block, M.metal)));
+  const halves = [1, -1].map((side) => leaf({ edge: HL, notch: [HL - 30, 22.7], sx: HL - 37, side, screws: side === screwSide }));
+  sweep(sku, [...halves.flatMap((h) => h.solids), doorPane], [wall, block]);
+  await save(sku, group('door', ...halves.map((h) => h.node)), group('wall', mesh(wall, M.metal), mesh(block, M.metal)));
+}
+/* A-301, стекло-стена. Пластина 90 × 50, четыре отверстия */
+await wallHinge('A-301', -1, wallPlate(-25, 25, 45, [[-17, -35], [-17, 35], [17, -35], [17, 35]]));
+/* A-305, стекло-стена, пластина 89 × 49 смещена в сторону винтов: край вровень с корпусом петли */
+await wallHinge('A-305', 1, wallPlate(-10, 39, 44.5, [[33.5, -35], [33.5, 35], [18, 0]]));
+/* A-303, стекло-стекло 180°. Между стёклами 4 мм, между накладками 6 мм; язык на неподвижной половине */
+{
+  const fixed = HL + 4, edge = HL - 1;
+  const door = [1, -1].map((side) => leaf({ edge, notch: [edge - 30.6, 23], sx: HL - 37, side, screws: side < 0 }));
+  const wall = [1, -1].map((side) => leaf({ edge: -fixed - 1, sx: -fixed - 37, side, screws: side < 0, flip: true }));
+  const x0 = fixed + 1 - 31.5;
+  // Язык и сердечник в вырезе неподвижного стекла
+  const tongue = box(x0, -22, -10, fixed + 1 + 5, 22, 10, 0.5).subtract(boxAt(fixed + 1, -30, G + 1, 40, 30, 20)).subtract(boxAt(fixed + 1, -30, -20, 40, 30, -G - 1))
+    .add(boxAt(fixed + 1, -22, -G - 1, fixed + 38, 22, G + 1));
+  sweep('A-303', [...door.flatMap((h) => h.solids), doorPane],
+    [...wall.flatMap((h) => h.solids), tongue, boxAt(fixed, -70, -G, fixed + 100, 70, G).subtract(boxAt(fixed - 1, -31, -9, fixed + 41, 31, 9))]);
+  await save('A-303', group('door', ...door.map((h) => h.node)), group('wall', ...wall.map((h) => h.node), mesh(tongue, M.metal)));
+}
+
+/* A-721, крепёж стекло-стена. Стена при x = 0, кромка стекла в 5 мм от неё, накладка 45 × 45 */
+{
+  const Y = 22.5, z0 = G + 1, out = rrect(-45, -Y, 0, Y, [6, 0, 0, 6]);
+  let body = plate(out, -z0 - 4, -z0, 0.4).add(box(-4, -Y, -z0 - 4, 0, Y, z0 - 0.3, 0.4));
+  // Отверстия Ø5 под стену в 5 мм от верха корпуса (по масштабу чертежа)
+  for (const y of [-15, 15]) body = body.subtract(lathe([[0, -1], [2.5, -1], [2.5, 2.4], [4.4, 4.1], [4.4, 5], [0, 5]], 32).rotate([0, -90, 0]).translate([0, y, 0]));
+  const pad = ext(poly(rrect(-44.4, -Y + 0.6, -4.6, Y - 0.6, [5.4, 0, 0, 5.4])), 1);
+  await save('A-721',
+    group('front', mesh(pad.translate([0, 0, G]), M.rubber), mesh(plate(out, z0, z0 + 4, 0.5), M.metal)),
+    group('back', mesh(pad.translate([0, 0, -G - 1]), M.rubber), mesh(boxAt(-5, -Y + 0.6, -G, -4, Y - 0.6, G), M.rubber),
+      mesh(body, M.metal), mesh(rod(7, -z0, z0, 40).translate([-22, 0, 0]), M.metal)));
+}
+
+/* A-725, крепёж стекло-стекло 90°. Угол внутренней детали при x = 0, z = −5. Второе стекло: x от 1 до 9, кромка при z = −6 */
+{
+  const Y = 22.5, T = 4, R = 8, z0 = G + 1;
+  const pts = [[-45, -z0], [0, -z0], [0, -z0 - 45], [-T, -z0 - 45], [-T, -z0 - T - R]];
+  for (let k = 1; k <= 8; k++) { const a = (k * Math.PI) / 16; pts.push([-T - R + R * Math.cos(a), -z0 - T - R + R * Math.sin(a)]); }
+  pts.push([-45, -z0 - T]);
+  // Контур (x, z) -> призма вдоль Y
+  let L = Manifold.extrude(poly(pts.map(([x, z]) => [x, z])), 2 * Y).rotate([90, 0, 0]).translate([0, Y, 0]);
+  const round = ext(poly(rrect(-45, -Y, 60, Y, [6, 0, 0, 6])), 200, -100);
+  const roundUp = ext(poly(rrect(-60, -Y, z0 + 45, Y, [0, 6, 6, 0])), 200, -100).rotate([0, 90, 0]);
+  L = L.intersect(round).intersect(roundUp);
+  const pad = poly(rrect(-44.4, -Y + 0.6, -0.6, Y - 0.6, [5.4, 0, 0, 5.4]));
+  const out = plate(rrect(-45, -Y, 0, Y, [6, 0, 0, 6]), z0, z0 + 4, 0.5);
+  const one = [[ext(pad, 1, G), M.rubber], [ext(pad, 1, -z0), M.rubber], [out, M.metal], [rod(7, -z0, z0, 40).translate([-22, 0, 0]), M.metal]];
+  const two = one.map(([m, k]) => [m.mirror([0, 0, 1]).rotate([0, -90, 0]).translate([z0, 0, -z0]), k]);
+  await save('A-725', group('inner', mesh(L, M.metal)),
+    group('glass-1', ...one.map(([m, k]) => mesh(m, k))), group('glass-2', ...two.map(([m, k]) => mesh(m, k))));
+}
+
+/* A-914, крепление штанги Ø19 к стеклу. Верхняя кромка стекла при y = 0, штанга вдоль X на высоте 22 */
+{
+  const c = 0.4, P = [[0, -22], [12.5 - c, -22], [12.5, -22 + c], [12.5, 4.1]];
+  for (let k = 1; k <= 8; k++) { const t = (k * Math.PI) / 16; P.push([12.5 + 2.5 * (1 - Math.cos(t)), 4.1 + 4.5 * Math.sin(t)]); }
+  P.push([15, 34.7]);
+  // Купол: дуга высотой 3,8 на радиусе 15
+  const R = (15 ** 2 + 3.8 ** 2) / 7.6;
+  for (let k = 1; k <= 12; k++) { const r = 15 * (1 - k / 12); P.push([r, 38.5 - R + Math.sqrt(R * R - r * r)]); }
+  const up = (m) => m.rotate([-90, 0, 0]);
+  let b = up(lathe(P, 96)).subtract(boxAt(-20, -23, -5.3, 20, 0, 5.3)).subtract(rod(9.75, -20, 20, 80).rotate([0, 90, 0]).translate([0, 22, 0]));
+  b = b.subtract(up(rod(2.55, 25, 40, 32))).subtract(rod(5, 4, 14, 40).translate([0, -12, 0]));
+  const set = (r, af, z0, z1) => disc(r, z0, z1, 0.3, 40).subtract(hexCut(af, z1 - 3, z1 + 1));
+  await save('A-914', mesh(b, M.metal), mesh(up(set(2.5, 2.5, 32, 37.2)), M.face),
+    mesh(set(4.95, 5, 5.1, 11.4).translate([0, -12, 0]), M.face), mesh(rod(4, G, 5.2, 32).translate([0, -12, 0]), M.plastic));
+}
+
+/* A-907, упор штанги Ø19 в стену. Стена при x = 0, штанга уходит в −X */
+{
+  const RB = 14.75, P = [[0, 0], [17.2, 0], [17.5, 0.3], [17.5, 2]];
+  for (let k = 1; k <= 12; k++) { const t = (k * Math.PI) / 24; P.push([17.5 - 2.75 * Math.sin(t), 2 + 5.7 * (1 - Math.cos(t))]); }
+  for (let k = 0; k <= 6; k++) { const t = (k * Math.PI) / 12; P.push([RB - 2 + 2 * Math.cos(t), 38 + 2 * Math.sin(t)]); }
+  P.push([0, 40]);
+  const off = (m) => m.rotate([0, -90, 0]);
+  let b = lathe(P, 96).subtract(rod(9.6, 6.2, 41, 80)).subtract(rod(11.4, 1.2, 10, 80)).subtract(rod(11.4, -1, 1.3, 80));
+  const insert = lathe([[2.5, 1.2], [11.4, 1.2], [11.4, 6.2], [5, 6.2], [5, 5.2], [2.5, 2.7]], 64);
+  const parts = [];
+  for (const a of [45, 135]) {
+    const at = (m) => m.rotate([0, 90, 0]).rotate([0, 0, a]).translate([0, 0, 29.5]);
+    b = b.subtract(at(rod(2.5, 8, 16, 32)));
+    parts.push(mesh(off(at(disc(2.45, 9.7, 13.9, 0.3, 32).subtract(hexCut(2.5, 11.5, 15)))), M.face));
+  }
+  await save('A-907', mesh(off(b), M.metal), mesh(off(insert), M.metal), ...parts);
 }
 
 /* A-722, крепёж стекло-стена 90°. Стена при x = 0, отверстие в стекле в 22 мм от неё */
@@ -359,4 +446,71 @@ const area = (c) => Math.abs(signed(c));
   profiles['A-PS-1'] = { lengths: [2200, 2500], parts: solid.toPolygons().map((c) => ({ material: 'pvc', outline: r3(c) })) };
   await save('A-PS-1', mesh(along(solid), M.pvc));
 }
+/* Общее для уплотнителей с тонкими лепестками. Лепесток на чертеже — две линии: берём середину и толщину t */
+const len2 = (a, b) => Math.hypot(a[0] - b[0], a[1] - b[1]);
+const ribbon = (pts, t) => CrossSection.union(pts.slice(1).map((p, i) => CrossSection.hull([pts[i], p].map((q) => CrossSection.circle(t / 2, 12).translate(q)))));
+const middle = (a, b) => {
+  const c = len2(a[0], b[0]) + len2(a.at(-1), b.at(-1)) > len2(a[0], b.at(-1)) + len2(a.at(-1), b[0]) ? [...b].reverse() : b;
+  return a.map((p, i) => { const q = c[Math.round((i * (c.length - 1)) / (a.length - 1))]; return [(p[0] + q[0]) / 2, (p[1] + q[1]) / 2]; });
+};
+/** Разрез -> части профиля: внешний контур и отверстия */
+const sections = (cs, material) => cs.decompose().filter((c) => c.area() > 0.05).map((c) => {
+  const [outline, ...holes] = c.toPolygons().sort((a, b) => area(b) - area(a));
+  return { material, outline: r3(outline), ...(holes.length && { holes: holes.map(r3) }) };
+});
+async function seal(sku, lengths, layers) {
+  profiles[sku] = { lengths, parts: layers.flatMap(([cs, , name]) => sections(cs, name)) };
+  await save(sku, ...layers.map(([cs, m]) => mesh(along(cs), m)));
+}
+const biggest = (subs) => [...subs].sort((a, b) => area(b) - area(a))[0];
+const SEAL = [2200, 2500, 3000];
+
+/* A-PS-11: П-образный профиль и трубка 8 мм под стеклом. Кромка стекла при x = 0 */
+{
+  const s = 8 / 16.8, map = ([x, y]) => [(y - 557.4) * s, (x - 520.25) * s];
+  const c = contours(`${svgDir}/A-PS-11-p148.svg`, 8, 1);
+  const tube = [[508.7, 558.5], ...c[11][0], [531.8, 558.5]], inside = [[509.8, 558.5], ...c[12][0], [530.7, 558.5]];
+  const ring = [...tube, ...inside.reverse()];
+  const cs = CrossSection.union([poly(biggest(c[23]).map(map)), poly(ring.map(map)), ...[[19, 20], [21, 22]].map(([a, b]) => ribbon(middle(c[a][0], c[b][0]).map(map), 0.4))]);
+  await seal('A-PS-11', SEAL, [[cs, M.pvc, 'pvc']]);
+}
+
+/* A-PS-8M: пара с магнитами, 24 мм между стёклами 8 мм. Кромка левого стекла при x = 0, правого при x = 24 */
+{
+  const s = 24 / 44.9, map = ([x, y]) => [(x - 195.4) * s, (y - 163.65) * s];
+  const c = contours(`${svgDir}/A-PS-8M-p150.svg`, 8, 1), t = 0.95 * s;
+  const rib = ([a, b]) => ribbon(middle(c[a][0], c[b][0]).map(map), t);
+  const line = (...p) => ribbon(p.map(map), t);
+  const magnets = c[1].filter((q) => q.length > 3).map((q) => poly(q.map(map)));
+  const magnet = CrossSection.union(magnets);
+  const box1 = poly([[212.8, 158.6], [207.9, 163.4], [218.2, 173.7], [223.1, 168.9]].map(map)).subtract(magnet);
+  const box2 = poly([[217.4, 153.9], [212.9, 158.4], [223.2, 168.7], [227.7, 164.2]].map(map)).subtract(magnet);
+  const left = CrossSection.union([poly(biggest(c[56]).map(map)), box1, ...[[5, 8], [6, 7], [11, 12], [18, 19]].map(rib), line([221.6, 169.7], [222.4, 169.4])]);
+  const right = CrossSection.union([poly(biggest(c[54]).map(map)), box2, ...[[24, 27], [25, 26], [30, 31], [37, 38]].map(rib), line([213.6, 157.9], [214.2, 157.4])]);
+  await seal('A-PS-8M', SEAL, [[left, M.pvc, 'pvc'], [right, M.pvc, 'pvc'], [magnet, M.magnet, 'magnet']]);
+}
+
+/* A-PS-42M: пара с магнитами на 90–180°, показана как на чертеже. По X масштаб от размера 25, по Y от стекла 8 мм.
+   Левое стекло повёрнуто в плоскость Z = 0, его кромка при x = 0 */
+{
+  const c = contours(`${svgDir}/A-PS-42M-p150.svg`, 8, 1), kx = 25 / 33.5;
+  const top = [[156.2, 699.9], [194.5, 692.5]], low = [196.3, 701.5];
+  // Толщина левого стекла при масштабе ky по вертикали
+  const frame = (ky) => { const [a, b, q] = [...top, low].map(([x, y]) => [x * kx, y * ky]); const l = len2(a, b), u = [(b[0] - a[0]) / l, (b[1] - a[1]) / l]; return { u, h: (q[0] - b[0]) * -u[1] + (q[1] - b[1]) * u[0] }; };
+  let ky = 0.8; for (let i = 0; i < 30; i++) ky *= 8 / frame(ky).h;
+  const { u } = frame(ky), o = [197.5 * kx, 696.6 * ky];
+  const map = ([x, y]) => { const d = [x * kx - o[0], y * ky - o[1]]; return [d[0] * u[0] + d[1] * u[1], -d[0] * u[1] + d[1] * u[0]]; };
+  const rib = ([a, b]) => ribbon(middle(c[a][0], c[b][0]).map(map), 0.55);
+  const magnet = CrossSection.union([17, 47].map((i) => poly(biggest(c[i]).map(map))));
+  const box1 = poly([[209.9, 685], [216.4, 684.9], [216.65, 698.3], [210.1, 698.4]].map(map)).subtract(magnet);
+  const box2 = poly([[216.5, 684.9], [223, 684.7], [223.2, 698.2], [216.75, 698.3]].map(map)).subtract(magnet);
+  const left = CrossSection.union([poly(biggest(c[72]).map(map)), box1, ...[[19, 20], [7, 13], [8, 14], [9, 15], [6, 12], [5, 11]].map(rib)]);
+  const right = CrossSection.union([poly(biggest(c[79]).map(map)), box2, ...[[49, 50], [37, 43], [38, 44], [39, 45], [36, 42], [35, 41]].map(rib)]);
+  console.log('A-PS-42M, правое стекло:', JSON.stringify([[236.4, 693], [235.5, 698], [238.8, 691.4], [237.2, 700.4], [275.6, 707.4]].map(map).map((p) => p.map((v) => +v.toFixed(2)))));
+  await seal('A-PS-42M', SEAL, [[left, M.pvc, 'pvc'], [right, M.pvc, 'pvc'], [magnet, M.magnet, 'magnet']]);
+}
+
+/* A-798: труба 19 × 1,0 */
+await seal('A-798', [1100, 2000, 3000], [[CrossSection.circle(9.5, 72).subtract(CrossSection.circle(8.5, 72)), M.metal, 'metal']]);
+
 await writeFile(`${outDir}/profiles.json`, JSON.stringify(profiles));
