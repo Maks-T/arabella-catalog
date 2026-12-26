@@ -1,7 +1,14 @@
 import { Box3, Group, MathUtils, Object3D, type PerspectiveCamera, Vector3 } from 'three';
 
 import type { Anchor, PlacedPanel, PlanPoint, ShowerLayout } from '@/entities/assembly';
-import { createStage, disposeGeometry, paintMetal, type Stage } from '@/entities/part-scene';
+import {
+  createStage,
+  disposeGeometry,
+  type GlassPaint,
+  paintGlass,
+  paintMetal,
+  type Stage,
+} from '@/entities/part-scene';
 import { prefersReducedMotion } from '@/shared/lib/motion';
 
 import { type HingeRange, leafAxes, type LeafAxis, openAngles } from './door-angles';
@@ -248,6 +255,10 @@ export class ShowerView {
 
   setFinish(finish: string) {
     paintMetal(this.stage, finish);
+  }
+
+  setGlass(glass: GlassPaint) {
+    paintGlass(this.stage, glass);
   }
 
   /** Плавно открывает или закрывает все двери */

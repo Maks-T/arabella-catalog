@@ -4,6 +4,7 @@ import { useCatalogStore } from '@/entities/catalog';
 import { FinishFilters } from '@/entities/part';
 import { DrawingsDialog } from '@/features/view-drawings';
 import { BuilderPage } from '@/pages/builder';
+import { GlassPage } from '@/pages/glass';
 import { LoadingPage } from '@/pages/loading';
 import { PartsPage } from '@/pages/parts';
 import { SanitaryPage } from '@/pages/sanitary';
@@ -24,6 +25,8 @@ function Section({ id, workspaceRef }: { id: SectionId; workspaceRef: Ref<HTMLDi
       return <ShowersPage workspaceRef={workspaceRef} />;
     case 'catalog':
       return <PartsPage />;
+    case 'glass':
+      return <GlassPage />;
     case 'sanitary':
       return <SanitaryPage />;
     case 'builder':

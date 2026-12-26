@@ -7,6 +7,7 @@ import {
   fixturesHash,
   useFixtureFilter,
 } from '@/features/filter-fixtures';
+import { GLASSES_HASH, glassesHash, useGlassFilter } from '@/features/filter-glasses';
 import { partsHash, SearchInput, usePartFilter } from '@/features/filter-parts';
 import { APP_TITLE } from '@/shared/config';
 
@@ -26,6 +27,7 @@ export function Header({ links, current }: { links: readonly NavLink[]; current:
   // Каталоги открываются с теми же фильтрами, с какими их оставили
   const catalogLinks: Partial<Record<string, string>> = {
     catalog: usePartFilter(partsHash),
+    [GLASSES_HASH]: useGlassFilter(glassesHash),
     [FIXTURES_HASH]: useFixtureFilter(fixturesHash),
   };
   const Search = current === FIXTURES_HASH ? FixtureSearch : SearchInput;

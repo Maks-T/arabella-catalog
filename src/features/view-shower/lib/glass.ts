@@ -20,6 +20,9 @@ const EDGE_GAP = 4;
 /** Стык гладких граней не рисуется линией */
 const EDGE_ANGLE = 25;
 
+/** Ширина полосы рифления, мм */
+const RIB = 24;
+
 const edgeMaterial = new LineBasicMaterial({ color: '#3f8f95', transparent: true, opacity: 0.75 });
 
 /** Сектор кольца на плане, вытянутый вверх */
@@ -47,11 +50,19 @@ function straightGeometry(panel: PlacedPanel, thickness: number, height: number)
     .translate(middle.x, middle.y, middle.z);
 }
 
+/** Развёртка в полосах рифления: у прямого стекла она от 0 до 1, у гнутого в миллиметрах */
+function scaleToRibs(geometry: BufferGeometry, { arc, width }: PlacedPanel) {
+  const uv = geometry.getAttribute('uv');
+  const scale = (arc ? 1 : width) / RIB;
+  for (let i = 0; i < uv.count; i++) uv.setX(i, uv.getX(i) * scale);
+}
+
 /** Стекло с обводкой по кромке, в координатах сцены */
 export function createGlass(panel: PlacedPanel, thickness: number, stage: Stage) {
   const height = panel.top - panel.bottom;
   const build = panel.arc ? arcGeometry : straightGeometry;
   const geometry: BufferGeometry = build(panel, thickness, height);
+  scaleToRibs(geometry, panel);
   const mesh = new Mesh(geometry, stage.glass);
   mesh.add(new LineSegments(new EdgesGeometry(geometry, EDGE_ANGLE), edgeMaterial));
   return mesh;

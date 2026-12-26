@@ -40,14 +40,14 @@ pnpm run deploy   # собрать и выложить в ветку deploy/cata
 
 Слои FSD, импорт только сверху вниз и только через `index.ts` слайса:
 
-| Слой       | Слайсы                                                                                                                                                                                      |
-| ---------- | ------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
-| `app`      | запуск, маршруты по хешу, глобальные стили                                                                                                                                                  |
-| `pages`    | `showers`, `parts`, `sanitary`, `builder`, `specification`, `loading`                                                                                                                       |
-| `widgets`  | `header`, `part-dialog`, `fixture-dialog`                                                                                                                                                   |
-| `features` | `filter-parts`, `filter-fixtures`, `edit-parameters`, `edit-scheme`, `add-extra-part`, `copy-parts`, `export-specification`, `export-dataset`, `view-drawings`, `view-model`, `view-shower` |
-| `entities` | `catalog`, `part`, `fixture`, `configuration`, `shower`, `assembly`, `specification`, `part-scene`                                                                                          |
-| `shared`   | `ui`, `lib`, `api`, `config`                                                                                                                                                                |
+| Слой       | Слайсы                                                                                                                                                                                                        |
+| ---------- | ------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
+| `app`      | запуск, маршруты по хешу, глобальные стили                                                                                                                                                                    |
+| `pages`    | `showers`, `parts`, `glass`, `sanitary`, `builder`, `specification`, `loading`                                                                                                                                |
+| `widgets`  | `header`, `part-dialog`, `fixture-dialog`, `glass-dialog`                                                                                                                                                     |
+| `features` | `filter-parts`, `filter-fixtures`, `filter-glasses`, `edit-parameters`, `edit-scheme`, `add-extra-part`, `copy-parts`, `export-specification`, `export-dataset`, `view-drawings`, `view-model`, `view-shower` |
+| `entities` | `catalog`, `part`, `fixture`, `glass`, `configuration`, `shower`, `assembly`, `specification`, `part-scene`                                                                                                   |
+| `shared`   | `ui`, `lib`, `api`, `config`                                                                                                                                                                                  |
 
 Внутри слайса: `ui` компоненты, `model` состояние и типы, `lib` чистые функции. Состояние хранит zustand, у каждого слайса свой стор. `shared/lib/saved-state.ts` складывает их в одну запись `localStorage` в прежнем формате, поэтому сохранённые спецификации не пропадают.
 
@@ -57,6 +57,7 @@ pnpm run deploy   # собрать и выложить в ветку deploy/cata
 
 - Душевые: 22 типа плиткой. У 14 типов показаны проекты из PDF: чертёж, картинка и состав. 8 типов, которых в PDF нет, неактивны.
 - Детали: 385 для душевых и 331 не душевых, с фильтрами. У детали видно, в какие комплекты она входит.
+- Стёкла: 10 видов и цветов с толщинами. Выбранное стекло видно в 3D-виде душевой и попадает в спецификацию.
 - Сантехника: отдельный каталог из 27 типовых моделей (душ, трапы, ванны, унитазы, раковины, аксессуары) со своими фильтрами и 3D.
 - Конструктор: типовая душевая из 22 или своя схема. Своя схема собирается из дверей и неподвижных стёкол с углами 90°, 135° и 180°, узлы на стыках появляются сами. К любому набору можно добавить детали из PDF вручную.
 - 3D-вид в конструкторе: душевую вращают, приближают и открывают двери. Планы 22 типов лежат в `src/entities/assembly/lib/shower-forms.ts`, на стёкла ставятся 3D-модели выбранных деталей.
@@ -97,6 +98,14 @@ pnpm run deploy   # собрать и выложить в ветку deploy/cata
 Марки, артикула и цены у типовых моделей нет. Для товаров бренда в `fixtures.json` предусмотрены поля `brand` и `sku`: по ним работает поиск, а пометка о типовой модели при заполненном `brand` исчезает. Исходники моделей и сборка описаны в `models-3d/sanitary/README.md`.
 
 Код: `src/entities/fixture`, `src/features/filter-fixtures`, `src/widgets/fixture-dialog`, `src/pages/sanitary`.
+
+## Стёкла
+
+Виды, цвета и толщины взяты из записей `shower_glass` каталога showers-cpq и лежат в `src/entities/glass/config/glasses.ts`, там же цвет и прозрачность для 3D (подобраны на глаз). Цены не перенесены.
+
+Картинки без фона: `public/glass/<id>.webp`. Это рендер, а не фото с сайта. Собрать заново: `node models-3d/glass/render.mjs`, нужны Chrome и пакеты `puppeteer-core` и `sharp`. Чтобы заменить картинку фотографией, положите файл с тем же именем.
+
+Код: `src/entities/glass`, `src/features/filter-glasses`, `src/widgets/glass-dialog`, `src/pages/glass`.
 
 ## Данные
 

@@ -1,16 +1,18 @@
-import { Bath, ClipboardList, Grid2x2, PencilRuler, ShowerHead } from 'lucide-react';
+import { Bath, ClipboardList, Grid2x2, PanelsTopLeft, PencilRuler, ShowerHead } from 'lucide-react';
 import { create } from 'zustand';
 
 import { selectBase } from '@/entities/assembly';
 import { type Catalog, getCatalog } from '@/entities/catalog';
 import { selectType, typeById, useShower } from '@/entities/shower';
 import { applyFixtureParams } from '@/features/filter-fixtures';
+import { applyGlassParams } from '@/features/filter-glasses';
 import { applyParams } from '@/features/filter-parts';
 import { currentHash, currentParams, navigate } from '@/shared/lib/hash-route';
 
 export const SECTIONS = [
   { id: 'showers', title: 'Душевые', icon: ShowerHead },
   { id: 'catalog', title: 'Детали', icon: Grid2x2 },
+  { id: 'glass', title: 'Стёкла', icon: PanelsTopLeft },
   { id: 'sanitary', title: 'Сантехника', icon: Bath },
   { id: 'builder', title: 'Конструктор', icon: PencilRuler },
   { id: 'list', title: 'Спецификация', icon: ClipboardList, counter: true },
@@ -80,6 +82,7 @@ export function applyRoute() {
   const target = resolve(catalog, currentHash());
   if (!target) return;
   if (target.section === 'catalog') applyParams(catalog, currentParams());
+  if (target.section === 'glass') applyGlassParams(currentParams());
   if (target.section === 'sanitary') applyFixtureParams(currentParams());
   useRoute.setState(({ jump }) => ({
     section: target.section,

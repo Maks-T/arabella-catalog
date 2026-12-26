@@ -4,6 +4,7 @@ import {
   finishOfCode,
   fitsGlass,
 } from '@/entities/catalog/@x/specification';
+import { glassById } from '@/entities/glass/@x/specification';
 import { formatRange } from '@/shared/lib/format';
 import type { Note } from '@/shared/lib/note';
 
@@ -12,7 +13,11 @@ import type { Specification } from '../model/types';
 /** Из чего собрана спецификация, одной строкой */
 export function sourceText(catalog: Catalog, source: Specification['source']) {
   if (!source) return '';
-  const look = `цвет ${finishName(catalog, source.finish)}, стекло ${source.glass} мм`;
+  const glass = [
+    `стекло ${source.glass} мм`,
+    source.glassType && glassById(source.glassType).short,
+  ];
+  const look = [`цвет ${finishName(catalog, source.finish)}`, ...glass].filter(Boolean).join(', ');
   const door = `створка ${source.doorWidth} × ${source.doorHeight} мм`;
 
   const kit = source.kitId && catalog.byId[source.kitId];

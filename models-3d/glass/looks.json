@@ -1,0 +1,12 @@
+{
+  "id_1": { "face": "#a9d3c8", "edge": "#4f9a89", "haze": 0.3, "gloss": 1 },
+  "id_2": { "face": "#dcebe7", "edge": "#6fae9f", "haze": 0.9, "gloss": 0 },
+  "id_3": { "face": "#c3d6e6", "edge": "#9dbad0", "haze": 0.24, "gloss": 1 },
+  "id_4": { "face": "#e6edf4", "edge": "#adc5d7", "haze": 0.9, "gloss": 0 },
+  "id_5": { "face": "#4c4d50", "edge": "#2a2b2d", "haze": 0.78, "gloss": 1 },
+  "id_6": { "face": "#8a5a35", "edge": "#4b2f1a", "haze": 0.76, "gloss": 1 },
+  "id_7": { "face": "#818284", "edge": "#4a4b4e", "haze": 0.94, "gloss": 0 },
+  "id_8": { "face": "#aa8462", "edge": "#664930", "haze": 0.94, "gloss": 0 },
+  "id_9": { "face": "#c2d2d1", "edge": "#7ba19c", "haze": 0.6, "gloss": 0.75, "fluted": true },
+  "id_10": { "face": "#eb9a26", "edge": "#a9640f", "haze": 0.82, "gloss": 1 }
+}

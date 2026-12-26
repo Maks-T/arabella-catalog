@@ -16,6 +16,8 @@ export interface SpecificationLine {
 export interface SpecificationSource {
   finish: string;
   glass: string;
+  /** Нет у спецификаций, собранных до появления каталога стёкол */
+  glassType?: string;
   doorWidth: string;
   doorHeight: string;
   /** 0: своя схема */

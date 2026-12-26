@@ -1,0 +1,128 @@
+<!doctype html>
+<meta charset="utf-8" />
+<script type="importmap">
+  { "imports": { "three": "/node_modules/three/build/three.module.js" } }
+</script>
+<script type="module">
+  import * as THREE from 'three';
+
+  const W = 960;
+  const H = 960;
+  const renderer = new THREE.WebGLRenderer({ alpha: true, antialias: true });
+  renderer.setSize(W, H);
+
+  const VERTEX = `
+    varying vec3 vPoint;
+    varying vec3 vNormal;
+    void main() {
+      vPoint = position;
+      vNormal = normal;
+      gl_Position = projectionMatrix * modelViewMatrix * vec4(position, 1.0);
+    }`;
+
+  /** Лицо: цвет, диагональный блик лампы, у матового зерно, у рифлёного полосы */
+  const FACE = `
+    uniform vec3 color;
+    uniform float haze, gloss, ribs;
+    varying vec3 vPoint;
+    float band(float x, float from, float to, float soft) {
+      return smoothstep(from - soft, from + soft, x) * (1.0 - smoothstep(to - soft, to + soft, x));
+    }
+    float grain(vec2 p) {
+      return fract(sin(dot(floor(p), vec2(12.9898, 78.233))) * 43758.5453) - 0.5;
+    }
+    void main() {
+      float rib = sin(vPoint.x * ribs);
+      float slope = vPoint.x + vPoint.y * 0.55 + (ribs > 0.0 ? rib * 0.05 : 0.0);
+      float soft = mix(0.16, 0.006, gloss);
+      float shine = band(slope, -0.3, -0.08, soft) * 0.75 + band(slope, -0.03, 0.02, soft) * 0.55;
+      shine *= mix(0.45, 0.6, gloss);
+      vec3 tone = color * (1.0 - 0.13 * smoothstep(-0.5, 0.6, vPoint.x - vPoint.y));
+      float alpha = haze;
+      if (ribs > 0.0) {
+        tone *= 0.84 + 0.2 * rib;
+        alpha += 0.22 * -rib;
+        shine *= 0.55 + 0.45 * rib;
+      }
+      tone += grain(vPoint.xy * 900.0) * 0.035 * (1.0 - gloss);
+      // Блик ложится белым поверх стекла
+      float total = shine + alpha * (1.0 - shine);
+      gl_FragColor = vec4((shine + tone * alpha * (1.0 - shine)) / total, total);
+    }`;
+
+  /** Кромка: на свету светлее, в тени темнее */
+  const EDGE = `
+    uniform vec3 color;
+    varying vec3 vNormal;
+    void main() {
+      float light = 0.78 + 0.34 * dot(normalize(vNormal), normalize(vec3(-0.5, 0.8, 0.3)));
+      gl_FragColor = vec4(color * light, 0.9);
+    }`;
+
+  const PANE = { width: 0.72, height: 0.94, depth: 0.026, radius: 0.035 };
+
+  function paneGeometry() {
+    const { width, height, depth, radius } = PANE;
+    const [x, y] = [width / 2, height / 2];
+    const shape = new THREE.Shape()
+      .moveTo(-x + radius, -y)
+      .lineTo(x - radius, -y)
+      .absarc(x - radius, -y + radius, radius, -Math.PI / 2, 0)
+      .lineTo(x, y - radius)
+      .absarc(x - radius, y - radius, radius, 0, Math.PI / 2)
+      .lineTo(-x + radius, y)
+      .absarc(-x + radius, y - radius, radius, Math.PI / 2, Math.PI)
+      .lineTo(-x, -y + radius)
+      .absarc(-x + radius, -y + radius, radius, Math.PI, 1.5 * Math.PI);
+    const geometry = new THREE.ExtrudeGeometry(shape, {
+      depth,
+      bevelEnabled: false,
+      curveSegments: 16,
+    });
+    geometry.translate(0, 0, -depth / 2);
+    return geometry;
+  }
+
+  const geometry = paneGeometry();
+  // Цвета заданы для экрана, поэтому в шейдер идут без пересчёта
+  const rgb = (hex) => new THREE.Color().setStyle(hex, THREE.LinearSRGBColorSpace);
+  const material = (fragmentShader, uniforms, side) =>
+    new THREE.ShaderMaterial({
+      vertexShader: VERTEX,
+      fragmentShader,
+      uniforms: Object.fromEntries(Object.entries(uniforms).map(([id, value]) => [id, { value }])),
+      side,
+      transparent: true,
+      depthWrite: false,
+    });
+
+  /** face: лицо, edge: кромка, haze: насколько стекло непрозрачно, gloss: 1 гладкое, 0 матовое */
+  window.renderGlass = ({ face, edge, haze, gloss, fluted }) => {
+    const scene = new THREE.Scene();
+    const front = material(FACE, {
+      color: rgb(face),
+      haze,
+      gloss,
+      ribs: fluted ? (2 * Math.PI) / 0.045 : 0,
+    });
+    // Дальние кромки видны сквозь стекло, поэтому рисуются первыми
+    const back = new THREE.Mesh(geometry, [
+      new THREE.Material(),
+      material(EDGE, { color: rgb(edge) }, THREE.BackSide),
+    ]);
+    back.material[0].visible = false;
+    const pane = new THREE.Mesh(geometry, [
+      front,
+      material(EDGE, { color: rgb(edge) }, THREE.FrontSide),
+    ]);
+    back.renderOrder = -1;
+    scene.add(back, pane);
+    for (const mesh of [back, pane]) mesh.rotation.y = -0.5;
+
+    const camera = new THREE.PerspectiveCamera(24, W / H, 0.1, 10);
+    camera.position.set(0, 0.32, 2.62);
+    camera.lookAt(0, 0, 0);
+    renderer.render(scene, camera);
+    return renderer.domElement.toDataURL('image/png');
+  };
+</script>

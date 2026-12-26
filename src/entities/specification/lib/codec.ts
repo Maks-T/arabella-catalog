@@ -4,6 +4,7 @@ import type { ProjectInfo, SpecificationSource } from '../model/types';
 interface SavedSource {
   pc: string;
   pg: string;
+  gt?: string;
   w: string;
   h: string;
   t: number;
@@ -20,10 +21,11 @@ interface SavedProject {
 
 export function readSource(saved: unknown): SpecificationSource | null {
   if (!saved) return null;
-  const { pc, pg, w, h, t, kit, title = '', notes = [] } = saved as SavedSource;
+  const { pc, pg, gt, w, h, t, kit, title = '', notes = [] } = saved as SavedSource;
   return {
     finish: pc,
     glass: pg,
+    glassType: gt,
     doorWidth: w,
     doorHeight: h,
     typeId: t,
@@ -37,6 +39,7 @@ export const writeSource = (source: SpecificationSource | null): SavedSource | n
   source && {
     pc: source.finish,
     pg: source.glass,
+    gt: source.glassType,
     w: source.doorWidth,
     h: source.doorHeight,
     t: source.typeId,
