@@ -1,15 +1,11 @@
 import {
   ACESFilmicToneMapping,
-  DataTexture,
   DirectionalLight,
   DoubleSide,
-  LinearFilter,
-  LinearMipmapLinearFilter,
   type Material,
   MeshStandardMaterial,
   PerspectiveCamera,
   PMREMGenerator,
-  RepeatWrapping,
   Scene,
   WebGLRenderer,
 } from 'three';
@@ -39,43 +35,6 @@ export function paintMetal({ metal, draw }: Stage, finish: string) {
   metal.color.set(color);
   metal.roughness = roughness;
   metal.metalness = metalness;
-  draw();
-}
-
-export interface GlassPaint {
-  color: string;
-  opacity: number;
-  roughness: number;
-  fluted?: boolean;
-}
-
-/** Одна полоса рифления: свет на выпуклой стороне, тень на вогнутой. Повторяется вдоль стекла */
-function createRib() {
-  const size = 32;
-  const pixels = Uint8Array.from({ length: size * 4 }, (_, i) =>
-    i % 4 === 3 ? 255 : 185 + 70 * Math.sin((2 * Math.PI * Math.floor(i / 4)) / size)
-  );
-  const rib = new DataTexture(pixels, size, 1);
-  rib.wrapS = RepeatWrapping;
-  rib.magFilter = LinearFilter;
-  rib.minFilter = LinearMipmapLinearFilter;
-  rib.generateMipmaps = true;
-  rib.needsUpdate = true;
-  return rib;
-}
-
-let rib: DataTexture | undefined;
-
-/** Красит стекло. Полоса рифления занимает единицу развёртки по ширине */
-export function paintGlass({ glass, draw }: Stage, paint: GlassPaint) {
-  glass.color.set(paint.color);
-  glass.opacity = paint.opacity;
-  glass.roughness = paint.roughness;
-  const map = paint.fluted ? (rib ??= createRib()) : null;
-  if (glass.map !== map) {
-    glass.map = map;
-    glass.needsUpdate = true;
-  }
   draw();
 }
 

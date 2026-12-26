@@ -8,6 +8,7 @@ import {
 } from '@/entities/assembly';
 import type { Catalog, KitForm, PartModel } from '@/entities/catalog';
 import type { Configuration } from '@/entities/configuration';
+import { glassById, type GlassLook } from '@/entities/glass';
 
 import { type SlidingPart, SLIDING_SYSTEMS, type SlidingSystem } from '../config/sliding-systems';
 
@@ -24,7 +25,9 @@ export interface SceneSpec {
   /** Узел и деталь для каждого места из layout.anchors */
   slots: string[];
   parts: (SlotPart | null)[];
+  /** Толщина стекла, мм */
   glass: number;
+  look: GlassLook;
   /** Пока форма та же, ракурс не сбрасывается */
   form: string;
   /** Раздвижная душевая из PDF: створки едут по треку, узлов у неё нет */
@@ -52,6 +55,7 @@ export function sceneSpec(input: AssemblyInput, plan: PlanItem[]): SceneSpec {
     slots,
     parts: slots.map(partOf),
     glass: Number(config.glass) || 8,
+    look: glassById(config.glassType).look,
     form: `${assembly.baseId}:${layout.panels.map(({ kind, heading }) => kind + heading).join()}`,
   };
 }
@@ -87,6 +91,7 @@ export function slidingSceneSpec(
     slots: [],
     parts: [],
     glass,
+    look: glassById(config.glassType).look,
     form: `${id}:${form}`,
     sliding: { system, plan, models },
   };

@@ -2,10 +2,12 @@ export type GlassKind = 'clear' | 'frosted' | 'fluted' | 'triplex';
 
 /** Как стекло выглядит в 3D-виде душевой */
 export interface GlassLook {
-  color: string;
-  opacity: number;
-  roughness: number;
-  fluted?: boolean;
+  /** Во что окрашивается то, что видно за стеклом */
+  tint: string;
+  /** Кромка: там свет проходит через всю ширину, цвет гуще */
+  edge: string;
+  /** Матовое и рифлёное размывают то, что за ними */
+  surface: 'smooth' | 'frosted' | 'fluted';
 }
 
 export interface Glass {

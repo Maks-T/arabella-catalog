@@ -1,18 +1,12 @@
-import { Box3, Group, MathUtils, Object3D, type PerspectiveCamera, Vector3 } from 'three';
+import { Box3, Color, Group, MathUtils, Object3D, type PerspectiveCamera, Vector3 } from 'three';
 
 import type { Anchor, PlacedPanel, PlanPoint, ShowerLayout } from '@/entities/assembly';
-import {
-  createStage,
-  disposeGeometry,
-  type GlassPaint,
-  paintGlass,
-  paintMetal,
-  type Stage,
-} from '@/entities/part-scene';
+import { createStage, disposeGeometry, paintMetal, type Stage } from '@/entities/part-scene';
 import { prefersReducedMotion } from '@/shared/lib/motion';
 
 import { type HingeRange, leafAxes, type LeafAxis, openAngles } from './door-angles';
 import { createGlass } from './glass';
+import { glassMaterials } from './glass-materials';
 import { type PlacedPart, placePart, rodRiseOf } from './hardware';
 import { createRoom, fadeWalls, type RoomWall } from './room';
 import type { SceneSpec } from './scene-spec';
@@ -61,6 +55,7 @@ export class ShowerView {
   private readonly onNodes: (positions: NodePosition[]) => void;
   private readonly onAngle: (angle: number | null) => void;
   private readonly resizeObserver = new ResizeObserver(() => this.resize());
+  private readonly theme = matchMedia('(prefers-color-scheme: dark)');
   private root = new Group();
   private walls: RoomWall[] = [];
   private leaves = new Map<number, Leaf>();
@@ -93,9 +88,18 @@ export class ShowerView {
     host.append(renderer.domElement);
     // На телефоне палец вверх и вниз листает страницу, вбок вращает душевую, два пальца приближают
     renderer.domElement.style.touchAction = pageScroll ? 'pan-y' : 'none';
+    this.paintBackground();
+    this.theme.addEventListener('change', this.paintBackground);
     this.resize();
     this.resizeObserver.observe(host);
   }
+
+  /** Стекло окрашивает то, что за ним, поэтому фон рисует сама сцена, цветом страницы */
+  private readonly paintBackground = () => {
+    const { backgroundColor } = getComputedStyle(this.host.parentElement!);
+    this.stage.scene.background = new Color(backgroundColor);
+    this.stage.draw();
+  };
 
   /** Строит душевую заново. Стёкла видны сразу, фурнитура по мере загрузки */
   async show(spec: SceneSpec) {
@@ -109,8 +113,9 @@ export class ShowerView {
       ? createSlides(spec.sliding.plan, next)
       : createLeaves(spec.layout.panels, next);
     const parentOf = (door?: number) => (door === undefined ? next : leaves.get(door)!.group);
+    const materials = glassMaterials(spec.look, stage.renderer);
     for (const [i, panel] of spec.layout.panels.entries()) {
-      attach(createGlass(panel, spec.glass, stage), parentOf(leaves.has(i) ? i : undefined));
+      attach(createGlass(panel, spec.glass, materials), parentOf(leaves.has(i) ? i : undefined));
     }
     const nodes = spec.layout.anchors.map((anchor) => {
       const node = new Object3D();
@@ -257,10 +262,6 @@ export class ShowerView {
     paintMetal(this.stage, finish);
   }
 
-  setGlass(glass: GlassPaint) {
-    paintGlass(this.stage, glass);
-  }
-
   /** Плавно открывает или закрывает все двери */
   toggleDoors(open: boolean) {
     cancelAnimationFrame(this.animation);
@@ -349,6 +350,7 @@ export class ShowerView {
     this.build++;
     cancelAnimationFrame(this.animation);
     this.resizeObserver.disconnect();
+    this.theme.removeEventListener('change', this.paintBackground);
     this.stage.afterDraw = undefined;
     this.clear();
     this.stage.renderer.domElement.remove();

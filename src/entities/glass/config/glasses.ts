@@ -16,7 +16,7 @@ export const GLASSES: readonly Glass[] = [
     kind: 'clear',
     color: '#edf8f7',
     thickness: [8, 10],
-    look: { color: '#8fd0cf', opacity: 0.32, roughness: 0.05 },
+    look: { tint: '#d8ebe5', edge: '#4f9584', surface: 'smooth' },
   },
   {
     id: 'id_3',
@@ -25,7 +25,7 @@ export const GLASSES: readonly Glass[] = [
     kind: 'clear',
     color: '#edf2f8',
     thickness: [6, 8, 10],
-    look: { color: '#cfe0ee', opacity: 0.24, roughness: 0.04 },
+    look: { tint: '#e6eef5', edge: '#9db9cb', surface: 'smooth' },
   },
   {
     id: 'id_5',
@@ -34,7 +34,7 @@ export const GLASSES: readonly Glass[] = [
     kind: 'clear',
     color: '#787878',
     thickness: [6, 8, 10],
-    look: { color: '#3b3c3f', opacity: 0.6, roughness: 0.05 },
+    look: { tint: '#6a6b6f', edge: '#2b2c2f', surface: 'smooth' },
   },
   {
     id: 'id_6',
@@ -43,7 +43,7 @@ export const GLASSES: readonly Glass[] = [
     kind: 'clear',
     color: '#91765b',
     thickness: [6, 8, 10],
-    look: { color: '#7a4c2a', opacity: 0.58, roughness: 0.05 },
+    look: { tint: '#a06f49', edge: '#53361f', surface: 'smooth' },
   },
   {
     id: 'id_2',
@@ -52,7 +52,7 @@ export const GLASSES: readonly Glass[] = [
     kind: 'frosted',
     color: '#edf8f7',
     thickness: [6, 8, 10],
-    look: { color: '#d3e6e1', opacity: 0.84, roughness: 0.6 },
+    look: { tint: '#bcd3cb', edge: '#6ba594', surface: 'frosted' },
   },
   {
     id: 'id_4',
@@ -61,7 +61,7 @@ export const GLASSES: readonly Glass[] = [
     kind: 'frosted',
     color: '#edf2f8',
     thickness: [6, 8, 10],
-    look: { color: '#e4ebf2', opacity: 0.84, roughness: 0.6 },
+    look: { tint: '#d5dee6', edge: '#a9c0cf', surface: 'frosted' },
   },
   {
     id: 'id_7',
@@ -70,7 +70,7 @@ export const GLASSES: readonly Glass[] = [
     kind: 'frosted',
     color: '#787878',
     thickness: [6, 8, 10],
-    look: { color: '#6f7072', opacity: 0.9, roughness: 0.6 },
+    look: { tint: '#5f6164', edge: '#46484b', surface: 'frosted' },
   },
   {
     id: 'id_8',
@@ -79,7 +79,7 @@ export const GLASSES: readonly Glass[] = [
     kind: 'frosted',
     color: '#91765b',
     thickness: [6, 8, 10],
-    look: { color: '#99704c', opacity: 0.9, roughness: 0.6 },
+    look: { tint: '#94694a', edge: '#634730', surface: 'frosted' },
   },
   {
     id: 'id_9',
@@ -88,7 +88,7 @@ export const GLASSES: readonly Glass[] = [
     kind: 'fluted',
     color: '#c0c0c0',
     thickness: [6, 8, 10],
-    look: { color: '#c4d6d4', opacity: 0.62, roughness: 0.2, fluted: true },
+    look: { tint: '#d3e2df', edge: '#7fa39d', surface: 'fluted' },
   },
   {
     id: 'id_10',
@@ -97,6 +97,6 @@ export const GLASSES: readonly Glass[] = [
     kind: 'triplex',
     color: '#daa520',
     thickness: [6, 8, 10],
-    look: { color: '#e08a14', opacity: 0.68, roughness: 0.08 },
+    look: { tint: '#e8a83c', edge: '#9c6010', surface: 'smooth' },
   },
 ];

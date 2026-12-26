@@ -12,7 +12,7 @@ import s from './glass-card.module.css';
 export const GlassCard = ({ glass, selected }: { glass: Glass; selected: boolean }) => (
   <button type="button" className={s.card} onClick={() => openGlass(glass.id)}>
     <span className={s.photo}>
-      <img src={glassPicture(glass)} alt="" width={477} height={720} loading="lazy" />
+      <img src={glassPicture(glass)} alt="" width={290} height={440} loading="lazy" />
       {selected && (
         <span className={s.selected}>
           <Check size={14} aria-hidden="true" />В душевой

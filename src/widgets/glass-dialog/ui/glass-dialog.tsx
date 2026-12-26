@@ -32,7 +32,7 @@ function GlassCardDialog({ glass }: { glass: Glass }) {
     <Dialog onClose={closeGlass}>
       <DialogHeader title={glass.name} />
       <div className={s.body}>
-        <img src={glassPicture(glass)} alt={glass.name} width={477} height={720} />
+        <img src={glassPicture(glass)} alt={glass.name} width={290} height={440} />
         <div>
           <h3>Толщина</h3>
           <Segmented

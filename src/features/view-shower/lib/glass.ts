@@ -3,16 +3,16 @@ import {
   type BufferGeometry,
   EdgesGeometry,
   ExtrudeGeometry,
-  LineBasicMaterial,
   LineSegments,
   MathUtils,
   Mesh,
   Shape,
+  Vector3,
 } from 'three';
 
 import { type PlacedPanel, pointOnPanel } from '@/entities/assembly';
-import type { Stage } from '@/entities/part-scene';
 
+import type { GlassMaterials } from './glass-materials';
 import { MM, toScene, yawOf } from './space';
 
 /** Зазор между краем стекла и стыком, мм */
@@ -21,9 +21,7 @@ const EDGE_GAP = 4;
 const EDGE_ANGLE = 25;
 
 /** Ширина полосы рифления, мм */
-const RIB = 24;
-
-const edgeMaterial = new LineBasicMaterial({ color: '#3f8f95', transparent: true, opacity: 0.75 });
+const RIB = 40;
 
 /** Сектор кольца на плане, вытянутый вверх */
 function arcGeometry(panel: PlacedPanel, thickness: number, height: number) {
@@ -57,13 +55,35 @@ function scaleToRibs(geometry: BufferGeometry, { arc, width }: PlacedPanel) {
   for (let i = 0; i < uv.count; i++) uv.setX(i, uv.getX(i) * scale);
 }
 
-/** Стекло с обводкой по кромке, в координатах сцены */
-export function createGlass(panel: PlacedPanel, thickness: number, stage: Stage) {
-  const height = panel.top - panel.bottom;
+/** Грани коробки: четыре торца, потом две стороны. У гнутого стекла торцы это верх и низ */
+const BOX_FACES = [0, 0, 0, 0, 1, 1];
+const ARC_FACES = [0, 1];
+
+/** Стекло в координатах сцены: стороны, торцы и тонкая линия по кромке */
+export function createGlass(panel: PlacedPanel, thickness: number, materials: GlassMaterials) {
   const build = panel.arc ? arcGeometry : straightGeometry;
-  const geometry: BufferGeometry = build(panel, thickness, height);
+  const geometry: BufferGeometry = build(panel, thickness, panel.top - panel.bottom);
   scaleToRibs(geometry, panel);
-  const mesh = new Mesh(geometry, stage.glass);
-  mesh.add(new LineSegments(new EdgesGeometry(geometry, EDGE_ANGLE), edgeMaterial));
-  return mesh;
+  // Начало координат в середине стекла: по нему сцена решает, какое стекло дальше
+  geometry.computeBoundingBox();
+  const center = geometry.boundingBox!.getCenter(new Vector3());
+  geometry.translate(-center.x, -center.y, -center.z);
+
+  const faces = panel.arc ? ARC_FACES : BOX_FACES;
+  const [base, ...layers] = materials.sides.map(
+    (side) =>
+      new Mesh(
+        geometry,
+        faces.map((face) => (face ? side : materials.edge))
+      )
+  );
+  // Торец рисуется один раз, вместе с первым слоем
+  for (const layer of layers) {
+    layer.material = layer.material.map((item) =>
+      item === materials.edge ? materials.none : item
+    );
+  }
+  base.add(...layers, new LineSegments(new EdgesGeometry(geometry, EDGE_ANGLE), materials.line));
+  base.position.copy(center);
+  return base;
 }

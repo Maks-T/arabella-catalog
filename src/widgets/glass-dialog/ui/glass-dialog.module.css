@@ -10,7 +10,7 @@
   display: block;
   width: auto;
   max-width: 100%;
-  height: min(58vh, 560px);
+  height: min(58vh, 440px);
   margin: auto;
   object-fit: contain;
 }

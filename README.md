@@ -101,9 +101,9 @@ pnpm run deploy   # собрать и выложить в ветку deploy/cata
 
 ## Стёкла
 
-Виды, цвета и толщины взяты из записей `shower_glass` каталога showers-cpq и лежат в `src/entities/glass/config/glasses.ts`, там же цвет и прозрачность для 3D (подобраны на глаз). Цены не перенесены.
+Виды, цвета и толщины взяты из записей `shower_glass` каталога showers-cpq и лежат в `src/entities/glass/config/glasses.ts`, там же вид в 3D: цвет, кромка и поверхность (подобраны на глаз). Материалы стекла собирает `src/features/view-shower/lib/glass-materials.ts`: гладкое окрашивает то, что за ним, и отражает окна, матовое и рифлёное размывают. Цены не перенесены.
 
-Картинки без фона: `public/glass/<id>.webp`. Это рендер, а не фото с сайта. Собрать заново: `node models-3d/glass/render.mjs`, нужны Chrome и пакеты `puppeteer-core` и `sharp`. Чтобы заменить картинку фотографией, положите файл с тем же именем.
+Картинки без фона: `public/glass/<id>.webp`. Они сгенерированы в Nano Banana по атласу 23 и нарезаны скриптом `node models-3d/glass/cut.mjs <атлас.png>`, нужен пакет `sharp`. Исходные рисунки для атласа делает `models-3d/glass/render.mjs` (Chrome, `puppeteer-core` и `sharp`), он пишет в ту же папку поверх готовых картинок.
 
 Код: `src/entities/glass`, `src/features/filter-glasses`, `src/widgets/glass-dialog`, `src/pages/glass`.
 

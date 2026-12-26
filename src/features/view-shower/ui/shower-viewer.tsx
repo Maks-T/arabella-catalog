@@ -14,7 +14,6 @@ import { type ReactNode, type RefObject, useEffect, useRef, useState } from 'rea
 import type { AssemblyInput, PlanItem } from '@/entities/assembly';
 import { useCatalog } from '@/entities/catalog';
 import { useConfiguration } from '@/entities/configuration';
-import { glassById, type GlassLook } from '@/entities/glass';
 import { cx } from '@/shared/lib/format';
 import { Dialog, HiddenDialogTitle, IconButton, Muted } from '@/shared/ui';
 
@@ -78,7 +77,6 @@ function useShowerView(
 interface SceneProps {
   spec: SceneSpec;
   finish: string;
-  glass: GlassLook;
   /** Артикулы деталей без 3D-модели, вместо них стоят простые формы */
   simplified?: string[];
   /** Кнопка узла. main: первое место узла, на нём стоит номер */
@@ -88,7 +86,6 @@ interface SceneProps {
 function ShowerScene({
   spec,
   finish,
-  glass,
   simplified = [],
   renderNode,
   big,
@@ -107,7 +104,6 @@ function ShowerScene({
     void view?.show(JSON.parse(signature) as SceneSpec);
   }, [view, signature]);
   useEffect(() => view?.setFinish(finish), [view, finish]);
-  useEffect(() => view?.setGlass(glass), [view, glass]);
 
   const hasDoor = spec.layout.panels.some(({ kind }) => kind === 'door');
 
@@ -205,7 +201,6 @@ export function ShowerViewer({
       simplified={simplified}
       spec={sceneSpec(input, plan)}
       finish={input.config.finish}
-      glass={glassById(input.config.glassType).look}
       renderNode={(name, main) => {
         const item = plan.find(({ slot }) => slot.slot === name);
         return item && renderNode(item, main);
@@ -218,11 +213,5 @@ export function ShowerViewer({
 export function SlidingViewer({ kit }: { kit: SlidingKit }) {
   const catalog = useCatalog();
   const config = useConfiguration();
-  return (
-    <ExpandableScene
-      spec={slidingSceneSpec(catalog, config, kit)}
-      finish={config.finish}
-      glass={glassById(config.glassType).look}
-    />
-  );
+  return <ExpandableScene spec={slidingSceneSpec(catalog, config, kit)} finish={config.finish} />;
 }
