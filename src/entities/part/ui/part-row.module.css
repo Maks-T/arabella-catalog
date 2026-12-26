@@ -1,0 +1,82 @@
+.row {
+  display: grid;
+  grid-template-columns: 112px minmax(0, 1fr) auto;
+  gap: 18px;
+  align-items: center;
+  padding: 13px 0;
+  border-bottom: 1px solid var(--border);
+}
+
+.row .photo {
+  height: 96px;
+  padding: 6px;
+  border: 0;
+  border-radius: 10px;
+  background: #f5f6f8;
+}
+
+.row .photo.clickable {
+  cursor: pointer;
+}
+
+.photo > span {
+  mix-blend-mode: multiply;
+}
+
+.row .photo.empty {
+  height: 44px;
+  color: var(--paper-muted);
+  font-size: 13px;
+  text-align: center;
+}
+
+.row h3 b {
+  color: var(--link);
+}
+
+.row button:is(h3 ~ *) {
+  min-height: 30px;
+  padding: 2px 0;
+}
+
+.open {
+  border-bottom: 0;
+}
+
+.off .photo,
+.off h3 {
+  opacity: 0.5;
+}
+
+.controls {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px;
+  justify-content: end;
+  align-items: center;
+  max-width: 220px;
+}
+
+.controls label {
+  display: flex;
+  gap: 6px;
+  align-items: center;
+  font-size: 14px;
+  color: var(--muted-foreground);
+}
+
+@media (max-width: 760px) {
+  .row {
+    grid-template-columns: 88px minmax(0, 1fr);
+    gap: 8px 14px;
+  }
+
+  .row .photo {
+    height: 84px;
+  }
+
+  .controls {
+    grid-column: 2;
+    justify-content: start;
+  }
+}

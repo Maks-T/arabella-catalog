@@ -1,0 +1,53 @@
+.control {
+  height: 44px;
+  border: 1px solid var(--input);
+  border-radius: var(--radius);
+  background: var(--card);
+  padding: 0 10px;
+  width: 100%;
+  font-size: 16px;
+  color: var(--foreground);
+}
+
+.field {
+  display: grid;
+  gap: 4px;
+  font-size: 14px;
+  color: var(--muted-foreground);
+}
+
+.checkbox {
+  display: flex;
+  gap: 10px;
+  align-items: center;
+  min-height: 44px;
+  cursor: pointer;
+  font-size: 14px;
+  color: var(--muted-foreground);
+}
+
+.checkbox .box {
+  display: grid;
+  place-items: center;
+  flex: none;
+  width: 22px;
+  height: 22px;
+  padding: 0;
+  border: 1px solid var(--input);
+  border-radius: 6px;
+  background: var(--card);
+}
+
+.checkbox:hover .box {
+  border-color: var(--primary);
+}
+
+.checkbox .box[data-state='checked'] {
+  background: var(--primary);
+  border-color: var(--primary);
+}
+
+.mark {
+  display: grid;
+  color: var(--primary-foreground);
+}

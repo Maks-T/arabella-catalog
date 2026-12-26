@@ -1,0 +1,12 @@
+.ownTile {
+  font: 500 44px/1 var(--font-heading);
+  color: var(--paper-accent);
+}
+
+.add {
+  width: 100%;
+  margin-top: 16px;
+  border-style: dashed;
+  color: var(--link);
+  background: none;
+}

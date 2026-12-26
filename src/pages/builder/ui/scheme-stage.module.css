@@ -1,0 +1,84 @@
+.drawing {
+  display: grid;
+  grid-template: minmax(0, 1fr) / minmax(0, 1fr);
+  place-items: center;
+  width: 100%;
+  height: 100%;
+}
+
+.scene.scene {
+  padding: 0;
+}
+
+.scheme {
+  position: relative;
+  --ratio: 0.893;
+  width: min(100%, calc(100cqh * var(--ratio)));
+  aspect-ratio: var(--ratio);
+}
+
+.drawing.double {
+  grid-template: minmax(0, 1fr) / minmax(0, 3fr) minmax(0, 2fr);
+  gap: 18px;
+}
+
+.plan {
+  width: 100%;
+  height: 100%;
+}
+
+.scheme :is(img, svg),
+.plan svg {
+  display: block;
+  width: 100%;
+  height: 100%;
+}
+
+.node {
+  position: absolute;
+  translate: -50% -50%;
+  width: 26px;
+  height: 26px;
+  border-radius: 50%;
+  border: 2px solid #fff;
+  background: var(--paper-accent);
+  color: #fff;
+  font: 600 13px/1 var(--font-mono);
+  padding: 0;
+  display: grid;
+  place-items: center;
+  box-shadow: 0 1px 4px #0f172066;
+}
+
+.node::after {
+  content: '';
+  position: absolute;
+  inset: -7px;
+  border-radius: 50%;
+}
+
+.node:hover {
+  background: #17439c;
+}
+
+.node.secondary {
+  width: 13px;
+  height: 13px;
+}
+
+.node.secondary::after {
+  inset: -5px;
+}
+
+.node.open {
+  background: #1d2330;
+  box-shadow: 0 0 0 3px var(--paper-accent);
+}
+
+.node.missing {
+  background: #c62828;
+}
+
+.node.skipped {
+  background: #8791a0;
+}

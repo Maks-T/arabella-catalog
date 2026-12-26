@@ -1,0 +1,12 @@
+.main {
+  max-width: 1440px;
+  margin: auto;
+  padding: 26px 20px 64px;
+}
+
+@media (max-width: 760px) {
+  .main {
+    /* Снизу место под разделы */
+    padding: 18px 16px calc(84px + env(safe-area-inset-bottom));
+  }
+}

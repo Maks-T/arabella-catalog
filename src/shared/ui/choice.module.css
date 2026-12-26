@@ -1,0 +1,73 @@
+.segmented {
+  display: inline-flex;
+  gap: 4px;
+  padding: 4px;
+  background: var(--muted);
+  border-radius: var(--radius);
+  max-width: 100%;
+  overflow-x: auto;
+}
+
+.segmented button {
+  flex: none;
+  border: 0;
+  background: none;
+  min-height: 38px;
+  padding: 4px 14px;
+  border-radius: 7px;
+  color: var(--muted-foreground);
+  font-weight: 500;
+}
+
+.segmented button[data-state='on'] {
+  background: var(--card);
+  color: var(--foreground);
+  box-shadow: 0 1px 3px #0f172030;
+}
+
+.chips {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px;
+}
+
+.chips button {
+  min-height: 44px;
+  padding: 8px 14px;
+  border: 1px solid var(--input);
+  background: var(--card);
+  border-radius: var(--radius);
+  font-weight: 500;
+}
+
+.chips button:hover {
+  border-color: var(--primary);
+}
+
+.chips button:is([aria-pressed='true'], [data-state='on']) {
+  background: var(--foreground);
+  border-color: var(--foreground);
+  color: var(--background);
+}
+
+.chips small {
+  opacity: 0.75;
+  font-size: 13px;
+}
+
+@media (max-width: 760px) {
+  .segmented button {
+    padding: 4px 11px;
+  }
+
+  .chips {
+    flex-wrap: nowrap;
+    overflow-x: auto;
+    margin-inline: -16px;
+    padding: 3px 16px;
+  }
+
+  .chips button {
+    flex: none;
+  }
+}

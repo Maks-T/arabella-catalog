@@ -22,7 +22,7 @@ if [[ "$branch" != deploy/* ]]; then
   exit 1
 fi
 
-node scripts/build.mjs
+pnpm build
 
 ref="refs/heads/$branch"
 remote_line="$(git ls-remote "$remote" "$ref")"

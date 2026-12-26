@@ -1,0 +1,120 @@
+:root {
+  color-scheme: light dark;
+  --background: light-dark(#fff, #14171c);
+  --foreground: light-dark(#1d2330, #e8eaee);
+  --muted: light-dark(#f5f6f8, #1e232a);
+  --muted-foreground: light-dark(#5b6472, #9aa3ae);
+  --border: light-dark(#e1e4e9, #2b313a);
+  --input: light-dark(#c9ced6, #3a424d);
+  --accent: light-dark(#e8effc, #1f2b40);
+  --primary: light-dark(#2b5fc8, #5b8def);
+  --primary-hover: light-dark(#2453b2, #7aa3f2);
+  --primary-foreground: light-dark(#fff, #0d1117);
+  --link: light-dark(#2453b2, #8fb2f6);
+  --card: light-dark(#fff, #191d23);
+  --destructive: light-dark(#c62828, #ff8a85);
+  --warning: light-dark(#8a5300, #f0b45c);
+  --success: light-dark(#1d7044, #6fcf97);
+  /* Картинки и чертежи всегда на белом, поэтому эти цвета не зависят от темы */
+  --paper-foreground: #1d2330;
+  --paper-muted: #5b6472;
+  --paper-border: #e1e4e9;
+  --paper-accent: #2b5fc8;
+  --radius: 10px;
+  --font: 'IBM Plex Sans', Arial, sans-serif;
+  --font-heading: Manrope, Arial, sans-serif;
+  --font-mono: 'JetBrains Mono', ui-monospace, Menlo, monospace;
+}
+
+:root[data-theme='light'] {
+  color-scheme: light;
+}
+
+:root[data-theme='dark'] {
+  color-scheme: dark;
+}
+
+* {
+  box-sizing: border-box;
+  min-width: 0;
+}
+
+[hidden] {
+  display: none !important;
+}
+
+html {
+  scroll-padding-top: 84px;
+}
+
+body {
+  margin: 0;
+  background: var(--background);
+  color: var(--foreground);
+  font: 16px/1.5 var(--font);
+  overflow-x: clip;
+}
+
+h1,
+h2,
+h3 {
+  font-family: var(--font-heading);
+  line-height: 1.15;
+  margin: 0;
+  text-wrap: balance;
+}
+
+h1,
+h2 {
+  font-size: clamp(20px, 2.4vw, 25px);
+  font-weight: 700;
+}
+
+h1 {
+  font-weight: 800;
+  letter-spacing: -0.01em;
+}
+
+h3 {
+  font-size: 17px;
+  font-weight: 700;
+}
+
+p {
+  margin: 0;
+}
+
+button,
+input,
+select {
+  font: inherit;
+  color: inherit;
+}
+
+button {
+  cursor: pointer;
+}
+
+:focus-visible {
+  outline: 3px solid var(--primary);
+  outline-offset: 2px;
+}
+
+summary {
+  min-height: 32px;
+  cursor: pointer;
+  color: var(--link);
+}
+
+@media (max-width: 760px) {
+  html {
+    scroll-padding-top: 72px;
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  * {
+    transition: none !important;
+    scroll-behavior: auto !important;
+  }
+}

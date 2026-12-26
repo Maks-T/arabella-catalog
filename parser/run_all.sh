@@ -38,6 +38,4 @@ python3 xl.py
 echo '4/4 страница'
 python3 atlas.py
 python3 nodes.py
-cp page.html site/index.html
-cp -r ../site/lib ../site/m3d ../site/*.js site/
 echo 'Готово: parser/dist и parser/site'

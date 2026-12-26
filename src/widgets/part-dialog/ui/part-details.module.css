@@ -1,0 +1,108 @@
+.full {
+  grid-column: 1 / -1;
+}
+
+.facts {
+  display: grid;
+  grid-template-columns: minmax(120px, 190px) minmax(0, 1fr);
+  gap: 7px 14px;
+  margin: 0;
+}
+
+.facts dt {
+  color: var(--muted-foreground);
+}
+
+.facts dd {
+  margin: 0;
+}
+
+.drawings {
+  display: grid;
+  gap: 14px;
+}
+
+.drawing {
+  background: #fff;
+  color: var(--paper-foreground);
+  border: 1px solid var(--border);
+  border-radius: var(--radius);
+  padding: 12px;
+  margin: 0;
+}
+
+.drawing figcaption {
+  font-size: 14px;
+  margin-bottom: 8px;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 8px;
+}
+
+.drawing figcaption button {
+  background: #fff;
+  color: var(--paper-foreground);
+  border-color: #c9ced6;
+}
+
+.sheet {
+  overflow: auto;
+  cursor: zoom-in;
+}
+
+.scroll {
+  overflow-x: auto;
+}
+
+.table {
+  border-collapse: collapse;
+  width: 100%;
+  font-size: 15px;
+}
+
+.table :is(th, td) {
+  text-align: left;
+  padding: 10px;
+  border-bottom: 1px solid var(--border);
+  vertical-align: top;
+}
+
+.table th {
+  font-weight: 600;
+  font-size: 14px;
+  color: var(--muted-foreground);
+}
+
+.related {
+  margin-top: 6px;
+}
+
+.photos {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(110px, 1fr));
+  gap: 10px;
+  margin-top: 10px;
+}
+
+.photos figure {
+  margin: 0;
+  font-size: 13px;
+  color: var(--paper-foreground);
+  background: #fff;
+  border: 1px solid var(--border);
+  border-radius: 8px;
+  padding: 6px;
+  overflow-wrap: anywhere;
+}
+
+.description {
+  margin-top: 8px;
+  white-space: pre-line;
+}
+
+@media (max-width: 760px) {
+  .facts {
+    grid-template-columns: minmax(0, 2fr) minmax(0, 3fr);
+  }
+}

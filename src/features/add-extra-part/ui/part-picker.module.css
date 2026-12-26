@@ -1,0 +1,20 @@
+.body {
+  padding: 4px 20px 20px;
+}
+
+.fields {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(min(100%, 220px), 1fr));
+  gap: 12px;
+  margin: 16px 0;
+  align-items: end;
+}
+
+button .photo.photo {
+  height: 150px;
+}
+
+.added {
+  font-size: 14px;
+  color: var(--success);
+}

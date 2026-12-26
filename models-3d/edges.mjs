@@ -1,7 +1,7 @@
 // Рёбра моделей и линии чертежей для сверки
 import fs from 'fs';import {contours} from './svg.mjs';import {NodeIO} from '@gltf-transform/core';import {KHRMeshQuantization} from '@gltf-transform/extensions';
 const io=new NodeIO().registerExtensions([KHRMeshQuantization]);const D='/mnt/project-files/catalog/';
-const L=JSON.parse(fs.readFileSync(D+'shower-components.json')).items,M=JSON.parse(fs.readFileSync('/tmp/w/ac/site/m3d/models.json'));
+const L=JSON.parse(fs.readFileSync(D+'shower-components.json')).items,M=JSON.parse(fs.readFileSync('/tmp/w/ac/public/m3d/models.json'));
 fs.mkdirSync('/tmp/w/ov',{recursive:true});
 const ids=process.argv.slice(2);
 for(const id of ids.length?ids:Object.keys(M)){const q=L.find(x=>x.id==id);const dr=q?.images?.drawing?.svg;if(!dr)continue;

@@ -1,6 +1,6 @@
 import json,sys,os
 L={q['id']:q for q in json.load(open('/mnt/project-files/catalog/shower-components.json'))['items']}
-m=json.load(open('/tmp/w/ac/site/m3d/models.json'));out=sys.argv[1];modes=sys.argv[2].split(',');J=[]
+m=json.load(open('/tmp/w/ac/public/m3d/models.json'));out=sys.argv[1];modes=sys.argv[2].split(',');J=[]
 ov=json.load(open('/tmp/w/studio-views.json'))
 for a in sys.argv[3:]:
   i,_,f=a.partition(':');v=(ov.get(i) or [None])[0]

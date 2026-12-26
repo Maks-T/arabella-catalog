@@ -1,0 +1,15 @@
+.toast {
+  position: fixed;
+  /* popover по умолчанию стоит по центру экрана */
+  inset: auto auto 18px 50%;
+  margin: 0;
+  translate: -50%;
+  width: max-content;
+  max-width: calc(100vw - 32px);
+  background: #1d2330;
+  color: #fff;
+  padding: 12px 18px;
+  border-radius: var(--radius);
+  z-index: 9;
+  border: 1px solid #5b6472;
+}

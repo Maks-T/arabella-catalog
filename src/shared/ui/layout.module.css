@@ -1,0 +1,98 @@
+.actions {
+  display: flex;
+  gap: 10px;
+  flex-wrap: wrap;
+  margin-top: 16px;
+}
+
+.heading {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 10px 16px;
+  align-items: start;
+  justify-content: space-between;
+}
+
+.heading > div {
+  flex: 1 1 300px;
+}
+
+.cardGrid {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(min(100%, 205px), 1fr));
+  gap: 14px;
+  margin-top: 14px;
+}
+
+/* Чертёж слева, детали справа */
+.workspace {
+  display: grid;
+  grid-template-columns: minmax(0, 5fr) minmax(0, 6fr);
+  gap: 44px;
+  align-items: start;
+  scroll-margin-top: 84px;
+}
+
+.side {
+  position: sticky;
+  top: 84px;
+}
+
+.side h2 {
+  font-size: clamp(23px, 2.6vw, 30px);
+  font-weight: 800;
+  letter-spacing: -0.015em;
+}
+
+.stage {
+  margin-top: 16px;
+  border-radius: 12px;
+  overflow: hidden;
+  background: var(--muted);
+}
+
+.stageArea {
+  position: relative;
+  height: clamp(300px, 46vh, 480px);
+  display: grid;
+  grid-template: minmax(0, 1fr) / minmax(0, 1fr);
+  place-items: center;
+  padding: 14px;
+  container-type: size;
+  background: #fff;
+}
+
+.stageBar {
+  display: flex;
+  gap: 10px;
+  justify-content: space-between;
+  align-items: center;
+  padding: 8px;
+}
+
+.stageBar > button {
+  flex: none;
+}
+
+@media (max-width: 1000px) {
+  .workspace {
+    grid-template-columns: minmax(0, 1fr);
+    gap: 26px;
+  }
+
+  .side {
+    position: static;
+  }
+}
+
+@media (max-width: 760px) {
+  .cardGrid {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 10px;
+  }
+
+  .stageArea {
+    height: min(56vh, 380px);
+    padding: 10px;
+  }
+}

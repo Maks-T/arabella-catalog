@@ -1,7 +1,6 @@
 name: Catalog deploy
 
-# Пуш в demo или ручной запуск: сборка каталога и выкладка в ветку deploy/catalog.
-# Если каталог лежит в подпапке репозитория, задайте переменную CATALOG_DIR.
+# Пуш в demo или ручной запуск: проверки, сборка и выкладка в ветку deploy/catalog.
 
 on:
   push:
@@ -12,22 +11,29 @@ concurrency:
   group: catalog-deploy
 
 jobs:
+  check:
+    uses: ./.github/workflows/ci.yml
+
   deploy:
+    needs: check
     runs-on: ubuntu-latest
     permissions:
       contents: write
     steps:
       - uses: actions/checkout@v5
+      - uses: pnpm/action-setup@v4
       - uses: actions/setup-node@v5
         with:
           node-version: 24
-          package-manager-cache: false
+          cache: pnpm
+      - run: pnpm install --frozen-lockfile
+        env:
+          HUSKY: '0'
       - name: Build and publish
-        working-directory: ${{ vars.CATALOG_DIR || '.' }}
         env:
           DEPLOY_BRANCH: ${{ vars.CATALOG_DEPLOY_BRANCH || 'deploy/catalog' }}
           GIT_AUTHOR_NAME: github-actions[bot]
           GIT_AUTHOR_EMAIL: 41898282+github-actions[bot]@users.noreply.github.com
           GIT_COMMITTER_NAME: github-actions[bot]
           GIT_COMMITTER_EMAIL: 41898282+github-actions[bot]@users.noreply.github.com
-        run: bash scripts/deploy.sh
+        run: pnpm run deploy

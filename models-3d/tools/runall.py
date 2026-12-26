@@ -1,6 +1,6 @@
 import json,subprocess,os,sys
 import cv2
-M=json.load(open('/tmp/w/ac/site/m3d/models.json'))
+M=json.load(open('/tmp/w/ac/public/m3d/models.json'))
 twin=lambda i:i.replace('-R-right','-L-left')  # правая петля: зеркальный кадр левой
 TW=json.load(open('/tmp/w/twins.json'))
 ids=sorted([i for i in M if twin(i)==i and i not in TW],key=lambda i:(not i.startswith('A-30'),0))

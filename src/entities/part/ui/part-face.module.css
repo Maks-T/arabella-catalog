@@ -1,0 +1,18 @@
+.photo {
+  position: relative;
+}
+
+.rendered {
+  position: relative;
+  padding: 0;
+  overflow: hidden;
+  background: radial-gradient(circle at 50% 42%, #fff 20%, #dfe4ea);
+}
+
+.tint {
+  display: grid;
+  grid-template: minmax(0, 1fr) / minmax(0, 1fr);
+  place-items: center;
+  width: 100%;
+  height: 100%;
+}

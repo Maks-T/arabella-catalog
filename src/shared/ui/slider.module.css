@@ -1,0 +1,48 @@
+.field {
+  display: flex;
+  flex: 1 1 210px;
+  gap: 12px;
+  align-items: center;
+  font-size: 14px;
+  color: var(--muted-foreground);
+}
+
+.field output {
+  min-width: 62px;
+  text-align: right;
+  color: var(--foreground);
+}
+
+.slider {
+  position: relative;
+  display: flex;
+  flex: 1;
+  align-items: center;
+  height: 44px;
+  touch-action: none;
+  cursor: pointer;
+}
+
+.track {
+  position: relative;
+  flex: 1;
+  height: 6px;
+  border-radius: 3px;
+  background: var(--border);
+}
+
+.range {
+  position: absolute;
+  height: 100%;
+  border-radius: 3px;
+  background: var(--primary);
+}
+
+.thumb {
+  display: block;
+  width: 24px;
+  height: 24px;
+  border: 2px solid var(--primary);
+  border-radius: 50%;
+  background: var(--card);
+}

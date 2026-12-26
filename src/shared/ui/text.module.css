@@ -1,0 +1,32 @@
+.sku {
+  font-family: var(--font-mono);
+  font-weight: 600;
+  font-size: 0.94em;
+  letter-spacing: -0.02em;
+  overflow-wrap: anywhere;
+}
+
+.muted {
+  color: var(--muted-foreground);
+}
+
+.small {
+  font-size: 14px;
+}
+
+.badge {
+  flex: none;
+  display: inline-grid;
+  place-items: center;
+  width: 26px;
+  height: 26px;
+  border-radius: 50%;
+  background: var(--primary);
+  color: var(--primary-foreground);
+  font: 600 13px/1 var(--font-mono);
+}
+
+.warning {
+  color: var(--destructive);
+  font-size: 14px;
+}

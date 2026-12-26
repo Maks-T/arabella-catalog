@@ -1,0 +1,9 @@
+dist
+node_modules
+pnpm-lock.yaml
+public
+*.tsbuildinfo
+data
+models-3d
+parser
+**/legacy-results.json

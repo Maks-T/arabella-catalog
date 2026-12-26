@@ -1,0 +1,21 @@
+.sprite {
+  display: block;
+  background-repeat: no-repeat;
+  max-width: 100%;
+}
+
+.empty {
+  color: var(--muted-foreground);
+  font-size: 13px;
+}
+
+/* Белая рамка под картинку. Размер и поля меняет тот, кто её вставляет */
+.frame {
+  background: #fff;
+  height: 180px;
+  width: 100%;
+  display: grid;
+  grid-template: minmax(0, 1fr) / minmax(0, 1fr);
+  place-items: center;
+  padding: 12px;
+}

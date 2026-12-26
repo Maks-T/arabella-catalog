@@ -1,0 +1,42 @@
+.editor {
+  margin: 16px 0;
+  display: grid;
+  gap: 8px;
+}
+
+.editor :is(select, [role='combobox'], input[type='number']) {
+  height: 42px;
+  font-size: 15px;
+}
+
+.panel {
+  display: grid;
+  grid-template-columns: 26px minmax(0, 1.5fr) minmax(0, 1fr) minmax(0, 1.2fr) 44px;
+  gap: 8px;
+  align-items: center;
+}
+
+.joint {
+  padding-left: 34px;
+  max-width: 330px;
+}
+
+.joint :is(select, [role='combobox']) {
+  background: var(--muted);
+  border-color: #0000;
+}
+
+.actions {
+  margin-top: 4px;
+}
+
+@media (max-width: 760px) {
+  .panel {
+    grid-template-columns: 26px minmax(0, 1.4fr) minmax(0, 1fr) 44px;
+  }
+
+  .panel .hinges {
+    grid-column: 2 / 4;
+    grid-row: 2;
+  }
+}

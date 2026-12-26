@@ -1,0 +1,31 @@
+.chips {
+  margin-bottom: 8px;
+}
+
+.chips button {
+  display: grid;
+  grid-template-columns: 44px auto;
+  gap: 10px;
+  align-items: center;
+  padding: 5px 13px 5px 6px;
+  font-size: 14px;
+}
+
+.chips .photo {
+  height: 44px;
+  padding: 2px;
+  border-radius: 7px;
+}
+
+.chips button[aria-pressed='true'] {
+  background: var(--accent);
+  border-color: var(--primary);
+  color: var(--foreground);
+  box-shadow: 0 0 0 1px var(--primary);
+}
+
+@media (max-width: 760px) {
+  .chips {
+    margin-bottom: 4px;
+  }
+}

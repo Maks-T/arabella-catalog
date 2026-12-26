@@ -1,0 +1,11 @@
+.bar {
+  height: 4px;
+  background: var(--border);
+  margin-top: 20px;
+}
+
+.bar i {
+  display: block;
+  height: 100%;
+  background: var(--primary);
+}

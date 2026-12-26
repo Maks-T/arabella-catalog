@@ -1,0 +1,68 @@
+.scene {
+  position: relative;
+  width: 100%;
+  height: 100%;
+  overflow: hidden;
+  background: light-dark(#eef1f5, #232932);
+}
+
+.big {
+  height: 100dvh;
+}
+
+.canvas {
+  position: absolute;
+  inset: 0;
+}
+
+.canvas canvas {
+  display: block;
+  cursor: grab;
+}
+
+.canvas canvas:active {
+  cursor: grabbing;
+}
+
+/* Пустое место между номерами не мешает вращать сцену */
+.nodes {
+  position: absolute;
+  inset: 0;
+  pointer-events: none;
+}
+
+.nodes > span {
+  position: absolute;
+  left: 0;
+  top: 0;
+}
+
+.nodes button {
+  pointer-events: auto;
+}
+
+.message {
+  position: absolute;
+  inset: 0;
+  display: grid;
+  place-items: center;
+}
+
+.tools {
+  position: absolute;
+  top: 8px;
+  right: 8px;
+  display: grid;
+  gap: 6px;
+}
+
+.big .tools {
+  top: calc(8px + env(safe-area-inset-top));
+}
+
+/* На телефоне приближают двумя пальцами */
+@media (pointer: coarse) {
+  .tools .zoom {
+    display: none;
+  }
+}

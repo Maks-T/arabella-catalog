@@ -1,0 +1,54 @@
+.number {
+  margin-right: 8px;
+  vertical-align: 2px;
+}
+
+label .quantity {
+  width: 70px;
+}
+
+.skip {
+  font-size: 14px;
+}
+
+.options {
+  display: flex;
+  gap: 10px;
+  overflow-x: auto;
+  padding: 14px 2px 16px;
+  scroll-snap-type: x proximity;
+  border-bottom: 1px solid var(--border);
+}
+
+.options button {
+  flex: none;
+  width: 142px;
+  scroll-snap-align: start;
+  border: 1px solid var(--border);
+  background: var(--card);
+  border-radius: 8px;
+  padding: 0;
+  text-align: left;
+  font-size: 13px;
+  line-height: 1.3;
+  overflow: hidden;
+}
+
+.options button:hover {
+  border-color: var(--primary);
+}
+
+.options button[aria-pressed='true'] {
+  border-color: var(--primary);
+  box-shadow: 0 0 0 1px var(--primary);
+}
+
+.options .photo {
+  height: 96px;
+  padding: 6px;
+}
+
+.caption {
+  display: block;
+  padding: 8px;
+}

@@ -1,0 +1,50 @@
+.card {
+  display: flex;
+  flex-direction: column;
+  padding: 0;
+  overflow: hidden;
+  text-align: left;
+  border: 1px solid var(--border);
+  border-radius: var(--radius);
+  background: var(--card);
+}
+
+.card:hover {
+  border-color: var(--primary);
+}
+
+.card .photo {
+  height: auto;
+  aspect-ratio: 6 / 5;
+  padding: 0;
+  border-bottom: 1px solid var(--border);
+  /* Белая керамика должна читаться, поэтому фон темнее, чем у деталей */
+  background: radial-gradient(circle at 50% 42%, #e3e8ee 20%, #c3ccd6);
+}
+
+.photo img {
+  display: block;
+  width: 100%;
+  height: 100%;
+  object-fit: contain;
+}
+
+.text {
+  display: grid;
+  gap: 4px;
+  align-content: start;
+  width: 100%;
+  padding: 12px;
+}
+
+.name {
+  font-weight: 600;
+  font-size: 15px;
+  line-height: 1.3;
+}
+
+.size {
+  font-size: 14px;
+  line-height: 1.35;
+  color: var(--muted-foreground);
+}

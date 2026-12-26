@@ -1,0 +1,72 @@
+.dots {
+  display: flex;
+  gap: 5px;
+  flex-wrap: wrap;
+}
+
+.dot {
+  width: 16px;
+  height: 16px;
+  border-radius: 50%;
+  border: 1px solid #8a94a3;
+}
+
+.dots.switchable {
+  gap: 8px;
+  padding: 5px 4px;
+}
+
+.switchable .dot {
+  position: relative;
+  width: 20px;
+  height: 20px;
+  cursor: pointer;
+}
+
+.switchable .dot::after {
+  content: '';
+  position: absolute;
+  inset: -7px -4px;
+}
+
+.switchable .dot:hover {
+  border-color: var(--paper-accent);
+}
+
+.switchable .dot[data-on] {
+  box-shadow:
+    0 0 0 2px var(--card),
+    0 0 0 4px var(--paper-accent);
+}
+
+.switch {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 6px;
+}
+
+.switch button {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  min-height: 40px;
+  padding: 0 12px 0 9px;
+  border: 1px solid var(--border);
+  border-radius: 20px;
+  background: var(--card);
+  font-size: 14px;
+}
+
+.switch button:hover {
+  border-color: var(--primary);
+}
+
+.switch button[aria-pressed='true'] {
+  background: var(--accent);
+  border-color: var(--primary);
+}
+
+.switch button > span {
+  width: 20px;
+  height: 20px;
+}

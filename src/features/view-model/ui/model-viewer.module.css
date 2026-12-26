@@ -1,0 +1,38 @@
+.canvas {
+  position: relative;
+  height: clamp(300px, 48vh, 460px);
+  border-radius: var(--radius);
+  overflow: hidden;
+  background: light-dark(#eef1f5, #232932);
+}
+
+.canvas canvas {
+  display: block;
+  touch-action: none;
+  cursor: grab;
+}
+
+.canvas canvas:active {
+  cursor: grabbing;
+}
+
+.message {
+  position: absolute;
+  inset: 0;
+  display: grid;
+  place-items: center;
+  text-align: center;
+  padding: 20px;
+}
+
+.controls {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px 12px;
+  align-items: center;
+}
+
+.accuracy p {
+  margin-top: 6px;
+  font-size: 14px;
+}

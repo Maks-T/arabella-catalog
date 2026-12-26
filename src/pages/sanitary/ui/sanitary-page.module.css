@@ -1,0 +1,9 @@
+.heading {
+  margin-bottom: 16px;
+}
+
+.error {
+  display: grid;
+  justify-items: start;
+  gap: 12px;
+}

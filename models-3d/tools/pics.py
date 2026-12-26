@@ -14,8 +14,8 @@ for d,x in(('sa',''),('sp','-f')):
 
 # уменьшенные картинки для плитки: листы 5 x 6
 import json,glob
-pk=json.load(open('/tmp/w/packs.json'));T={};W,H=360,270;A='/tmp/w/ac/site/img/a%d.webp'
-for g in glob.glob('/tmp/w/ac/site/img/a[0-9]*.webp'): os.remove(g)
+pk=json.load(open('/tmp/w/packs.json'));T={};W,H=360,270;A='/tmp/w/ac/public/img/a%d.webp'
+for g in glob.glob('/tmp/w/ac/public/img/a[0-9]*.webp'): os.remove(g)
 for g in range(-(-len(pk)//30)):
   S=Image.new('RGBA',(5*W,6*H));n=0
   for j,i in enumerate(pk[g*30:g*30+30]):

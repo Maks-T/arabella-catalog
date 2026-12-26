@@ -1,7 +1,7 @@
 import fs from 'node:fs';
 const src=fs.readFileSync('/home/claude/page/app.js','utf8');
 const ITEMS=eval(src.match(/const ITEMS = (\[[\s\S]*?\n\]);/)[1]);
-const S='/tmp/w/ac/site',out={};
+const S='/tmp/w/ac/public',out={};
 const ids={'A-B-S-2':'A-B-S-2-p132'};
 for(const {sku,group,name,img,fin,noDraw,draw,...r} of ITEMS){out[ids[sku]??sku]={file:sku,...r}}
 const add=(sku,photo,dims,est,extra={})=>out[sku]={file:sku,photo,...extra,dims,est};
