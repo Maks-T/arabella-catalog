@@ -21,6 +21,9 @@
   --paper-border: #e1e4e9;
   --paper-accent: #2b5fc8;
   --radius: 10px;
+  /* Шапка и полоса форм, под которыми останавливается прокрутка */
+  --header-height: 64px;
+  --strip-height: 68px;
   --font: 'IBM Plex Sans', Arial, sans-serif;
   --font-heading: Manrope, Arial, sans-serif;
   --font-mono: 'JetBrains Mono', ui-monospace, Menlo, monospace;
@@ -107,6 +110,10 @@ summary {
 }
 
 @media (max-width: 760px) {
+  :root {
+    --header-height: 52px;
+  }
+
   html {
     scroll-padding-top: 72px;
   }

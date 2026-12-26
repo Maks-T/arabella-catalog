@@ -12,13 +12,21 @@ import {
 import { type ReactNode, type RefObject, useEffect, useRef, useState } from 'react';
 
 import type { AssemblyInput, PlanItem } from '@/entities/assembly';
+import { useCatalog } from '@/entities/catalog';
+import { useConfiguration } from '@/entities/configuration';
 import { cx } from '@/shared/lib/format';
 import { Dialog, HiddenDialogTitle, IconButton, Muted } from '@/shared/ui';
 
-import { type SceneSpec, sceneSpec } from '../lib/scene-spec';
+import { type SceneSpec, sceneSpec, type SlidingKit, slidingSceneSpec } from '../lib/scene-spec';
 import type { NodePosition, ShowerView } from '../lib/shower-view';
 
 import s from './shower-viewer.module.css';
+
+/** Распашную дверь открывают на прямой угол, меньший угол подписан */
+const FULL_ANGLE = 90;
+
+const openLabel = (angle: number | null) =>
+  angle !== null && angle < FULL_ANGLE ? `Открыть двери до ${angle}°` : 'Открыть двери';
 
 /** Узлы едут за сценой каждый кадр, поэтому их двигают мимо React */
 function moveNodes(container: HTMLElement | null, positions: NodePosition[]) {
@@ -35,6 +43,7 @@ function useShowerView(
 ) {
   const [view, setView] = useState<ShowerView | null>(null);
   const [failed, setFailed] = useState(false);
+  const [angle, setAngle] = useState<number | null>(null);
 
   useEffect(() => {
     let cancelled = false;
@@ -46,6 +55,7 @@ function useShowerView(
         opened = new module.ShowerView(host.current!, {
           pageScroll,
           onNodes: (positions) => moveNodes(nodes.current, positions),
+          onAngle: setAngle,
         });
         setView(opened);
       } catch (error) {
@@ -61,31 +71,32 @@ function useShowerView(
     };
   }, [host, nodes, pageScroll]);
 
-  return { view, failed };
+  return { view, failed, angle };
 }
 
 interface SceneProps {
-  input: AssemblyInput;
-  plan: PlanItem[];
+  spec: SceneSpec;
+  finish: string;
+  /** Артикулы деталей без 3D-модели, вместо них стоят простые формы */
+  simplified?: string[];
   /** Кнопка узла. main: первое место узла, на нём стоит номер */
-  renderNode: (item: PlanItem, main: boolean) => ReactNode;
+  renderNode?: (slot: string, main: boolean) => ReactNode;
 }
 
 function ShowerScene({
-  input,
-  plan,
+  spec,
+  finish,
+  simplified = [],
   renderNode,
   big,
   onBigChange,
 }: SceneProps & { big: boolean; onBigChange: (big: boolean) => void }) {
   const host = useRef<HTMLDivElement>(null);
   const nodes = useRef<HTMLDivElement>(null);
-  const { view, failed } = useShowerView(host, nodes, !big);
+  const { view, failed, angle } = useShowerView(host, nodes, !big);
   const [open, setOpen] = useState(false);
   const [numbered, setNumbered] = useState(true);
 
-  const { finish } = input.config;
-  const spec = sceneSpec(input, plan);
   // Описание сцены целиком в строке: эффект срабатывает, только когда она правда изменилась
   const signature = JSON.stringify(spec);
 
@@ -101,14 +112,9 @@ function ShowerScene({
       <div ref={host} className={s.canvas} />
       {view ? (
         <div ref={nodes} className={s.nodes} hidden={!numbered}>
-          {spec.slots.map((slot, i) => {
-            const item = plan.find(({ slot: { slot: name } }) => name === slot);
-            return (
-              <span key={`${slot}-${i}`}>
-                {item && renderNode(item, spec.slots.indexOf(slot) === i)}
-              </span>
-            );
-          })}
+          {spec.slots.map((slot, i) => (
+            <span key={`${slot}-${i}`}>{renderNode?.(slot, spec.slots.indexOf(slot) === i)}</span>
+          ))}
         </div>
       ) : (
         <Muted className={s.message}>
@@ -125,7 +131,7 @@ function ShowerScene({
           {hasDoor && (
             <IconButton
               icon={open ? DoorOpen : DoorClosed}
-              label={open ? 'Закрыть двери' : 'Открыть двери'}
+              label={open ? 'Закрыть двери' : openLabel(angle)}
               aria-pressed={open}
               onClick={() => {
                 setOpen(!open);
@@ -133,11 +139,13 @@ function ShowerScene({
               }}
             />
           )}
-          <IconButton
-            icon={numbered ? Eye : EyeOff}
-            label={numbered ? 'Скрыть номера узлов' : 'Показать номера узлов'}
-            onClick={() => setNumbered(!numbered)}
-          />
+          {renderNode && (
+            <IconButton
+              icon={numbered ? Eye : EyeOff}
+              label={numbered ? 'Скрыть номера узлов' : 'Показать номера узлов'}
+              onClick={() => setNumbered(!numbered)}
+            />
+          )}
           <IconButton icon={RotateCcw} label="Исходный вид" onClick={() => view.home()} />
           <IconButton
             className={s.zoom}
@@ -153,12 +161,17 @@ function ShowerScene({
           />
         </div>
       )}
+      {view && simplified.length > 0 && (
+        <Muted small className={s.simplified}>
+          Без 3D-модели, показано условно: {simplified.join(', ')}
+        </Muted>
+      )}
     </div>
   );
 }
 
-/** Душевая в 3D: вращение, приближение, двери. На весь экран открывается окном */
-export function ShowerViewer(props: SceneProps) {
+/** Вращение, приближение, двери. На весь экран открывается окном */
+function ExpandableScene(props: SceneProps) {
   const [big, setBig] = useState(false);
   const scene = <ShowerScene {...props} big={big} onBigChange={setBig} />;
   if (!big) return scene;
@@ -168,4 +181,37 @@ export function ShowerViewer(props: SceneProps) {
       {scene}
     </Dialog>
   );
+}
+
+/** Душевая конструктора: стёкла и выбранные в узлах детали */
+export function ShowerViewer({
+  input,
+  plan,
+  renderNode,
+}: {
+  input: AssemblyInput;
+  plan: PlanItem[];
+  renderNode: (item: PlanItem, main: boolean) => ReactNode;
+}) {
+  const simplified = plan.flatMap(({ part, skipped }) =>
+    part && !skipped && !input.catalog.models[part.id] ? [part.sku] : []
+  );
+  return (
+    <ExpandableScene
+      simplified={simplified}
+      spec={sceneSpec(input, plan)}
+      finish={input.config.finish}
+      renderNode={(name, main) => {
+        const item = plan.find(({ slot }) => slot.slot === name);
+        return item && renderNode(item, main);
+      }}
+    />
+  );
+}
+
+/** Раздвижная душевая из PDF */
+export function SlidingViewer({ kit }: { kit: SlidingKit }) {
+  const catalog = useCatalog();
+  const config = useConfiguration();
+  return <ExpandableScene spec={slidingSceneSpec(catalog, config, kit)} finish={config.finish} />;
 }

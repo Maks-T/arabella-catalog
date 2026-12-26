@@ -19,7 +19,7 @@ import {
 } from '@/entities/assembly';
 import { useCatalog } from '@/entities/catalog';
 import { doorWeight } from '@/entities/configuration';
-import { Tile, Tiles, TypeScheme } from '@/entities/shower';
+import { type TileItem, Tiles, TypeScheme } from '@/entities/shower';
 import { openPicker, PartPicker } from '@/features/add-extra-part';
 import { copyParts } from '@/features/copy-parts';
 import { ParametersForm } from '@/features/edit-parameters';
@@ -44,30 +44,24 @@ const WIDE_SCREEN = 1000;
 function BaseTiles() {
   const { types } = useCatalog();
   const baseId = useAssembly((state) => state.baseId);
-  return (
-    <Tiles current={baseId}>
-      <Tile
-        title="Своя схема с нуля"
-        note="Из дверей и стёкол"
-        picture={
-          <span className={s.ownTile} aria-hidden="true">
-            +
-          </span>
-        }
-        current={baseId === 0}
-        onSelect={() => navigate('builder-0')}
-      />
-      {types.map((type) => (
-        <Tile
-          key={type.id}
-          title={type.title}
-          picture={<TypeScheme type={type} />}
-          current={type.id === baseId}
-          onSelect={() => navigate(`builder-${type.id}`)}
-        />
-      ))}
-    </Tiles>
-  );
+  const own: TileItem = {
+    id: 0,
+    title: 'Своя схема с нуля',
+    note: 'Из дверей и стёкол',
+    picture: (height) => (
+      <span className={s.ownTile} style={{ fontSize: height * 0.37 }} aria-hidden="true">
+        +
+      </span>
+    ),
+    onSelect: () => navigate('builder-0'),
+  };
+  const typical = types.map((type): TileItem => ({
+    id: type.id,
+    title: type.title,
+    picture: (height) => <TypeScheme type={type} height={height} />,
+    onSelect: () => navigate(`builder-${type.id}`),
+  }));
+  return <Tiles items={[own, ...typical]} current={baseId} />;
 }
 
 interface AssemblySideProps {

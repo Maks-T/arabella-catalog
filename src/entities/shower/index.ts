@@ -13,4 +13,4 @@ export {
   useCurrentKit,
   useShower,
 } from './model/shower-store';
-export { Tile, Tiles, TypeScheme } from './ui/type-tile';
+export { type TileItem, Tiles, TypeScheme } from './ui/type-tile';

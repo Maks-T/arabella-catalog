@@ -1,3 +1,7 @@
 .note {
   margin-top: 6px;
 }
+
+.scene.scene {
+  padding: 0;
+}

@@ -6,13 +6,15 @@ import { fitsGlass, hasFinish } from '@/entities/catalog/@x/shower';
 import { useConfiguration } from '@/entities/configuration/@x/shower';
 import { persistFields } from '@/shared/lib/saved-state';
 
-export type ShowerPicture = 'drawing' | 'photo' | 'plan';
+export type ShowerPicture = 'drawing' | 'photo' | 'plan' | '3d';
 
 interface ShowerState {
   typeId: number;
   /** Выбранный проект каждого типа */
   kitByType: Record<string, string>;
   picture: ShowerPicture | '';
+  /** Раскрыты плитки всех форм, иначе видна одна строка */
+  formsOpen: boolean;
 }
 
 /** Проект из PDF, показанный для типа душевой */
@@ -26,9 +28,10 @@ export const useShower = create<ShowerState>(() => ({
   typeId: 1,
   kitByType: {},
   picture: '',
+  formsOpen: true,
 }));
 
-persistFields(useShower, { typeId: 't', kitByType: 'kit', picture: 'pic' });
+persistFields(useShower, { typeId: 't', kitByType: 'kit', picture: 'pic', formsOpen: 'forms' });
 
 export const typeById = (catalog: Catalog, id: number) =>
   catalog.types.find((type) => type.id === id);
@@ -55,6 +58,8 @@ export function useCurrentKit() {
 }
 
 export const setShowerPicture = (picture: ShowerPicture) => useShower.setState({ picture });
+
+export const showForms = (formsOpen: boolean) => useShower.setState({ formsOpen });
 
 export const rememberKit = (typeId: number, kitId: string) =>
   useShower.setState(({ kitByType }) => ({ kitByType: { ...kitByType, [typeId]: kitId } }));

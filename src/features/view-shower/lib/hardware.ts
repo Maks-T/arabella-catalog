@@ -16,6 +16,7 @@ import type { GlassPane, PartModel } from '@/entities/catalog';
 import { extrudeProfile, loadPartScene, type Stage } from '@/entities/part-scene';
 import { loadProfile } from '@/shared/api';
 
+import type { HingeRange } from './door-angles';
 import type { SlotPart } from './scene-spec';
 import { direction, MM, toScene, UP } from './space';
 
@@ -23,7 +24,7 @@ import { direction, MM, toScene, UP } from './space';
 export interface PlacedPart {
   object: Object3D;
   /** У петли: узел, который поворачивается вместе со створкой, и знак поворота */
-  leaf?: { node: Object3D; sign: 1 | -1 };
+  leaf?: { node: Object3D; sign: 1 | -1; range?: HingeRange };
 }
 
 /** Штанга проходит через держатель на столько ниже его верха, мм */
@@ -31,6 +32,7 @@ const ROD_BELOW_TOP = 16;
 const DEFAULT_ROD_RISE = 20;
 const HANDLE_MARGIN = 40;
 const HANDLE_FROM_EDGE = 75;
+const LONG_HANDLE = 150;
 
 const X = new Vector3(1, 0, 0);
 const FLIP = new Quaternion().setFromAxisAngle(X, Math.PI);
@@ -44,7 +46,7 @@ const sizeOf = (object: Object3D) => new Box3().setFromObject(object);
 const alongGlass = (heading: number) =>
   new Quaternion().setFromAxisAngle(UP, Math.PI - MathUtils.degToRad(heading));
 
-const fromBasis = (x: Vector3, y: Vector3) =>
+export const fromBasis = (x: Vector3, y: Vector3) =>
   new Quaternion().setFromRotationMatrix(
     new Matrix4().makeBasis(x, y, new Vector3().crossVectors(x, y))
   );
@@ -93,7 +95,12 @@ function needsFlip(model: PartModel, anchor: Anchor, yaw: Quaternion, panelHeadi
   return front.dot(outside(panelHeading)) < 0;
 }
 
-function placeJoint(object: Object3D, model: PartModel, anchor: Anchor, panel?: PlacedPanel) {
+function placeJoint(
+  object: Object3D,
+  model: PartModel,
+  anchor: Anchor,
+  panel?: PlacedPanel
+): PlacedPart {
   const yaw = alongGlass(anchor.heading);
   const flip = needsFlip(model, anchor, yaw, panel?.heading ?? anchor.heading);
   const offset = jointOffset(model, sizeOf(object), anchor);
@@ -102,10 +109,29 @@ function placeJoint(object: Object3D, model: PartModel, anchor: Anchor, panel?: 
     .copy(toScene(anchor.at, anchor.at.y))
     .addScaledVector(direction(anchor.heading), offset * MM);
   const node = object.getObjectByName('door');
-  return { object, leaf: node && { node, sign: flip ? (-1 as const) : (1 as const) } };
+  if (!node) return { object };
+  // Перевёрнутая петля ходит в те же углы, но в другую сторону
+  const sign = flip ? -1 : 1;
+  const { range } = model;
+  const turned = range && flip ? ([-range[1], -range[0]] as const) : range;
+  return { object, leaf: { node, sign, range: turned } };
+}
+
+/** Длинные ручки в моделях лежат, а на двери стоят, как на чертежах PDF */
+function standHandle(object: Object3D) {
+  const { x, y } = sizeOf(object).getSize(new Vector3());
+  if (x < LONG_HANDLE * MM || x < y) return;
+  for (const part of object.children) {
+    part.quaternion.premultiply(
+      new Quaternion().setFromAxisAngle(new Vector3(0, 0, 1), Math.PI / 2)
+    );
+    part.position.applyAxisAngle(new Vector3(0, 0, 1), Math.PI / 2);
+  }
+  object.updateMatrixWorld(true);
 }
 
 function placeHandle(object: Object3D, model: PartModel, anchor: Anchor, panel: PlacedPanel) {
+  standHandle(object);
   const size = sizeOf(object);
   // Длинная ручка не должна выходить за край створки
   const half = Math.max(size.max.x, -size.min.x) / MM;

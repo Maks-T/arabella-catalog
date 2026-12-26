@@ -56,6 +56,14 @@
   gap: 6px;
 }
 
+.simplified {
+  position: absolute;
+  left: 10px;
+  top: 8px;
+  max-width: calc(100% - 80px);
+  pointer-events: none;
+}
+
 .big .tools {
   top: calc(8px + env(safe-area-inset-top));
 }

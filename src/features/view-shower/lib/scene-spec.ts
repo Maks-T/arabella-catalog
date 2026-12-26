@@ -6,7 +6,12 @@ import {
   showerLayout,
   type ShowerLayout,
 } from '@/entities/assembly';
-import type { PartModel } from '@/entities/catalog';
+import type { Catalog, KitForm, PartModel } from '@/entities/catalog';
+import type { Configuration } from '@/entities/configuration';
+
+import { type SlidingPart, SLIDING_SYSTEMS, type SlidingSystem } from '../config/sliding-systems';
+
+import { slidingLayout, type SlidingLayout } from './sliding-layout';
 
 /** Деталь узла: без model рисуется простой формой, null: узел пуст или исключён */
 export interface SlotPart {
@@ -22,6 +27,12 @@ export interface SceneSpec {
   glass: number;
   /** Пока форма та же, ракурс не сбрасывается */
   form: string;
+  /** Раздвижная душевая из PDF: створки едут по треку, узлов у неё нет */
+  sliding?: {
+    system: SlidingSystem;
+    plan: SlidingLayout;
+    models: Partial<Record<SlidingPart, PartModel>>;
+  };
 }
 
 export function sceneSpec(input: AssemblyInput, plan: PlanItem[]): SceneSpec {
@@ -42,5 +53,41 @@ export function sceneSpec(input: AssemblyInput, plan: PlanItem[]): SceneSpec {
     parts: slots.map(partOf),
     glass: Number(config.glass) || 8,
     form: `${assembly.baseId}:${layout.panels.map(({ kind, heading }) => kind + heading).join()}`,
+  };
+}
+
+/** Проект из PDF, у которого есть 3D-вид */
+export interface SlidingKit {
+  id: string;
+  form: KitForm;
+}
+
+export const hasSlidingView = ({ id }: SlidingKit) => !!SLIDING_SYSTEMS[id];
+
+const MIN_WIDTH = 300;
+const MIN_HEIGHT = 500;
+
+export function slidingSceneSpec(
+  catalog: Catalog,
+  config: Configuration,
+  { id, form }: SlidingKit
+): SceneSpec {
+  const system = SLIDING_SYSTEMS[id]!;
+  const glass = Number(config.glass) || 8;
+  const plan = slidingLayout(form, system, {
+    doorWidth: Math.max(MIN_WIDTH, Number(config.doorWidth) || 700),
+    doorHeight: Math.max(MIN_HEIGHT, Number(config.doorHeight) || 2000),
+    glass,
+  });
+  const models = Object.fromEntries(
+    Object.entries(system.models ?? {}).map(([part, partId]) => [part, catalog.models[partId]])
+  );
+  return {
+    layout: plan.layout,
+    slots: [],
+    parts: [],
+    glass,
+    form: `${id}:${form}`,
+    sliding: { system, plan, models },
   };
 }

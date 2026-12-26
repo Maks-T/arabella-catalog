@@ -11,7 +11,7 @@ import {
   selectKit,
   setShowerPicture,
   type ShowerPicture,
-  Tile,
+  type TileItem,
   Tiles,
   typeById,
   TypeScheme,
@@ -20,7 +20,8 @@ import {
 } from '@/entities/shower';
 import { ParametersForm } from '@/features/edit-parameters';
 import { IMAGE_TITLES } from '@/features/view-drawings';
-import { plural } from '@/shared/lib/format';
+import { hasSlidingView, SlidingViewer } from '@/features/view-shower';
+import { cx, plural } from '@/shared/lib/format';
 import { currentHash, navigate, writeHash } from '@/shared/lib/hash-route';
 import {
   Actions,
@@ -47,30 +48,25 @@ const PICTURES: [ShowerPicture, string][] = [
   ['drawing', 'Чертёж'],
   ['photo', 'Картинка'],
   ['plan', 'Схема типа'],
+  ['3d', '3D'],
 ];
 
 function TypeTiles() {
   const { types } = useCatalog();
   const typeId = useShower((state) => state.typeId);
   const sorted = [...types].sort((a, b) => Number(!a.kits.length) - Number(!b.kits.length));
-  return (
-    <Tiles current={typeId}>
-      {sorted.map((type) => {
-        const count = type.kits.length;
-        return (
-          <Tile
-            key={type.id}
-            title={type.title}
-            note={count ? plural(count, 'проект', 'проекта', 'проектов') : 'Нет в PDF'}
-            picture={<TypeScheme type={type} />}
-            current={type.id === typeId}
-            disabled={!count}
-            onSelect={() => navigate(`shower-${type.id}`)}
-          />
-        );
-      })}
-    </Tiles>
-  );
+  const items = sorted.map((type): TileItem => {
+    const count = type.kits.length;
+    return {
+      id: type.id,
+      title: type.title,
+      note: count ? plural(count, 'проект', 'проекта', 'проектов') : 'Нет в PDF',
+      picture: (height) => <TypeScheme type={type} height={height} />,
+      disabled: !count,
+      onSelect: () => navigate(`shower-${type.id}`),
+    };
+  });
+  return <Tiles items={items} current={typeId} />;
 }
 
 function KitStage() {
@@ -80,16 +76,20 @@ function KitStage() {
   const type = typeById(catalog, typeId)!;
   const { sku, im } = kit.part;
 
-  const pictures = PICTURES.filter(([id]) => id === 'plan' || im[id]);
+  const pictures = PICTURES.filter(([id]) => {
+    if (id === '3d') return hasSlidingView(kit);
+    return id === 'plan' || im[id];
+  });
   const picture = pictures.some(([id]) => id === wanted)
     ? (wanted as ShowerPicture)
     : pictures[0][0];
-  const isPlan = picture === 'plan';
+  const isSheet = picture === 'drawing' || picture === 'photo';
   const openFull = () =>
     openTypeDrawings(catalog, typeId, kit, wanted === 'photo' ? 'photo' : 'drawing');
 
   return (
     <Stage
+      areaClassName={cx(picture === '3d' && s.scene)}
       bar={
         <>
           <Segmented
@@ -98,17 +98,21 @@ function KitStage() {
             value={picture}
             onChange={setShowerPicture}
           />
-          {!isPlan && <IconButton icon={Maximize2} label="На весь экран" onClick={openFull} />}
+          {isSheet && <IconButton icon={Maximize2} label="На весь экран" onClick={openFull} />}
         </>
       }
     >
-      <KitPicture
-        key={isPlan ? `plan-${type.id}` : `${picture}-${kit.id}`}
-        sprite={isPlan ? type.sp : im[picture]!}
-        alt={isPlan ? `Схема и план: ${type.title}` : `${IMAGE_TITLES[picture]} ${sku}`}
-        vector={!isPlan}
-        onOpen={isPlan ? undefined : openFull}
-      />
+      {picture === '3d' ? (
+        <SlidingViewer kit={kit} />
+      ) : (
+        <KitPicture
+          key={isSheet ? `${picture}-${kit.id}` : `plan-${type.id}`}
+          sprite={isSheet ? im[picture]! : type.sp}
+          alt={isSheet ? `${IMAGE_TITLES[picture]} ${sku}` : `Схема и план: ${type.title}`}
+          vector={isSheet}
+          onOpen={isSheet ? openFull : undefined}
+        />
+      )}
     </Stage>
   );
 }

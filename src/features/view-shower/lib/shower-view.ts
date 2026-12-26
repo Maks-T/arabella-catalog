@@ -1,24 +1,24 @@
 import { Box3, Group, MathUtils, Object3D, type PerspectiveCamera, Vector3 } from 'three';
 
-import type { Anchor, PlacedPanel } from '@/entities/assembly';
+import type { Anchor, PlacedPanel, PlanPoint, ShowerLayout } from '@/entities/assembly';
 import { createStage, disposeGeometry, paintMetal, type Stage } from '@/entities/part-scene';
 import { prefersReducedMotion } from '@/shared/lib/motion';
 
+import { type HingeRange, leafAxes, type LeafAxis, openAngles } from './door-angles';
 import { createGlass } from './glass';
 import { type PlacedPart, placePart, rodRiseOf } from './hardware';
 import { createRoom, fadeWalls, type RoomWall } from './room';
 import type { SceneSpec } from './scene-spec';
+import { sideClamps, SlidingHardware } from './sliding-hardware';
+import type { SlidingLayout } from './sliding-layout';
 import { direction, MM, toScene } from './space';
 
-const OPEN_ANGLE = 75;
-/** Гармошка складывается внутрь почти полностью */
-const FOLD_ANGLE = 62;
-const SWING_MS = 1000;
-/** Ось петли стоит в стороне от стыка, мм */
-const HINGE_INSET = 18;
+const SWING_MS = 1300;
 /** Ракурс как на схемах каталога: спереди справа и немного сверху */
 const HOME = new Vector3(0.62, 0.42, 1.25);
 const FILL = 0.94;
+/** Номер ручки стоит выше неё, мм */
+const HANDLE_NODE_RISE = 170;
 const ZOOM_STEP = 1.35;
 /** Самое сильное приближение, доля расстояния исходного вида */
 const CLOSEST = 0.18;
@@ -27,6 +27,8 @@ interface Leaf {
   group: Group;
   /** Поворот открытой створки, градусы */
   openAngle: number;
+  /** Сдвиг открытой раздвижной створки, м */
+  slide?: Vector3;
 }
 
 let showerStage: Stage | undefined;
@@ -50,6 +52,7 @@ export class ShowerView {
   private readonly stage = getShowerStage();
   private readonly host: HTMLElement;
   private readonly onNodes: (positions: NodePosition[]) => void;
+  private readonly onAngle: (angle: number | null) => void;
   private readonly resizeObserver = new ResizeObserver(() => this.resize());
   private root = new Group();
   private walls: RoomWall[] = [];
@@ -63,10 +66,20 @@ export class ShowerView {
 
   constructor(
     host: HTMLElement,
-    { pageScroll, onNodes }: { pageScroll: boolean; onNodes: (positions: NodePosition[]) => void }
+    {
+      pageScroll,
+      onNodes,
+      onAngle,
+    }: {
+      pageScroll: boolean;
+      onNodes: (positions: NodePosition[]) => void;
+      /** Наименьший угол, до которого открываются распашные створки */
+      onAngle: (angle: number | null) => void;
+    }
   ) {
     this.host = host;
     this.onNodes = onNodes;
+    this.onAngle = onAngle;
     const { renderer, scene } = this.stage;
     scene.add(this.root);
     this.stage.afterDraw = () => this.placeNodes();
@@ -85,7 +98,9 @@ export class ShowerView {
     const room = createRoom(spec.layout);
     next.add(room.group);
 
-    const leaves = createLeaves(spec.layout.panels, next);
+    const { leaves, axes } = spec.sliding
+      ? createSlides(spec.sliding.plan, next)
+      : createLeaves(spec.layout.panels, next);
     const parentOf = (door?: number) => (door === undefined ? next : leaves.get(door)!.group);
     for (const [i, panel] of spec.layout.panels.entries()) {
       attach(createGlass(panel, spec.glass, stage), parentOf(leaves.has(i) ? i : undefined));
@@ -98,7 +113,7 @@ export class ShowerView {
     });
 
     // Прежняя фурнитура остаётся на экране, пока новая не готова, если форма не изменилась
-    const placed = this.loadParts(spec);
+    const placed = Promise.all([this.loadParts(spec), this.loadSliding(spec)]);
     const sameForm = spec.form === this.form;
     if (sameForm) await placed;
     if (build !== this.build) return;
@@ -109,15 +124,46 @@ export class ShowerView {
     this.leaves = leaves;
     this.nodes = nodes;
     stage.scene.add(next);
+    this.limitAngles(spec.layout, axes);
     this.turnLeaves(this.opened);
     if (!sameForm) {
       this.form = spec.form;
       this.home();
     }
 
-    const parts = await placed;
+    const [parts, sliding] = await placed;
     if (build !== this.build) return;
+    this.setAngles(0);
     this.addParts(parts, spec.layout.anchors, parentOf);
+    for (const { door, still, moving } of sliding) {
+      next.add(still);
+      attach(moving, parentOf(door));
+    }
+    if (spec.sliding) next.add(sideClamps(spec.sliding.plan, stage));
+    this.limitAngles(spec.layout, axes);
+    this.turnLeaves(this.opened);
+  }
+
+  private async loadSliding({ sliding, glass }: SceneSpec) {
+    if (!sliding) return [];
+    const { system, models, plan } = sliding;
+    return new SlidingHardware(this.stage, system, models, plan, glass).build();
+  }
+
+  /** Створка открывается настолько, насколько позволяют её петли, стены и соседние стёкла */
+  private limitAngles(layout: ShowerLayout, axes: LeafAxis[]) {
+    const rangeOf = (door: number): HingeRange | undefined => {
+      const ranges = this.hinges.flatMap(({ part, door: own }) =>
+        own === door && part.leaf?.range ? [part.leaf.range] : []
+      );
+      if (!ranges.length) return undefined;
+      return [Math.max(...ranges.map(([low]) => low)), Math.min(...ranges.map(([, high]) => high))];
+    };
+    const angles = openAngles(layout, axes, rangeOf);
+    for (const [door, angle] of angles) this.leaves.get(door)!.openAngle = angle;
+    this.onAngle(
+      axes.length ? Math.min(...axes.map(({ door }) => Math.abs(angles.get(door)!))) : null
+    );
   }
 
   private loadParts({ layout, parts }: SceneSpec) {
@@ -147,7 +193,6 @@ export class ShowerView {
     anchors: Anchor[],
     parentOf: (door?: number) => Object3D
   ) {
-    this.setAngles(0);
     this.hinges = [];
     for (const [i, part] of parts.entries()) {
       if (!part) continue;
@@ -158,12 +203,12 @@ export class ShowerView {
         this.hinges.push({ part, door });
       } else attach(part.object, parentOf(door));
     }
-    this.turnLeaves(this.opened);
   }
 
   private setAngles(share: number) {
-    for (const { group, openAngle } of this.leaves.values()) {
+    for (const { group, openAngle, slide } of this.leaves.values()) {
       group.rotation.y = MathUtils.degToRad(openAngle * share);
+      if (slide) group.position.copy(slide).multiplyScalar(share);
     }
     this.root.updateMatrixWorld(true);
   }
@@ -279,29 +324,34 @@ export class ShowerView {
 /** Створки вращаются вокруг петель. Вторая створка гармошки висит на первой */
 function createLeaves(panels: PlacedPanel[], root: Group) {
   const leaves = new Map<number, Leaf>();
-  const doors = [...panels.entries()].filter(([, { kind }]) => kind === 'door');
-
-  for (const [index, panel] of doors.filter(([, { folded }]) => !folded)) {
-    const left = panel.hinges === 'left';
-    const inward = direction(panel.heading - (left ? 0 : (panel.arc ?? 0) + 180));
+  const axes = leafAxes(panels);
+  const addLeaf = (door: number, axis: PlanPoint, parent: Object3D) => {
     const group = new Group();
-    group.position
-      .copy(toScene(left ? panel.start : panel.end))
-      .addScaledVector(inward, HINGE_INSET * MM);
-    root.add(group);
-
-    const outward = left ? -1 : 1;
-    const second = index - outward;
-    const isFold = !!panels[second]?.folded;
-    leaves.set(index, { group, openAngle: outward * (isFold ? -FOLD_ANGLE : OPEN_ANGLE) });
-    if (!isFold) continue;
-
-    const secondGroup = new Group();
-    secondGroup.position.copy(toScene(left ? panel.end : panel.start));
-    attach(secondGroup, group);
-    leaves.set(second, { group: secondGroup, openAngle: outward * FOLD_ANGLE * 2 });
+    group.position.copy(toScene(axis));
+    attach(group, parent);
+    leaves.set(door, { group, openAngle: 0 });
+    return group;
+  };
+  for (const { door, axis, folded } of axes) {
+    const group = addLeaf(door, axis, root);
+    if (folded) addLeaf(folded.door, folded.axis, group);
   }
-  return leaves;
+  return { leaves, axes };
+}
+
+/** Раздвижные створки едут вдоль фасада */
+function createSlides({ sides }: SlidingLayout, root: Group) {
+  const leaves = new Map<number, Leaf>();
+  for (const { door, heading, travel } of sides) {
+    const group = new Group();
+    root.add(group);
+    leaves.set(door, {
+      group,
+      openAngle: 0,
+      slide: direction(heading).multiplyScalar(travel * MM),
+    });
+  }
+  return { leaves, axes: [] as LeafAxis[] };
 }
 
 /** С какого расстояния все углы коробки видны в кадре */
@@ -327,7 +377,8 @@ function attach(object: Object3D, parent: Object3D) {
   parent.add(object);
 }
 
-/** Номер уплотнителя стоит посередине стекла, а не у пола */
+/** Номер уплотнителя стоит посередине стекла, а не у пола, номер ручки её не закрывает */
 function nodePosition({ at, kind, length = 0 }: Anchor) {
-  return toScene(at, kind === 'joint' ? at.y + length * 0.62 : at.y);
+  if (kind === 'handle') return toScene(at, at.y + HANDLE_NODE_RISE);
+  return toScene(at, kind === 'joint' ? at.y + length * 0.72 : at.y);
 }
