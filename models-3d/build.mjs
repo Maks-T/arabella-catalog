@@ -913,5 +913,6 @@ for (const name of ['hinges', 'clamps', 'sections', 'bars', 'butt']) {
   const make = await (await import(`./${name}.mjs`)).default(K);
   if (make) await (await import(`./${name}-list.mjs`)).default(make);
 }
+await (await import('./more.mjs')).default(K);
 await writeFile(`${outDir}/specs.json`, JSON.stringify(specs, null, 1));
 await writeFile(`${outDir}/profiles.json`, JSON.stringify(profiles));
