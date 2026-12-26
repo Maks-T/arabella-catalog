@@ -50,6 +50,8 @@ export default async (K) => {
   }
 
   /** o: kind 180 | 135 | 90 | 'wall', W/H ширина и полувысота накладки, T толщина, screws, hg от кромки стекла до оси выреза, cut [глубина, полувысота, вид], notch, g зазор */
+  // У этих петель углы пластины на фото скруглены, на чертеже упрощены до прямых
+  const RND = new Set(['A-301', 'A-305', 'A-SHT-C', 'A-SHT-C3', 'AX-301', 'AX-305', 'AT-SHT-C', 'AT-SHT-C3']);
   return async function hinge(sku, o) {
     o = { T: 4.5, pad: 1, H: 45, W: 56, r: 4.5, style: 'bevel', hx: 37, hg: 37, sy: 28.5, g: 6, cut: [41, 31, { c: [37, 28.5, 8] }], notch: { len: 30, y: [[-22.7, 22.7]] }, ...o };
     o.screws ??= [[-o.hx, -o.sy], [-o.hx, o.sy]];
@@ -67,7 +69,7 @@ export default async (K) => {
     const cutSpec = (x1, c) => ({ cut: [+(x1 - c[0]).toFixed(2), -c[1], c[1]], cutp: cutPath(x1, ...c) });
     const wall = [], out = { swing: true, pane, ...cutSpec(ge, o.cut), ...(holes && { holes }) };
     if (o.kind === 'wall') {
-      const { z0, z1, h, at, t = 4, fix = [], hole = [5.2], recess, trough } = o.plate, face = E + o.g, r = o.plate.r ?? 0.6, rr = Array(4).fill(r);
+      const { z0, z1, h, at, t = 4, fix = [], hole = [5.2], recess, trough } = o.plate, face = E + o.g, r = o.plate.r ?? (RND.has(sku) ? 5 : 0.6), rr = Array(4).fill(r);
       let p = Manifold.hull([ext(poly(rrect(-z1, -h, -z0, h, rr)), t - 0.4), ext(poly(rrect(-z1 + 0.4, -h + 0.4, -z0 - 0.4, h - 0.4, rr)), t)]).mirror([0, 0, 1]).translate([0, 0, t]);
       if (recess) p = p.subtract(boxAt(-recess[1], -recess[2], -1, -recess[0], recess[2], 0.8));
       for (const [z, y, L = 0, ...d] of at) { const q = d.length ? d : hole; p = p.subtract(plateHole(q[0], q[1], L, t).mirror([0, 0, 1]).translate([0, 0, t]).translate([-z, y, 0])); }
@@ -112,7 +114,7 @@ export default async (K) => {
     const at0 = Math.max(...door.flatMap((d) => wall.map(([w]) => d[0].intersect(w).volume())));
     if (at0 > 1.5) console.log(`${sku}: ПЕРЕСЕЧЕНИЕ в закрытом положении`, at0.toFixed(1));
     const view = o.view ?? { wall: [-1, 0.55, 1.2], 180: [0.8, 0.45, 1.2], 135: [0.45, 0.45, 1.1], 90: [0.8, 0.5, 1.1] }[o.kind];
-    spec(sku, { photo: view, ...out }, o.dims, [`Ось вращения в ${E} мм от края накладки`, ...(o.est ?? [])]);
+    spec(sku, { photo: view, ...out }, o.dims, [`Ось вращения в ${E} мм от края накладки`, ...(RND.has(sku) ? ['Скругление углов пластины 5 мм: по фото, на чертеже углы прямые'] : []), ...(o.est ?? [])]);
     await save(sku, group('door', ...nodes(door)), group('wall', ...nodes(wall)));
   };
 };

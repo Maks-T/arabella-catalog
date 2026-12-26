@@ -7,7 +7,7 @@ import bpy, sys, json, math, time, os
 from mathutils import Vector, Matrix
 
 FIN = {'chrome': ((.86, .87, .88), .045), 'chrome_matte': ((.55, .56, .57), .3), 'black': ((.016, .017, .018), .36),
-       'gold': ((.83, .6, .24), .08), 'gold_matte': ((.62, .47, .25), .32), 'gunmetal_grey': ((.12, .125, .135), .24), 'bronze': ((.2, .11, .06), .28)}
+       'gold': ((.83, .6, .24), .08), 'gold_matte': ((.62, .47, .25), .32), 'gunmetal_grey': ((.12, .125, .135), .24), 'bronze': ((.2, .11, .06), .28), 'white': ((.8, .8, .79), .4)}
 HDR = os.path.join(bpy.utils.resource_path('LOCAL'), 'datafiles/studiolights/world/interior.exr')
 SAMPLES = int(os.environ.get('SAMPLES', 36))
 SIZE = {'alpha': (1000, 750), 'room': (1000, 750), 'shower': (720, 1080)}
@@ -31,7 +31,7 @@ def stone():
         L.new(co.outputs['Object'], n.inputs['Vector']); return n
     ramp = N.new('ShaderNodeValToRGB'); L.new(noise(1.1, 9, .65).outputs[0], ramp.inputs[0])
     ramp.color_ramp.elements[0].position, ramp.color_ramp.elements[1].position = .3, .72
-    ramp.color_ramp.elements[0].color, ramp.color_ramp.elements[1].color = (.03, .031, .033, 1), (.17, .172, .176, 1)
+    ramp.color_ramp.elements[0].color, ramp.color_ramp.elements[1].color = (.012, .0125, .0135, 1), (.075, .077, .08, 1)
     L.new(ramp.outputs[0], b.inputs['Base Color'])
     h = N.new('ShaderNodeMath'); h.operation = 'ADD'; L.new(noise(2.2, 10, .62).outputs[0], h.inputs[0])
     f = N.new('ShaderNodeMath'); f.operation = 'MULTIPLY'; f.inputs[1].default_value = .12; L.new(noise(26, 6).outputs[0], f.inputs[0]); L.new(f.outputs[0], h.inputs[1])
@@ -109,7 +109,8 @@ def render(job, mode, out):
     bpy.ops.import_scene.gltf(filepath=job['src'])
     obs = [o for o in sc.objects if o.type == 'MESH']
     c, r = FIN[job.get('finish', 'chrome')]
-    M = {'metal': shader('metal', c, 1, r, 0 if mode != 'alpha' else .00035), 'metal_face': shader('face', tuple(x * .93 for x in c), 1, r + .04, 0 if mode != 'alpha' else .0003),
+    mt = 0 if job.get('finish') == 'white' else 1  # белый: краска
+    M = {'metal': shader('metal', c, mt, r, 0 if mode != 'alpha' else .00035), 'metal_face': shader('face', tuple(x * .93 for x in c), mt, r + .04, 0 if mode != 'alpha' else .0003),
          'rubber': shader('rubber', (.012, .012, .013), 0, .6), 'plastic': shader('plastic', (.012, .012, .013), 0, .35),
          'pvc': shader('pvc', (.86, .92, .95), 0, .12, Transmission_Weight=.9, IOR=1.45), 'pvc_grey': shader('grey', (.35, .37, .39), 0, .5), 'magnet': shader('magnet', (.03, .03, .033), 0, .5),
          'crystal': shader('crystal', (.55, .9, .8), 0, .0, Transmission_Weight=1, IOR=1.52)}
@@ -183,7 +184,7 @@ def render(job, mode, out):
         flag((5, 1.9, .4), .22, 4, blk); flag((4.2, -3.4, .2), .25, 4, blk); flag((-2, 5, .3), .8, 4, blk); flag((1, 0, 7), 3, 1, blk)
     elif room:
         g = [(-4.2, -30), (30, -30), (30, 30), (-4.2, 30)]
-        mesh('table', [at((x, y, floor)) for x, y in g] + [at((x, y, floor - 1)) for x, y in g], [(0, 1, 2, 3), (4, 7, 6, 5), (0, 4, 5, 1), (0, 3, 7, 4)], stone())
+        tb = mesh('table', [at((x, y, floor)) for x, y in g] + [at((x, y, floor - 1)) for x, y in g], [(0, 1, 2, 3), (4, 7, 6, 5), (0, 4, 5, 1), (0, 3, 7, 4)], stone()); tb.visible_glossy = False; dome(.27, 1)  # металл отражает градиент, а не стол, и не сливается с ним
         # Светлая стена с тёмными рамами далеко за столом: в кадре она вне резкости
         def glow(x, a0, a1, z0, z1, col, k):
             m = bpy.data.materials.new('g'); m.use_nodes = True; b = m.node_tree.nodes['Principled BSDF']; b.inputs['Base Color'].default_value = (0, 0, 0, 1); b.inputs['Specular IOR Level'].default_value = 0
@@ -193,7 +194,7 @@ def render(job, mode, out):
         for a0, a1, z0, z1 in ((-9.5, -1.6, -2.7, 9), (2.2, 9, -1.9, 9)):
             glow(-12.9, a0, a1, z0, z1, (.03, .032, .035), 1); glow(-12.8, a0 + .45, a1 - .45, z0 + .45, z1, (.93, .97, 1), 1.5)
         area((-2.5, -4, 4.5), 2.2, 380 * (1.5 if dark else 1), (1, .98, .95)); area((1, 5, 2.5), 1.4, 130, (.93, .97, 1), 3.5)
-        area((5.5, -2.5, 3.4), 1.6, 120 * (2 if dark else 1), (1, 1, 1), 3); flag((4.5, 1.6, .8), 1.1, 3, blk); flag((3, -5.5, .5), 1.4, 3, blk); flag((6, -.6, 0), .5, 4, blk); flag((4.5, -1, 1.1), 1.2, .35, blk)
+        area((5.5, -2.5, 3.4), 1.6, 120 * (2 if dark else 1), (1, 1, 1), 3); flag((4.5, 1.9, .8), .22, 3, blk); flag((3.8, -3.6, .5), .25, 3, blk)
     else:
         n = 40; prof = [(-30, 0), (6, 0)] + [(6 + 5 * math.sin(a * math.pi / 2 / n), 5 - 5 * math.cos(a * math.pi / 2 / n)) for a in range(1, n + 1)] + [(11, 30)]
         bg = mesh('bg', [at((-u, q, floor + z)) for u, z in prof for q in (-40, 40)], [(2 * i, 2 * i + 1, 2 * i + 3, 2 * i + 2) for i in range(len(prof) - 1)], shader('bg', (.3, .31, .32), 0, .6), True)

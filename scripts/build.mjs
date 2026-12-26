@@ -41,7 +41,7 @@ for (const [id, model] of Object.entries(models)) {
   if (!ids.has(id)) errors.push(`3D-модель ${id}: нет такого товара`);
   if (!packs[`k${model.k}.json`]?.[model.file]) errors.push(`3D-модель ${id}: нет модели в m3d/k${model.k}.json`);
   for (const kind of model.pic ?? '') {
-    const pic = id + { a: '', r: '-r', s: '-s' }[kind];
+    const pic = id + { a: '', f: '-f' }[kind];
     if (!packs[`p${model.k}.json`]?.[pic]) errors.push(`3D-модель ${id}: нет картинки ${pic} в m3d/p${model.k}.json`);
   }
   if (model.profile && !profiles[model.file]) errors.push(`3D-модель ${id}: нет разреза в m3d/profiles.json`);

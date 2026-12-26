@@ -60,10 +60,10 @@ function box(x0, y0, z0, x1, y1, z1, c = 0.4) {
 function rrect(x0, y0, x1, y1, r) {
   const pts = [];
   [[x0, y0, 1, 1, 180], [x1, y0, -1, 1, 270], [x1, y1, -1, -1, 0], [x0, y1, 1, -1, 90]].forEach(([x, y, sx, sy, a0], i) => {
-    const q = r[i];
+    const q = r[i], n = q > 6 ? 24 : 8;
     if (!q) return pts.push([x, y]);
-    for (let k = 0; k <= 8; k++) {
-      const a = ((a0 + (k * 90) / 8) * Math.PI) / 180;
+    for (let k = 0; k <= n; k++) {
+      const a = ((a0 + (k * 90) / n) * Math.PI) / 180;
       pts.push([x + sx * q + q * Math.cos(a), y + sy * q + q * Math.sin(a)]);
     }
   });
