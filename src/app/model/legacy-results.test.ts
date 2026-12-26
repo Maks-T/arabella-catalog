@@ -24,6 +24,13 @@ import { restoreState } from '@/shared/lib/saved-state';
 
 import legacyResults from './legacy-results.json';
 
+/** Модели появились позже снимка, без них фильтр «Только с 3D» сравнивается на тех же данных */
+const LATER_MODELS = new Set(
+  'A-321 A-606 A-615 A-DH-800E A-H-626 A-H-691 A-H-693 A-H-694 A-H-694S A-H-695 A-H-696 A-H-696S A-H-697 A-H-698 A-L-2851 A-L-2852 A-PS-58M A-SF-09D A-SF-13D A-SGK-02 A-SGK-03 A-SH-S122 A-SK-01 A-SK-02 A-SK-04 A-SK-39 A-SK-40 A-T-35 A-Z-5103 A-Z-8411 AT-SK-01 AT-SK-09 AX-691 AX-696 AX-788'.split(
+    ' '
+  )
+);
+
 const readPublic = (file: string) => JSON.parse(readFileSync(`public/${file}`, 'utf8')) as unknown;
 
 const levelCode = ({ level }: Pick<Note, 'level'>) => (level === 'error' ? 'er' : 'wa');
@@ -35,10 +42,11 @@ describe('расчёты совпадают с прежней страницей
   let catalog: Catalog;
 
   beforeAll(() => {
+    const models = Object.entries(readPublic('m3d/models.json') as Record<string, PartModel>);
     catalog = buildCatalog(
       readPublic('items.json') as Part[],
       readPublic('ui.json') as CatalogUi,
-      readPublic('m3d/models.json') as Record<string, PartModel>
+      Object.fromEntries(models.filter(([id]) => !LATER_MODELS.has(id)))
     );
   });
 

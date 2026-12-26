@@ -1,4 +1,10 @@
-export { PICTURE_TITLES, type PictureKind, pictureName, partPictures } from './lib/pictures';
+export {
+  partPictures,
+  PICTURE_TITLES,
+  type PictureKind,
+  pictureName,
+  type RenderedKind,
+} from './lib/pictures';
 export { useTint } from './lib/use-tint';
 export {
   chooseFinish,

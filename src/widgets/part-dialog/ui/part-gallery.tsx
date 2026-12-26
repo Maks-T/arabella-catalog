@@ -6,6 +6,7 @@ import {
   PICTURE_TITLES,
   type PictureKind,
   pictureName,
+  type RenderedKind,
   useTint,
 } from '@/entities/part';
 import { loadPicture } from '@/shared/api';
@@ -17,7 +18,7 @@ import s from './part-gallery.module.css';
 const SWIPE_PX = 40;
 
 /** Картинка, снятая с 3D-модели, грузится при показе */
-function RenderedPicture({ part, kind }: { part: Part; kind: 'f' | 'a' }) {
+function RenderedPicture({ part, kind }: { part: Part; kind: RenderedKind }) {
   const pack = useCatalog().models[part.id]!.k;
   const tint = useTint(part);
   const name = pictureName(part, kind);
@@ -66,7 +67,7 @@ interface PartGalleryProps {
 /** Картинки детали: листаются стрелками и смахиванием */
 export function PartGallery({ part, pictures, current, onStep, className }: PartGalleryProps) {
   const start = useRef<[number, number] | null>(null);
-  const rendered = current === 'f' || current === 'a';
+  const rendered = !!current && current !== 'pdf';
 
   const onPointerUp = (event: PointerEvent) => {
     if (!start.current) return;

@@ -163,9 +163,12 @@ export interface PartModel extends GlassPane {
   /** Размеры с чертежа и принятые без чертежа */
   dims: string[];
   est: string[];
-  /** Готовые картинки: a без фона, f студия */
+  /** Готовые картинки: s на камне, f студия, a без фона */
   pic?: string;
+  /** Миниатюра без фона, её можно перекрасить */
   th?: Sprite;
+  /** Главное фото для плитки, только в хроме */
+  ph?: Sprite;
 }
 
 export interface Catalog {

@@ -8,6 +8,7 @@ export default async (K) => {
   const outlines = {
     rect: (W, H, r) => rrect(-W, -H, 0, H, [r, 0, 0, r]),
     long: (W, H) => rrect(-W, -H, 0, H, [9.7, 2, 2, 9.7]),
+    wedge: (W, H) => { const h = 23, p = [[-W + 6, h]]; for (let a = 0; a <= 90; a += 15) p.push([-W + 6 - 6 * Math.sin(a * D), h - 6 + 6 * Math.cos(a * D)]); return [[0, H], ...p, ...p.map(([x, y]) => [x, -y]).reverse(), [0, -H]]; },
     taper: (W, H) => { const p = [[0, -H]]; for (let a = -78; a <= 78; a += 6) p.unshift([-W + 22 - 22 * Math.cos(a * D), 22 * Math.sin(a * D)]); p.unshift([0, H]); return p; },
   };
   /** Накладка с прокладкой в местных осях: z от G наружу. Возвращает [прокладка, корпус, ...винты] */
@@ -55,7 +56,7 @@ export default async (K) => {
   return async function hinge(sku, o) {
     o = { T: 4.5, pad: 1, H: 45, W: 56, r: 4.5, style: 'bevel', hx: 37, hg: 37, sy: 28.5, g: 6, cut: [41, 31, { c: [37, 28.5, 8] }], notch: { len: 30, y: [[-22.7, 22.7]] }, ...o };
     o.screws ??= [[-o.hx, -o.sy], [-o.hx, o.sy]];
-    const Z = G + o.pad + o.T, E = o.E ?? 10, ge = E - o.hx + o.hg; // половина толщины и кромка стекла двери
+    const Z = G + o.pad + o.T, E = o.E ?? 10, ge = o.ge ?? E - o.hx + o.hg; // половина толщины и кромка стекла двери
     const swing = rod(E + o.g - 0.25, -100, 100, 128).rotate([90, 0, 0]).add(boxAt(-300, -100, -50, 0, 100, 50)); // край скруглён настолько, чтобы дверь проворачивалась
     const door = move([...leaf(o, { notch: o.notch, screws: o.front }), ...back(leaf(o, { notch: o.notch, screws: !o.front }))], (m) => m.translate([E, 0, 0]).intersect(swing));
     const far = Math.max(90, ...(o.holes ?? []).map((h) => h[0] + 35), o.cut[0] + 45), pane = [ge - far, ge, -(o.H + 55), o.H + 55], cut = [ge - o.cut[0], -o.cut[1], o.cut[1]];
@@ -64,13 +65,14 @@ export default async (K) => {
     // Язык: конец скруглён вокруг оси, поэтому дверь проворачивается, а спереди язык доходит до края выреза
     const R = o.notch.len - E - (o.play ?? 0.9), w = Math.min(R, Z);
     const lug = (x1) => o.notch.y.map(([a, b]) => { const y0 = a + (o.playY ?? 0.9), y1 = b - (o.playY ?? 0.9); return rod(R, -y1, -y0, 96).rotate([90, 0, 0]).intersect(boxAt(-R, y0 - 1, -w, R, y1 + 1, w)).add(boxAt(0, y0, -w, x1, y1, w)); });
-    const bolt = o.barrel ? [disc(3.2, w - 1.2, w - 0.2, 0.3, 32).subtract(hexCut(3, w - 0.9, 20)).translate([E - o.barrel, 0, 0])] : [];
-    const carve = (m) => o.barrel ? [-6, 6].reduce((q, y) => q.subtract(boxAt(-R - 1, y - 0.25, w - 1, E + 0.5, y + 0.25, 20)).subtract(boxAt(-R - 1, y - 0.25, -20, E + 0.5, y + 0.25, 1 - w)), m).subtract(rod(3.4, w - 1.2, 30, 32).translate([E - o.barrel, 0, 0])) : m;
+    const bolt = o.barrel ? [disc(3.2, w - 1.2, w - 0.2, 0.3, 32).subtract(hexCut(3, w - 0.9, 20)).translate([E - o.barrel, o.boltY ?? 0, 0])] : [];
+    const carve = (m) => o.barrel ? [-6, 6].reduce((q, y) => q.subtract(boxAt(-R - 1, y - 0.25, w - 1, E + 0.5, y + 0.25, 20)).subtract(boxAt(-R - 1, y - 0.25, -20, E + 0.5, y + 0.25, 1 - w)), m).subtract(rod(3.4, w - 1.2, 30, 32).translate([E - o.barrel, o.boltY ?? 0, 0])) : m;
     const cutSpec = (x1, c) => ({ cut: [+(x1 - c[0]).toFixed(2), -c[1], c[1]], cutp: cutPath(x1, ...c) });
     const wall = [], out = { swing: true, pane, ...cutSpec(ge, o.cut), ...(holes && { holes }) };
     if (o.kind === 'wall') {
       const { z0, z1, h, at, t = 4, fix = [], hole = [5.2], recess, trough } = o.plate, face = E + o.g, r = o.plate.r ?? (RND.has(sku) ? 5 : 0.6), rr = Array(4).fill(r);
       let p = Manifold.hull([ext(poly(rrect(-z1, -h, -z0, h, rr)), t - 0.4), ext(poly(rrect(-z1 + 0.4, -h + 0.4, -z0 - 0.4, h - 0.4, rr)), t)]).mirror([0, 0, 1]).translate([0, 0, t]);
+      if (o.plate.tongue) { const [a, b, k] = o.plate.tongue; p = p.add(boxAt(-b, -k, 0, -a, k, t)); } // узкая часть пластины за проушиной
       if (recess) p = p.subtract(boxAt(-recess[1], -recess[2], -1, -recess[0], recess[2], 0.8));
       for (const [z, y, L = 0, ...d] of at) { const q = d.length ? d : hole; p = p.subtract(plateHole(q[0], q[1], L, t).mirror([0, 0, 1]).translate([0, 0, t]).translate([-z, y, 0])); }
       for (const [z, y, rf = 5] of fix) p = p.subtract(rod(rf, t / 2, t + 1, 32).translate([-z, y, 0])).add(disc(rf - 0.4, t / 2 - 0.5, t - 0.4, 0.3, 32).subtract(rf > 6 ? rod(1.25, 0, 9, 24).translate([0, 5, 0]).add(rod(1.25, 0, 9, 24).translate([0, -5, 0])) : hexCut(5, t / 2 + 0.4, 9)).translate([-z, y, 0]));

@@ -9,6 +9,16 @@
   background: radial-gradient(circle at 50% 42%, #fff 20%, #dfe4ea);
 }
 
+/* Квадратное фото закрывает плитку целиком, лишнее по краям обрезается */
+.cover {
+  container-type: size;
+}
+
+.cover > [role='img'] {
+  width: max(100cqw, 100cqh) !important;
+  max-width: none;
+}
+
 .tint {
   display: grid;
   grid-template: minmax(0, 1fr) / minmax(0, 1fr);

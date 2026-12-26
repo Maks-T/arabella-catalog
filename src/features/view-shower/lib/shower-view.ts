@@ -140,8 +140,31 @@ export class ShowerView {
       attach(moving, parentOf(door));
     }
     if (spec.sliding) next.add(sideClamps(spec.sliding.plan, stage));
-    this.limitAngles(spec.layout, axes);
+    this.limitAngles(spec.layout, this.seatLeaves(axes));
     this.turnLeaves(this.opened);
+  }
+
+  /** Переносит оси створок туда, где они у выбранных петель. Двери в этот момент закрыты */
+  private seatLeaves(axes: LeafAxis[]): LeafAxis[] {
+    const seat = (door: number, axis: PlanPoint) => {
+      const hinge = this.hinges.find((item) => item.door === door);
+      if (!hinge) return axis;
+      const { x, z } = hinge.part.object.getWorldPosition(new Vector3());
+      const { group } = this.leaves.get(door)!;
+      const shift = group.worldToLocal(new Vector3(x, 0, z));
+      group.position.add(shift);
+      for (const child of group.children) child.position.sub(shift);
+      group.updateMatrixWorld(true);
+      return { x: x / MM, z: z / MM };
+    };
+    return axes.map((leaf) => ({
+      ...leaf,
+      axis: seat(leaf.door, leaf.axis),
+      folded: leaf.folded && {
+        ...leaf.folded,
+        axis: seat(leaf.folded.door, leaf.folded.axis),
+      },
+    }));
   }
 
   private async loadSliding({ sliding, glass }: SceneSpec) {
@@ -321,7 +344,7 @@ export class ShowerView {
   }
 }
 
-/** Створки вращаются вокруг петель. Вторая створка гармошки висит на первой */
+/** Створки вращаются вокруг петель, до загрузки петель ось примерная. Вторая створка гармошки висит на первой */
 function createLeaves(panels: PlacedPanel[], root: Group) {
   const leaves = new Map<number, Leaf>();
   const axes = leafAxes(panels);

@@ -49,7 +49,7 @@ function usePartLook(part: Part) {
   const chosen = useFinishChoice((state) => state[part.id]);
   const switchable = switchableFinishes(catalog, part);
   const pictures = partPictures(catalog, part);
-  // Студия снята в одном цвете: если цвет сменили, показываем картинку, которая красится
+  // «На камне» и «Студия» сняты в одном цвете: если цвет сменили, показываем картинку, которая красится
   const recolored = !!chosen && switchable.length > 0 && finish !== 'chrome';
 
   const [picture, setPicture] = useState<PictureKind | undefined>(recolored ? 'a' : pictures[0]);

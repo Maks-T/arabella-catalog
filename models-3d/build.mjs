@@ -890,7 +890,8 @@ const specs = {};
 const spec = (sku, view, dims, est) => { specs[sku] = { ...view, dims, est }; };
 /** Вырез в стекле по чертежу: глубина d, половина высоты h; c = [от кромки, от оси, R] отверстия в углах; lip = [половина высоты, глубина] расширения у кромки; trap = [d1, h2, r] сужение; wide = половина высоты у кромки, если паз сужается к дуге c.
     Точки в координатах [от кромки, y], снизу вверх */
-function cutOutline(d, h, { c, lip, trap, wide } = {}) {
+function cutOutline(d, h, { c, lip, trap, wide, raw } = {}) {
+  if (raw) return raw;
   const up = lip ? [[0, lip[0]], [lip[1], h]] : [[0, h]];
   if (trap) {
     const [d1, h2, r] = trap; up.push([d1, h], [d - r, h2 + r * 0.24]);
@@ -908,11 +909,15 @@ function cutOutline(d, h, { c, lip, trap, wide } = {}) {
 }
 /** То же в осях стекла с кромкой x1: для поля cutp */
 const cutPath = (x1, ...a) => cutOutline(...a).map(([x, y]) => [+(x1 - x).toFixed(2), +y.toFixed(2)]);
-const K = { cutOutline, cutPath, M, G, Manifold, CrossSection, poly, ext, rod, disc, box, boxAt, rrect, plate, lathe, hexCut, mesh, group, save, spec, sweep, drill, onTop, onFront, seal, seal3, magnets, ribbon, middle, tube, along, profiles, contours, svgDir, biggest, SEAL, saddle, faceMount };
+const K = { hinge: null, butt: null, cutOutline, cutPath, M, G, Manifold, CrossSection, poly, ext, rod, disc, box, boxAt, rrect, plate, lathe, hexCut, mesh, group, save, spec, sweep, drill, onTop, onFront, seal, seal3, magnets, ribbon, middle, tube, along, profiles, contours, svgDir, bow, biggest, SEAL, saddle, faceMount };
 for (const name of ['hinges', 'clamps', 'sections', 'bars', 'butt']) {
   const make = await (await import(`./${name}.mjs`)).default(K);
+  if (name === 'hinges') K.hinge = make;
+  if (name === 'butt') K.butt = make;
   if (make) await (await import(`./${name}-list.mjs`)).default(make);
 }
 await (await import('./more.mjs')).default(K);
+await (await import('./knobs.mjs')).default(K);
+await (await import('./last.mjs')).default(K);
 await writeFile(`${outDir}/specs.json`, JSON.stringify(specs, null, 1));
 await writeFile(`${outDir}/profiles.json`, JSON.stringify(profiles));

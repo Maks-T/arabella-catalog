@@ -107,7 +107,9 @@ function placeJoint(
   object.quaternion.copy(flip ? yaw.multiply(FLIP) : yaw);
   object.position
     .copy(toScene(anchor.at, anchor.at.y))
-    .addScaledVector(direction(anchor.heading), offset * MM);
+    .addScaledVector(direction(anchor.heading), offset * MM)
+    // У части петель стекло стоит в стороне от оси, поэтому деталь сдвигается так, чтобы попасть на него
+    .sub(new Vector3(0, 0, (model.at?.[1] ?? 0) * MM).applyQuaternion(object.quaternion));
   const node = object.getObjectByName('door');
   if (!node) return { object };
   // Перевёрнутая петля ходит в те же углы, но в другую сторону

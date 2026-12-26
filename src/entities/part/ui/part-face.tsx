@@ -8,7 +8,7 @@ import { useTint } from '../lib/use-tint';
 
 import s from './part-face.module.css';
 
-/** Картинка на плитке: снятая с модели, если она есть, или из PDF */
+/** Картинка на плитке: главное фото, снятая с модели в выбранном цвете или из PDF */
 export function PartFace({
   part,
   fromPdf,
@@ -23,6 +23,14 @@ export function PartFace({
   const model = useCatalog().models[part.id];
   const tint = useTint(part);
   const rendered = !!model?.pic && !fromPdf;
+  if (rendered && model.ph && !tint) {
+    return (
+      <Frame className={cx(className, s.rendered, s.cover)}>
+        <Sprite sprite={model.ph} maxHeight={400} alt={part.sku} />
+        {children}
+      </Frame>
+    );
+  }
   return (
     <Frame className={cx(className, rendered ? s.rendered : s.photo)}>
       {rendered ? (

@@ -33,12 +33,15 @@ function checkTypes(types, ids, sheets) {
   }
 }
 
-const PICTURE_SUFFIX = { a: '', f: '-f' };
+const PICTURE_SUFFIX = { a: '', f: '-f', s: '-s' };
 
-function checkModels(models, { ids, packs, profiles }) {
-  for (const [id, { k, file, pic = '', profile }] of Object.entries(models)) {
+function checkModels(models, { ids, packs, profiles, sheets }) {
+  for (const [id, { k, file, pic = '', profile, th, ph }] of Object.entries(models)) {
     const name = `3D-модель ${id}`;
     check(ids.has(id), `${name}: нет такого товара`);
+    for (const sprite of [th, ph]) {
+      check(!sprite || sheets.has(sprite[0]), `${name}: нет файла img/${sprite?.[0]}.webp`);
+    }
     check(packs[`k${k}.json`]?.[file], `${name}: нет модели в m3d/k${k}.json`);
     for (const kind of pic) {
       const picture = id + PICTURE_SUFFIX[kind];
@@ -81,7 +84,8 @@ const ids = checkItems(items, sheets);
 checkTypes(ui.types, ids, sheets);
 const fixtures = await readJson('sanitary/fixtures.json');
 await checkFixtures(fixtures, ui.FL);
-checkModels(models, { ids, packs, profiles: await readJson('m3d/profiles.json') });
+const profiles = await readJson('m3d/profiles.json');
+checkModels(models, { ids, packs, profiles, sheets });
 
 if (errors.length) {
   console.error(`Ошибок в данных: ${errors.length}\n${errors.slice(0, 20).join('\n')}`);
