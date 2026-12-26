@@ -1,0 +1,142 @@
+--- a/src/widgets/scene/config/models.ts
++++ b/src/widgets/scene/config/models.ts
+@@ -5,6 +5,7 @@
+  */
+ export const LOCAL_MODELS: Record<string, string> = {
+   hinge: 'hinge.glb',
++  'hinge.wall': 'A-301.glb',
+   'handle.knob': 'handle-knob.glb',
+   'handle.bracket': 'handle-bracket.glb',
+   'handle.holder': 'handle-holder.glb',
+@@ -13,3 +14,11 @@
+   'rod.rect': 'rod-rect.glb',
+   'rod.square': 'rod-square.glb',
+ };
++
++/**
++ * Посадка петли у стены, м: glass — кромка стекла от оси вращения, wall — плоскость стены от неё же.
++ * Без записи петля садится как прежняя: стекло в 2 мм от оси, стена в 3 мм.
++ */
++export const HINGE_FIT: Record<string, { glass: number; wall: number }> = {
++  'A-301.glb': { glass: 0.01, wall: 0.02 },
++};
+--- a/src/widgets/scene/lib/use-plan.ts
++++ b/src/widgets/scene/lib/use-plan.ts
+@@ -48,6 +48,8 @@
+         url: modelUrl(handle, `handle.${kind}`),
+       },
+       hinge: modelUrl(hinge, 'hinge'),
++      /** Петля между стеной и дверью: у неё своя модель и посадка */
++      hingeWall: modelUrl(hinge, 'hinge.wall'),
+       rod: modelUrl(crossbar, `rod.${o.crossbarType}`),
+       /** Сечение трубы штанги, м */
+       rodProfile: rods[o.crossbarType as keyof typeof rods] ?? rods.round,
+--- a/src/widgets/scene/ui/shower.tsx
++++ b/src/widgets/scene/ui/shower.tsx
+@@ -7,6 +7,7 @@
+ import { type PanelPlan, PRESET, type RunPlan } from '@/entities/construction';
+ import { type StepId, useWizard } from '@/entities/wizard';
+ 
++import { HINGE_FIT } from '../config/models';
+ import {
+   type MetalMaterials,
+   sealMaterial,
+@@ -15,6 +16,7 @@
+ } from '../lib/materials';
+ import { type Parts, usePlan } from '../lib/use-plan';
+ 
++import { ExtrudedProfile } from './extruded-profile';
+ import {
+   Handle,
+   HingeBody,
+@@ -24,7 +26,6 @@
+   RodWallFlange,
+   SlideRoller,
+   SlideTrack,
+-  WallProfile,
+ } from './hardware';
+ import { Model } from './model';
+ 
+@@ -135,6 +136,14 @@
+   const l = look(ctx);
+   const w = p.x1 - p.x0;
+   const atEnd = p.hinge === 'end';
++  const hinge = p.hingeOnWall ? ctx.parts.hingeWall : ctx.parts.hinge;
++  const fit = (p.hingeOnWall && HINGE_FIT[hinge?.split('/').pop() ?? '']) || {
++    glass: -0.002,
++    wall: 0.003,
++  };
++  /** Насколько ось отходит от стены по сравнению с прежней петлёй */
++  const shift = fit.wall - 0.003;
++  const free = -w - 0.002 + shift;
+   useOpen((v) => {
+     if (ref.current) ref.current.rotation.y = rad(PRESET.door.openAngle) * v;
+   });
+@@ -143,30 +152,33 @@
+   const ys = ctx.parts.hinges > 2 ? [edge, height / 2, height - edge] : [edge, height - edge];
+ 
+   return (
+-    <group position={[atEnd ? p.x1 : p.x0, bottom, 0]} scale={[atEnd ? 1 : -1, 1, 1]}>
++    <group
++      position={[atEnd ? p.x1 - shift : p.x0 + shift, bottom, 0]}
++      scale={[atEnd ? 1 : -1, 1, 1]}
++    >
+       {ys.map((y) => (
+         <group key={y} position={[0, y, 0]} {...pick}>
+           {p.hingeOnWall ? (
+-            <Model url={ctx.parts.hinge} node="wall" {...l} fallback={<HingeWallPlate {...l} />} />
++            <Model url={hinge} node="wall" {...l} fallback={<HingeWallPlate {...l} />} />
+           ) : (
+             <group scale={[-1, 1, 1]}>
+-              <Model url={ctx.parts.hinge} node="glass" {...l} fallback={<HingeBody {...l} />} />
++              <Model url={hinge} node="glass" {...l} fallback={<HingeBody {...l} />} />
+             </group>
+           )}
+         </group>
+       ))}
+       <group ref={ref}>
+-        <Pane w={w} h={height} x={-w / 2 - 0.002} y={height / 2} ctx={ctx} />
+-        <mesh material={sealMaterial} position={[-w - 0.003, height / 2, 0]}>
++        <Pane w={fit.glass - free} h={height} x={(fit.glass + free) / 2} y={height / 2} ctx={ctx} />
++        <mesh material={sealMaterial} position={[free - 0.001, height / 2, 0]}>
+           <boxGeometry args={[0.004, height, 0.012]} />
+         </mesh>
+         <group {...pick}>
+           {ys.map((y) => (
+             <group key={y} position={[0, y, 0]}>
+-              <Model url={ctx.parts.hinge} node="door" {...l} fallback={<HingeBody {...l} />} />
++              <Model url={hinge} node="door" {...l} fallback={<HingeBody {...l} />} />
+             </group>
+           ))}
+-          <group position={[-w + 0.07, PRESET.door.handleHeight / 1000 - bottom, 0]}>
++          <group position={[free + 0.072, PRESET.door.handleHeight / 1000 - bottom, 0]}>
+             <DoorHandle ctx={ctx} />
+           </group>
+         </group>
+@@ -307,10 +319,24 @@
+             />
+             <group {...pick}>
+               {i === 0 && run.wallStart && (
+-                <WallProfile {...l} x={0} bottom={bottom} height={height} side={1} />
++                <ExtrudedProfile
++                  sku="A-S-100"
++                  material={l.material}
++                  x={0}
++                  bottom={bottom}
++                  height={height}
++                  side={1}
++                />
+               )}
+               {i === last && run.wallEnd && (
+-                <WallProfile {...l} x={run.length} bottom={bottom} height={height} side={-1} />
++                <ExtrudedProfile
++                  sku="A-S-100"
++                  material={l.material}
++                  x={run.length}
++                  bottom={bottom}
++                  height={height}
++                  side={-1}
++                />
+               )}
+             </group>
+           </group>

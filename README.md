@@ -38,7 +38,7 @@ npm run deploy      # собрать и выложить в ветку deploy/ca
 - `profiles.json`: разрезы погонных деталей в мм (`outline`, у полых ещё `holes`), длина задаётся в просмотре;
 - `dims.json`: числа с чертежей для архива.
 
-Модели строит `models-3d/build.mjs` из чертежей PDF: `cd models-3d && npm install && node build.mjs drawings out`. В `out/view` GLB без сжатия для сайта, в `out/glb` сжатые для showers-3d.
+Модели строит `models-3d/build.mjs` из чертежей PDF: `cd models-3d && npm install && node build.mjs ../data/images/drawing out`. Готовые модели уже лежат в `models-3d/glb/`, файлы для showers-3d в `models-3d/showers-3d/`, описание в `models-3d/README.md`. В `out/view` GLB без сжатия для сайта, в `out/glb` сжатые для showers-3d.
 `site/lib/three-viewer.min.js` собран из three 0.180 (лицензия MIT): `models-3d/three-viewer.entry.js`, `npx esbuild three-viewer.entry.js --bundle --minify --format=esm`.
 
 Картинки рендерят из тех же моделей `models-3d/studio.py` (без фона) и `models-3d/photo.py` (студия, на светлом фоне). Они лежат в `site/m3d/p<номер>.json` под именами `<артикул>` и `<артикул>-f` (WebP в base64). В поле `pic` у товара буквы готовых картинок: `a` без фона, `f` студия. Уменьшенные для плитки собраны на листы `site/img/a*.webp`, место на листе в поле `th`.

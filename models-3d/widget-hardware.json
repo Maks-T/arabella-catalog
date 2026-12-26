@@ -1,0 +1,168 @@
+[
+ {
+  "widget_code": "doorsteps",
+  "widget_name": "Порожек",
+  "sku": "A-69070",
+  "model": "profiles.json: A-69070"
+ },
+ {
+  "widget_code": "sealant_magnetic",
+  "widget_name": "Уплотнитель магнитный",
+  "sku": "A-PS-8M",
+  "model": "profiles.json: A-PS-8M"
+ },
+ {
+  "widget_code": "sealant_hinge",
+  "widget_name": "Уплотнитель для распашной двери",
+  "sku": "A-PS-1",
+  "model": "profiles.json: A-PS-1"
+ },
+ {
+  "widget_code": "sealant_slide",
+  "widget_name": "Уплотнитель для раздвижной двери",
+  "sku": "A-PS-13G",
+  "model": "profiles.json: A-PS-13G"
+ },
+ {
+  "widget_code": "crossbar_rect",
+  "widget_name": "Штанга прямоугольная 30 × 10",
+  "sku": "A-B-ST-4200-1",
+  "model": "profiles.json: A-B-ST-4200-1"
+ },
+ {
+  "widget_code": "crossbar_fix",
+  "widget_name": "Крепление прямоугольной штанги к стене",
+  "sku": "A-B-ST-4206",
+  "model": "glb/A-B-ST-4206.glb"
+ },
+ {
+  "widget_code": "crossbar_fix_glass",
+  "widget_name": "Держатель стекла для прямоугольной штанги",
+  "sku": "A-B-ST-4209",
+  "model": "glb/A-B-ST-4209.glb"
+ },
+ {
+  "widget_code": "soedinitel-truba-steklo-dlia-priamougolnoi-stangi",
+  "widget_name": "Соединитель труба-стекло, прямоугольный",
+  "sku": "A-B-ST-4203",
+  "model": "glb/A-B-ST-4203.glb"
+ },
+ {
+  "widget_code": "soedinitel-pod-proizvolnyi-ugol-priamougolnyi-truba-truba",
+  "widget_name": "Соединитель под произвольный угол, прямоугольный",
+  "sku": "A-B-ST-4205",
+  "model": "glb/A-B-ST-4205.glb",
+  "note": "В каталоге нет регулируемого, взят жёсткий на 135°"
+ },
+ {
+  "widget_code": "stabiliziruiushhaia-stanga-kvadratnaia",
+  "widget_name": "Штанга квадратная",
+  "sku": "A-S-19x19",
+  "model": "profiles.json: A-S-19x19",
+  "note": "В сцене виджета труба 20 × 20, в каталоге 19 × 19"
+ },
+ {
+  "widget_code": "kreplenie-dlia-kvadratnoi-stangi-k-stene",
+  "widget_name": "Крепление квадратной штанги к стене",
+  "sku": "A-921S",
+  "model": "glb/A-921S.glb"
+ },
+ {
+  "widget_code": "derzatel-stekla-dlia-kvadratnoi-stangi",
+  "widget_name": "Держатель стекла для квадратной штанги",
+  "sku": "A-914S",
+  "model": "glb/A-914S.glb"
+ },
+ {
+  "widget_code": "soedinitel-truba-steklo-dlia-kvadratnoi-stangi",
+  "widget_name": "Соединитель труба-стекло, квадратный",
+  "sku": "A-866-7S",
+  "model": "glb/A-866-7S.glb"
+ },
+ {
+  "widget_code": "soedinitel-pod-proizvolnyi-ugol-kvadratnyi-truba-truba",
+  "widget_name": "Соединитель под произвольный угол, квадратный",
+  "sku": "A-915S",
+  "model": "glb/A-915S.glb"
+ },
+ {
+  "widget_code": "crossbar_round",
+  "widget_name": "Штанга круглая",
+  "sku": "A-798",
+  "model": "profiles.json: A-798"
+ },
+ {
+  "widget_code": "kreplenie-dlia-krugloi-stangi-k-stene",
+  "widget_name": "Крепление круглой штанги к стене",
+  "sku": "A-907",
+  "model": "glb/A-907.glb"
+ },
+ {
+  "widget_code": "derzatel-stekla-dlia-krugloi-stangi",
+  "widget_name": "Держатель стекла для круглой штанги",
+  "sku": "A-914",
+  "model": "glb/A-914.glb"
+ },
+ {
+  "widget_code": "soedinitel-t-obraznyi-kruglyi-truba-truba",
+  "widget_name": "Соединитель Т-образный, круглый",
+  "sku": "A-902",
+  "model": "glb/A-902.glb"
+ },
+ {
+  "widget_code": "soedinitel-pod-proizvolnyi-ugol-kruglyi-truba-truba",
+  "widget_name": "Соединитель под произвольный угол, круглый",
+  "sku": "A-915",
+  "model": "glb/A-915.glb"
+ },
+ {
+  "widget_code": "opensys_hinge",
+  "widget_name": "Петля, латунь",
+  "sku": "A-301",
+  "model": "glb/A-301.glb"
+ },
+ {
+  "widget_code": "petlia-dusevaia-cink",
+  "widget_name": "Петля, цинк",
+  "sku": "AX-301",
+  "model": "glb/AX-301.glb"
+ },
+ {
+  "widget_code": "opensys_slide",
+  "widget_name": "Раздвижная система",
+  "sku": "A-B-S-002-1",
+  "model": "glb/A-B-S-002-1.glb"
+ },
+ {
+  "widget_code": "opensys_track",
+  "widget_name": "Направляющая",
+  "sku": "A-B-ST-4200-1",
+  "model": "profiles.json: A-B-ST-4200-1",
+  "note": "Та же труба 30 × 10, что и прямоугольная штанга"
+ },
+ {
+  "widget_code": "opensys_connector",
+  "widget_name": "Угловой соединитель направляющей",
+  "sku": "A-B-ST-4204",
+  "model": "glb/A-B-ST-4204.glb"
+ },
+ {
+  "widget_code": "profile_profile",
+  "widget_name": "П-образный профиль",
+  "sku": "A-M-15",
+  "model": "profiles.json: A-M-15",
+  "note": "Сейчас в сцене A-S-100"
+ },
+ {
+  "widget_code": "profile_cap",
+  "widget_name": "Заглушка П-профиля",
+  "sku": "A-M-15C-8",
+  "model": "glb/A-M-15C-8.glb"
+ },
+ {
+  "widget_code": "profile_corner",
+  "widget_name": "Угловой профиль 90°",
+  "sku": "A-M-15-90",
+  "model": "profiles.json: A-M-15-90"
+ }
+]
