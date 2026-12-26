@@ -163,11 +163,12 @@ export default async (K) => {
     const press = boxAt(-7, -44, G, 7, -27, 5.9), pad = boxAt(-h + 0.6, -44.5, a + 5, h - 0.6, -26, -G);
     await save('A-Z-SR-001S', group('clamp', mesh(k1, M.metal), ...s1, mesh(press, M.rubber), mesh(pad, M.rubber)), group('bar', mesh(tube, M.metal), mesh(k2, M.metal), mesh(k3, M.metal), ...s2, ...s3), group('mount', mesh(wall, M.metal)));
   }
-  {
-    // A-SR-001S SB: труба 19, концы 25 × 25, круглые накладки с диском и двумя винтами
-    const L = BAR, a = -12, e = a + L, h = 12.5, R = 13.8, p = a + 41, W = 25, t = 7.6;
+  // A-SR-001S SB: труба 19, концы 25 × 25, круглые накладки с диском и двумя винтами. A-SR-001S: те же концы 22 × 22 под трубу 15
+  for (const [sku, W, q0] of [['A-SR-001S-SB', 25, 9.5], ['A-SR-001S', 22, 7.5]]) {
+    const u = W / 25;
+    const L = BAR, a = -12, e = a + L, h = W / 2, R = 13.8 * u, p = a + 41, t = 7.6 * u;
     const top1 = box(-h, -t, a, h, 0, p + 20, 0.4).intersect(Manifold.union([boxAt(-20, -30, a - 1, 20, 1, p + 5.8), cyl(R, -30, 1, p, 128)]));
-    const clamp = Manifold.union([top1, box(-h, -27, a, h, -1, a + 6, 0.4), box(-h, -27, a + 18, h, -1, a + 24.4, 0.4)]);
+    const clamp = Manifold.union([top1, box(-h, -27 * u, a, h, -1, a + 6, 0.4), box(-h, -27 * u, a + 18, h, -1, a + 24.4, 0.4)]);
     const c1 = Manifold.union([box(-h, -W, p, h, 0, a + 80, 0.4), cyl(h, -W, -t - 0.2, p, 128)]).subtract(cyl(R + 0.2, -t - 0.2, 1, p, 128)).subtract(boxAt(-20, -t - 0.2, p - 20, 20, 1, p + 5));
     const w0 = e - 46, q = w0 + 27;
     const c2 = Manifold.union([box(-h, -W, w0, h, 0, q, 0.4), cyl(h, -W, -t - 0.2, q, 128)]).subtract(cyl(R + 0.2, -t - 0.2, 1, q, 128)).subtract(boxAt(-20, -t - 0.2, q - 5.8, 20, 1, q + 30));
@@ -175,12 +176,12 @@ export default async (K) => {
     // Пластина у стены: низ скруглён на всю ширину
     const pl = Manifold.union([box(-h, -W + h, e - 4, h, 0, e, 0.4), disc(h, e - 4, e, 0.4, 96).translate([0, -W + h, 0])]);
     const wall = Manifold.union([top2, pl]);
-    const face = (z, s) => [[4.8, 2.4, top(0, 0, z)], [1.7, 2.4, top(-6.5, 0, z + s * 7.5)], [1.7, 2.4, top(6.5, 0, z + s * 7.5)]];
+    const face = (z, s) => [[4.8 * u, 2.4, top(0, 0, z)], [1.7 * u, 2.4, top(-6.5 * u, 0, z + s * 7.5 * u)], [1.7 * u, 2.4, top(6.5 * u, 0, z + s * 7.5 * u)]];
     const set = (z) => [[2, 3, top(-5, 0, z)], [2, 3, top(5, 0, z)]];
     const [k1, s1] = drill(clamp, face(p, 1)), [k2, s2] = drill(c1, set(a + 73)), [k3, s3] = drill(c2, set(w0 + 7)), [k4, s4] = drill(wall, face(q, -1));
-    spec('A-SR-001S-SB', { photo: [1, 0.55, -0.6], pane: [-110, 110, -140, -t] }, ['Штанга 19 × 19 мм, длина 700 мм', 'Паз под стекло 6…12 мм'], est0);
-    const tube = box(-9.5, -22, a + 77, 9.5, -3, w0 + 3, 0.5);
-    const pad = [boxAt(-h + 0.6, -26.5, a + 6, h - 0.6, -t, -G), boxAt(-h + 0.6, -26.5, G, h - 0.6, -t, a + 18)];
-    await save('A-SR-001S-SB', group('clamp', mesh(k1, M.metal), ...s1, ...pad.map((m) => mesh(m, M.rubber))), group('bar', mesh(tube, M.metal), mesh(k2, M.metal), mesh(k3, M.metal), ...s2, ...s3), group('mount', mesh(k4, M.metal), ...s4));
+    spec(sku, { photo: [1, 0.55, -0.6], pane: [-110, 110, -140, -t] }, [`Штанга ${2 * q0} × ${2 * q0} мм, длина 700 мм`, 'Паз под стекло 6…12 мм'], sku === 'A-SR-001S' ? [...est0, 'Концы как у A-SR-001S SB, уменьшены под трубу 15'] : est0);
+    const tube = box(-q0, -h - q0, a + 77, q0, -h + q0, w0 + 3, 0.5);
+    const pad = [boxAt(-h + 0.6, -26.5 * u, a + 6, h - 0.6, -t, -G), boxAt(-h + 0.6, -26.5 * u, G, h - 0.6, -t, a + 18)];
+    await save(sku, group('clamp', mesh(k1, M.metal), ...s1, ...pad.map((m) => mesh(m, M.rubber))), group('bar', mesh(tube, M.metal), mesh(k2, M.metal), mesh(k3, M.metal), ...s2, ...s3), group('mount', mesh(k4, M.metal), ...s4));
   }
 };

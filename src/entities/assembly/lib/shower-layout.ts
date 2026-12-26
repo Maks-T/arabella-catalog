@@ -37,6 +37,8 @@ export interface Anchor {
   heading: number;
   /** Направление второго стекла, если стык между стёклами */
   otherHeading?: number;
+  /** Куда от стекла уходит штанга */
+  rodHeading?: number;
   /** Створка, вместе с которой деталь поворачивается */
   door?: number;
   /** Длина штанги или уплотнителя, мм */
@@ -225,6 +227,7 @@ function rodAnchors(form: ShowerForm, panels: PlacedPanel[], box: Box): Anchor[]
     const end = rodEnd(to, start.point, box, panels);
     const y = panels.at(from[0])!.top;
     const middle = { x: (start.point.x + end.x) / 2, z: (start.point.z + end.z) / 2 };
+    const rodHeading = headingTo(start.point, end);
     const glassEnd = typeof to !== 'string';
     // У своей схемы штанга лежит вдоль одного стекла, второй её конец у стены
     const onWall = !glassEnd || to[0] === from[0];
@@ -234,7 +237,7 @@ function rodAnchors(form: ShowerForm, panels: PlacedPanel[], box: Box): Anchor[]
         slot: 'rod',
         kind: 'rod',
         at: { ...middle, y },
-        heading: headingTo(start.point, end),
+        heading: rodHeading,
         length: Math.hypot(end.x - start.point.x, end.z - start.point.z),
       },
       {
@@ -242,6 +245,7 @@ function rodAnchors(form: ShowerForm, panels: PlacedPanel[], box: Box): Anchor[]
         kind: 'rod-glass',
         at: { ...start.point, y },
         heading: start.heading,
+        rodHeading,
       },
       onWall
         ? {
@@ -255,6 +259,7 @@ function rodAnchors(form: ShowerForm, panels: PlacedPanel[], box: Box): Anchor[]
             kind: 'rod-glass',
             at: { ...end, y },
             heading: rodPoint(to, panels).heading,
+            rodHeading: rodHeading + 180,
           },
     ];
   });

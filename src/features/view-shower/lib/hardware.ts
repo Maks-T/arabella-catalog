@@ -30,6 +30,8 @@ export interface PlacedPart {
 /** Штанга проходит через держатель на столько ниже его верха, мм */
 const ROD_BELOW_TOP = 16;
 const DEFAULT_ROD_RISE = 20;
+/** Гильза сбоку от стекла: деталь несимметрична больше, чем на столько мм */
+const SIDE_SOCKET = 20;
 const HANDLE_MARGIN = 40;
 const HANDLE_FROM_EDGE = 75;
 const LONG_HANDLE = 150;
@@ -167,6 +169,14 @@ function rodFixHeights(object: Object3D, model: PartModel) {
   return { base: -glassTop, rod: axis - glassTop };
 }
 
+/** Гильза сбоку от стекла должна смотреть туда, куда уходит штанга */
+function facesAway(object: Object3D, { heading, rodHeading }: Anchor) {
+  const { min, max } = sizeOf(object);
+  const side = (max.z + min.z) / MM;
+  if (rodHeading === undefined || Math.abs(side) < SIDE_SOCKET) return false;
+  return Math.sign(side) * outside(heading).dot(direction(rodHeading)) < 0;
+}
+
 function placeRodFix(object: Object3D, model: PartModel, anchor: Anchor, rodRise: number) {
   if (anchor.kind === 'rod-wall') {
     const size = sizeOf(object);
@@ -176,8 +186,10 @@ function placeRodFix(object: Object3D, model: PartModel, anchor: Anchor, rodRise
       .addScaledVector(direction(anchor.heading), size.max.x);
     return { object };
   }
-  object.quaternion.setFromAxisAngle(UP, -MathUtils.degToRad(anchor.heading));
-  object.position.copy(toScene(anchor.at, anchor.at.y + rodFixHeights(object, model).base));
+  const { base } = rodFixHeights(object, model);
+  const turn = facesAway(object, anchor) ? 180 : 0;
+  object.quaternion.setFromAxisAngle(UP, -MathUtils.degToRad(anchor.heading + turn));
+  object.position.copy(toScene(anchor.at, anchor.at.y + base));
   return { object };
 }
 

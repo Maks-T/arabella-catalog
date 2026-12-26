@@ -919,5 +919,6 @@ for (const name of ['hinges', 'clamps', 'sections', 'bars', 'butt']) {
 await (await import('./more.mjs')).default(K);
 await (await import('./knobs.mjs')).default(K);
 await (await import('./last.mjs')).default(K);
+await (await import('./approx.mjs')).default(K);
 await writeFile(`${outDir}/specs.json`, JSON.stringify(specs, null, 1));
 await writeFile(`${outDir}/profiles.json`, JSON.stringify(profiles));
